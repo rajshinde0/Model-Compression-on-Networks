@@ -1,0 +1,266 @@
+========================================================================================================
+TASK A - BASELINE CHECK  (data version: frozen v2.0, model/eval block reused verbatim)
+========================================================================================================
+
+preflight: source hash + target baseline + row counts vs MANIFEST.json v2.0
+  TON_IoT       hash=match  baseline=match  rows=ok  [OK]
+  Bot-IoT       hash=match  baseline=match  rows=ok  [OK]
+  IoT-23        hash=match  baseline=match  rows=ok  [OK]
+  UNSW-NB15     hash=match  baseline=match  rows=ok  [OK]
+  NF-ToN-IoT    hash=match  baseline=match  rows=ok  [OK]
+  NF-BoT-IoT    hash=match  baseline=match  rows=ok  [OK]
+  NF-UNSW       hash=match  baseline=match  rows=ok  [OK]
+  NF-CIC2018    hash=match  baseline=match  rows=ok  [OK]
+preflight PASSED - all 8 source hashes, target baselines and row counts match the v2.0 manifest.
+
+training per source ...
+  TON_IoT
+  Bot-IoT
+  IoT-23
+  UNSW-NB15
+  NF-ToN-IoT
+  NF-BoT-IoT
+  NF-UNSW
+  NF-CIC2018
+
+==========================================================================================================================
+BASELINE CHECK MATRIX - RF / DT / NN, 3 seeds, natural targets, frozen v2.0 data
+==========================================================================================================================
+source      target         RF_F1  RF_ROC   DT_F1  DT_ROC   NN_F1  NN_ROC    base  tree  NN
+TON_IoT     Bot-IoT       0.3003  0.6178  0.3005  0.8400  0.2155  0.9335  0.5000  fail  fail
+TON_IoT     IoT-23        0.1729  0.5451  0.3789  0.6688  0.4397  0.5315  0.4690  fail  fail
+TON_IoT     UNSW-NB15     0.3295  0.2541  0.3548  0.3975  0.3577  0.4590  0.3899  fail  fail
+TON_IoT     NF-BoT-IoT    0.3347  0.5146  0.3336  0.3917  0.1286  0.3492  0.4991  fail  fail
+TON_IoT     NF-UNSW       0.3909  0.4369  0.4355  0.6215  0.4861  0.6509  0.4898  fail  fail
+TON_IoT     NF-CIC2018    0.5447  0.6648  0.5095  0.7467  0.3669  0.4498  0.4681  PASS  fail
+Bot-IoT     TON_IoT       0.6196  0.7755  0.6462  0.6352  0.5383  0.5627  0.4910  PASS  PASS
+Bot-IoT     IoT-23        0.7407  0.5817  0.7302  0.6680  0.5142  0.7600  0.4690  PASS  PASS
+Bot-IoT     UNSW-NB15     0.4007  0.3941  0.4203  0.4797  0.3283  0.4045  0.3899  fail  fail
+Bot-IoT     NF-ToN-IoT    0.3972  0.4443  0.3762  0.4506  0.3652  0.2557  0.3903  fail  fail
+Bot-IoT     NF-UNSW       0.2708  0.5736  0.0549  0.4102  0.2733  0.5667  0.4898  fail  fail
+Bot-IoT     NF-CIC2018    0.4081  0.3823  0.1416  0.5155  0.3427  0.1536  0.4681  fail  fail
+IoT-23      TON_IoT       0.2398  0.5244  0.2799  0.4611  0.0776  0.6984  0.4910  fail  fail
+IoT-23      Bot-IoT       0.0613  0.5895  0.0660  0.4916  0.1858  0.4499  0.5000  fail  fail
+IoT-23      UNSW-NB15     0.3384  0.3484  0.3256  0.3497  0.3755  0.4230  0.3899  fail  fail
+IoT-23      NF-ToN-IoT    0.2702  0.3695  0.3979  0.4475  0.2690  0.4440  0.3903  fail  fail
+IoT-23      NF-BoT-IoT    0.0034  0.4169  0.2881  0.6567  0.0035  0.4281  0.4991  fail  fail
+IoT-23      NF-UNSW       0.5200  0.4603  0.2813  0.3319  0.3668  0.3710  0.4898  fail  fail
+IoT-23      NF-CIC2018    0.4684  0.7564  0.7044  0.8942  0.4699  0.1321  0.4681  PASS  fail
+UNSW-NB15   TON_IoT       0.1157  0.3008  0.1402  0.3536  0.4116  0.5104  0.4910  fail  fail
+UNSW-NB15   Bot-IoT       0.3663  0.2333  0.3238  0.3369  0.3637  0.3282  0.5000  fail  fail
+UNSW-NB15   IoT-23        0.0769  0.3829  0.0775  0.2155  0.3894  0.5458  0.4690  fail  fail
+UNSW-NB15   NF-ToN-IoT    0.3951  0.6785  0.4769  0.6098  0.4563  0.5575  0.3903  PASS  PASS
+UNSW-NB15   NF-BoT-IoT    0.0113  0.2252  0.1207  0.4699  0.2413  0.3680  0.4991  fail  fail
+UNSW-NB15   NF-CIC2018    0.6714  0.7879  0.3614  0.3869  0.4023  0.5310  0.4681  PASS  fail
+NF-ToN-IoT  Bot-IoT       0.1737  0.7449  0.0696  0.7382  0.0741  0.6077  0.5000  fail  fail
+NF-ToN-IoT  IoT-23        0.1047  0.7382  0.1082  0.5473  0.1060  0.4411  0.4690  fail  fail
+NF-ToN-IoT  UNSW-NB15     0.3389  0.2650  0.3860  0.3556  0.3351  0.3655  0.3899  fail  fail
+NF-ToN-IoT  NF-BoT-IoT    0.0069  0.5700  0.0063  0.5964  0.0080  0.5612  0.4991  fail  fail
+NF-ToN-IoT  NF-UNSW       0.5906  0.4792  0.4778  0.4634  0.5038  0.4913  0.4898  fail  fail
+NF-ToN-IoT  NF-CIC2018    0.6882  0.8666  0.5664  0.6516  0.6463  0.8066  0.4681  PASS  PASS
+NF-BoT-IoT  TON_IoT       0.1306  0.6713  0.2688  0.6477  0.0907  0.4362  0.4910  fail  fail
+NF-BoT-IoT  IoT-23        0.1074  0.6197  0.1989  0.5728  0.1175  0.3546  0.4690  fail  fail
+NF-BoT-IoT  UNSW-NB15     0.3664  0.4099  0.4535  0.4074  0.3972  0.5397  0.3899  fail  fail
+NF-BoT-IoT  NF-ToN-IoT    0.5642  0.6657  0.5929  0.5888  0.5450  0.6307  0.3903  PASS  PASS
+NF-BoT-IoT  NF-UNSW       0.3840  0.4921  0.3580  0.4377  0.5917  0.7233  0.4898  fail  PASS
+NF-BoT-IoT  NF-CIC2018    0.5401  0.7935  0.5172  0.6749  0.5534  0.7689  0.4681  PASS  PASS
+NF-UNSW     TON_IoT       0.3040  0.3933  0.1001  0.5066  0.4785  0.5456  0.4910  fail  fail
+NF-UNSW     Bot-IoT       0.3082  0.2794  0.2723  0.3495  0.3591  0.4977  0.5000  fail  fail
+NF-UNSW     IoT-23        0.0710  0.4084  0.1062  0.6589  0.4864  0.3819  0.4690  fail  fail
+NF-UNSW     NF-ToN-IoT    0.4320  0.4835  0.3217  0.3884  0.4087  0.4326  0.3903  fail  fail
+NF-UNSW     NF-BoT-IoT    0.3313  0.5339  0.3264  0.4794  0.2597  0.3430  0.4991  fail  fail
+NF-UNSW     NF-CIC2018    0.2806  0.2202  0.4206  0.4485  0.3299  0.2913  0.4681  fail  fail
+NF-CIC2018  TON_IoT       0.1181  0.6938  0.0878  0.6899  0.3657  0.5989  0.4910  fail  fail
+NF-CIC2018  Bot-IoT       0.0145  0.3454  0.0151  0.6634  0.0006  0.3768  0.5000  fail  fail
+NF-CIC2018  IoT-23        0.1047  0.6467  0.1011  0.6429  0.4809  0.5657  0.4690  fail  fail
+NF-CIC2018  UNSW-NB15     0.2653  0.6355  0.2637  0.6373  0.2689  0.5134  0.3899  fail  fail
+NF-CIC2018  NF-ToN-IoT    0.3675  0.3512  0.4799  0.4495  0.3677  0.4743  0.3903  fail  fail
+NF-CIC2018  NF-BoT-IoT    0.0393  0.1670  0.0397  0.2752  0.0040  0.1260  0.4991  fail  fail
+NF-CIC2018  NF-UNSW       0.5031  0.5593  0.4938  0.5858  0.5006  0.5195  0.4898  fail  fail
+
+Counter({'neither': 40, 'BOTH': 6, 'TREE-ONLY': 3, 'NN-ONLY': 1})
+
+total 691s
+
+========================================================================================================
+DIFF vs results_matrix_v2.json  (flagging |diff| > 0.0001)
+========================================================================================================
+
+171 numeric field(s) exceed 0.0001:
+      TON_IoT -> Bot-IoT      rf_f1                ref=0.3115   new=0.3003   diff=-0.0112
+      TON_IoT -> Bot-IoT      rf_roc               ref=0.6337   new=0.6178   diff=-0.0159
+      TON_IoT -> Bot-IoT      rf_pred_pos          ref=0.452    new=0.4286   diff=-0.0234
+      TON_IoT -> IoT-23       rf_f1                ref=0.1973   new=0.1729   diff=-0.0244
+      TON_IoT -> IoT-23       rf_roc               ref=0.5569   new=0.5451   diff=-0.0118
+      TON_IoT -> IoT-23       dt_roc               ref=0.6689   new=0.6688   diff=-0.0001
+      TON_IoT -> IoT-23       rf_pred_pos          ref=0.1621   new=0.1356   diff=-0.0265
+      TON_IoT -> UNSW-NB15    rf_f1                ref=0.3376   new=0.3295   diff=-0.0081
+      TON_IoT -> UNSW-NB15    rf_roc               ref=0.2691   new=0.2541   diff=-0.0150
+      TON_IoT -> UNSW-NB15    rf_pred_pos          ref=0.349    new=0.2954   diff=-0.0536
+      TON_IoT -> NF-BoT-IoT   rf_f1                ref=0.3499   new=0.3347   diff=-0.0152
+      TON_IoT -> NF-BoT-IoT   rf_roc               ref=0.4833   new=0.5146   diff=+0.0313
+      TON_IoT -> NF-BoT-IoT   rf_pred_pos          ref=0.5381   new=0.5001   diff=-0.0380
+      TON_IoT -> NF-UNSW      rf_f1                ref=0.3981   new=0.3909   diff=-0.0072
+      TON_IoT -> NF-UNSW      rf_roc               ref=0.4768   new=0.4369   diff=-0.0399
+      TON_IoT -> NF-UNSW      rf_pred_pos          ref=0.4367   new=0.4441   diff=+0.0074
+      TON_IoT -> NF-CIC2018   rf_f1                ref=0.5294   new=0.5447   diff=+0.0153
+      TON_IoT -> NF-CIC2018   rf_roc               ref=0.6643   new=0.6648   diff=+0.0005
+      TON_IoT -> NF-CIC2018   dt_f1                ref=0.5097   new=0.5095   diff=-0.0002
+      TON_IoT -> NF-CIC2018   dt_roc               ref=0.7469   new=0.7467   diff=-0.0002
+      TON_IoT -> NF-CIC2018   rf_pred_pos          ref=0.4333   new=0.4093   diff=-0.0240
+      Bot-IoT -> TON_IoT      rf_f1                ref=0.6383   new=0.6196   diff=-0.0187
+      Bot-IoT -> TON_IoT      rf_roc               ref=0.7729   new=0.7755   diff=+0.0026
+      Bot-IoT -> TON_IoT      rf_pred_pos          ref=0.9614   new=0.9376   diff=-0.0238
+      Bot-IoT -> IoT-23       rf_f1                ref=0.726    new=0.7407   diff=+0.0147
+      Bot-IoT -> IoT-23       rf_roc               ref=0.5558   new=0.5817   diff=+0.0259
+      Bot-IoT -> IoT-23       rf_pred_pos          ref=0.9606   new=0.9576   diff=-0.0030
+      Bot-IoT -> UNSW-NB15    rf_f1                ref=0.333    new=0.4007   diff=+0.0677
+      Bot-IoT -> UNSW-NB15    rf_roc               ref=0.3585   new=0.3941   diff=+0.0356
+      Bot-IoT -> UNSW-NB15    rf_pred_pos          ref=0.6953   new=0.6169   diff=-0.0784
+      Bot-IoT -> NF-ToN-IoT   rf_f1                ref=0.4105   new=0.3972   diff=-0.0133
+      Bot-IoT -> NF-ToN-IoT   rf_roc               ref=0.4432   new=0.4443   diff=+0.0011
+      Bot-IoT -> NF-ToN-IoT   rf_pred_pos          ref=0.8348   new=0.7837   diff=-0.0511
+      Bot-IoT -> NF-UNSW      rf_f1                ref=0.2041   new=0.2708   diff=+0.0667
+      Bot-IoT -> NF-UNSW      rf_roc               ref=0.5346   new=0.5736   diff=+0.0390
+      Bot-IoT -> NF-UNSW      rf_pred_pos          ref=0.7934   new=0.6949   diff=-0.0985
+      Bot-IoT -> NF-CIC2018   rf_f1                ref=0.384    new=0.4081   diff=+0.0241
+      Bot-IoT -> NF-CIC2018   rf_roc               ref=0.3875   new=0.3823   diff=-0.0052
+      Bot-IoT -> NF-CIC2018   rf_pred_pos          ref=0.6124   new=0.5063   diff=-0.1061
+       IoT-23 -> TON_IoT      rf_f1                ref=0.2439   new=0.2398   diff=-0.0041
+       IoT-23 -> TON_IoT      rf_roc               ref=0.5506   new=0.5244   diff=-0.0262
+       IoT-23 -> TON_IoT      rf_pred_pos          ref=0.2863   new=0.2802   diff=-0.0061
+       IoT-23 -> Bot-IoT      rf_f1                ref=0.0559   new=0.0613   diff=+0.0054
+       IoT-23 -> Bot-IoT      rf_roc               ref=0.5313   new=0.5895   diff=+0.0582
+       IoT-23 -> Bot-IoT      dt_roc               ref=0.5171   new=0.4916   diff=-0.0255
+       IoT-23 -> Bot-IoT      rf_pred_pos          ref=0.0607   new=0.0676   diff=+0.0069
+       IoT-23 -> UNSW-NB15    rf_f1                ref=0.3476   new=0.3384   diff=-0.0092
+       IoT-23 -> UNSW-NB15    rf_roc               ref=0.3641   new=0.3484   diff=-0.0157
+       IoT-23 -> UNSW-NB15    rf_pred_pos          ref=0.12     new=0.1122   diff=-0.0078
+       IoT-23 -> NF-ToN-IoT   rf_f1                ref=0.2706   new=0.2702   diff=-0.0004
+       IoT-23 -> NF-ToN-IoT   rf_roc               ref=0.3544   new=0.3695   diff=+0.0151
+       IoT-23 -> NF-ToN-IoT   dt_roc               ref=0.4491   new=0.4475   diff=-0.0016
+       IoT-23 -> NF-ToN-IoT   rf_pred_pos          ref=0.007    new=0.0068   diff=-0.0002
+       IoT-23 -> NF-BoT-IoT   rf_f1                ref=0.0828   new=0.0034   diff=-0.0794
+       IoT-23 -> NF-BoT-IoT   rf_roc               ref=0.4455   new=0.4169   diff=-0.0286
+       IoT-23 -> NF-BoT-IoT   dt_roc               ref=0.6606   new=0.6567   diff=-0.0039
+       IoT-23 -> NF-BoT-IoT   rf_pred_pos          ref=0.103    new=0.0001   diff=-0.1029
+       IoT-23 -> NF-UNSW      rf_f1                ref=0.514    new=0.52     diff=+0.0060
+       IoT-23 -> NF-UNSW      rf_roc               ref=0.4606   new=0.4603   diff=-0.0003
+       IoT-23 -> NF-UNSW      dt_roc               ref=0.3326   new=0.3319   diff=-0.0007
+       IoT-23 -> NF-UNSW      rf_pred_pos          ref=0.0237   new=0.0135   diff=-0.0102
+       IoT-23 -> NF-CIC2018   rf_f1                ref=0.4682   new=0.4684   diff=+0.0002
+       IoT-23 -> NF-CIC2018   rf_roc               ref=0.794    new=0.7564   diff=-0.0376
+       IoT-23 -> NF-CIC2018   rf_pred_pos          ref=0.0018   new=0.0013   diff=-0.0005
+    UNSW-NB15 -> TON_IoT      rf_f1                ref=0.1167   new=0.1157   diff=-0.0010
+    UNSW-NB15 -> TON_IoT      rf_roc               ref=0.3289   new=0.3008   diff=-0.0281
+    UNSW-NB15 -> TON_IoT      dt_f1                ref=0.1399   new=0.1402   diff=+0.0003
+    UNSW-NB15 -> TON_IoT      dt_roc               ref=0.3543   new=0.3536   diff=-0.0007
+    UNSW-NB15 -> TON_IoT      rf_pred_pos          ref=0.116    new=0.1146   diff=-0.0014
+    UNSW-NB15 -> Bot-IoT      rf_f1                ref=0.3528   new=0.3663   diff=+0.0135
+    UNSW-NB15 -> Bot-IoT      rf_roc               ref=0.2456   new=0.2333   diff=-0.0123
+    UNSW-NB15 -> Bot-IoT      dt_roc               ref=0.3519   new=0.3369   diff=-0.0150
+    UNSW-NB15 -> Bot-IoT      rf_pred_pos          ref=0.5473   new=0.579    diff=+0.0317
+    UNSW-NB15 -> IoT-23       rf_f1                ref=0.0774   new=0.0769   diff=-0.0005
+    UNSW-NB15 -> IoT-23       rf_roc               ref=0.356    new=0.3829   diff=+0.0269
+    UNSW-NB15 -> IoT-23       dt_f1                ref=0.0769   new=0.0775   diff=+0.0006
+    UNSW-NB15 -> IoT-23       dt_roc               ref=0.2152   new=0.2155   diff=+0.0003
+    UNSW-NB15 -> IoT-23       rf_pred_pos          ref=0.0437   new=0.0442   diff=+0.0005
+    UNSW-NB15 -> NF-ToN-IoT   rf_f1                ref=0.4164   new=0.3951   diff=-0.0213
+    UNSW-NB15 -> NF-ToN-IoT   rf_roc               ref=0.6934   new=0.6785   diff=-0.0149
+    UNSW-NB15 -> NF-ToN-IoT   dt_f1                ref=0.4764   new=0.4769   diff=+0.0005
+    UNSW-NB15 -> NF-ToN-IoT   dt_roc               ref=0.6095   new=0.6098   diff=+0.0003
+    UNSW-NB15 -> NF-ToN-IoT   rf_pred_pos          ref=0.1513   new=0.1365   diff=-0.0148
+    UNSW-NB15 -> NF-BoT-IoT   rf_f1                ref=0.0253   new=0.0113   diff=-0.0140
+    UNSW-NB15 -> NF-BoT-IoT   rf_roc               ref=0.307    new=0.2252   diff=-0.0818
+    UNSW-NB15 -> NF-BoT-IoT   rf_pred_pos          ref=0.026    new=0.0107   diff=-0.0153
+    UNSW-NB15 -> NF-CIC2018   rf_f1                ref=0.7579   new=0.6714   diff=-0.0865
+    UNSW-NB15 -> NF-CIC2018   rf_roc               ref=0.8395   new=0.7879   diff=-0.0516
+    UNSW-NB15 -> NF-CIC2018   rf_pred_pos          ref=0.1644   new=0.2424   diff=+0.0780
+   NF-ToN-IoT -> Bot-IoT      rf_f1                ref=0.1692   new=0.1737   diff=+0.0045
+   NF-ToN-IoT -> Bot-IoT      rf_roc               ref=0.7524   new=0.7449   diff=-0.0075
+   NF-ToN-IoT -> Bot-IoT      rf_pred_pos          ref=0.2035   new=0.2099   diff=+0.0064
+   NF-ToN-IoT -> IoT-23       rf_f1                ref=0.1048   new=0.1047   diff=-0.0001
+   NF-ToN-IoT -> IoT-23       rf_roc               ref=0.7002   new=0.7382   diff=+0.0380
+   NF-ToN-IoT -> UNSW-NB15    rf_f1                ref=0.3508   new=0.3389   diff=-0.0119
+   NF-ToN-IoT -> UNSW-NB15    rf_roc               ref=0.2741   new=0.265    diff=-0.0091
+   NF-ToN-IoT -> UNSW-NB15    rf_pred_pos          ref=0.1526   new=0.0922   diff=-0.0604
+   NF-ToN-IoT -> NF-BoT-IoT   rf_f1                ref=0.0073   new=0.0069   diff=-0.0004
+   NF-ToN-IoT -> NF-BoT-IoT   rf_roc               ref=0.5621   new=0.57     diff=+0.0079
+   NF-ToN-IoT -> NF-BoT-IoT   rf_pred_pos          ref=0.0038   new=0.0035   diff=-0.0003
+   NF-ToN-IoT -> NF-UNSW      rf_f1                ref=0.5765   new=0.5906   diff=+0.0141
+   NF-ToN-IoT -> NF-UNSW      rf_roc               ref=0.4726   new=0.4792   diff=+0.0066
+   NF-ToN-IoT -> NF-UNSW      rf_pred_pos          ref=0.0583   new=0.025    diff=-0.0333
+   NF-ToN-IoT -> NF-CIC2018   rf_f1                ref=0.6556   new=0.6882   diff=+0.0326
+   NF-ToN-IoT -> NF-CIC2018   rf_roc               ref=0.877    new=0.8666   diff=-0.0104
+   NF-ToN-IoT -> NF-CIC2018   rf_pred_pos          ref=0.2758   new=0.2284   diff=-0.0474
+   NF-BoT-IoT -> TON_IoT      rf_f1                ref=0.1609   new=0.1306   diff=-0.0303
+   NF-BoT-IoT -> TON_IoT      rf_roc               ref=0.7245   new=0.6713   diff=-0.0532
+   NF-BoT-IoT -> TON_IoT      rf_pred_pos          ref=0.1396   new=0.1013   diff=-0.0383
+   NF-BoT-IoT -> IoT-23       rf_roc               ref=0.6289   new=0.6197   diff=-0.0092
+   NF-BoT-IoT -> IoT-23       dt_roc               ref=0.5731   new=0.5728   diff=-0.0003
+   NF-BoT-IoT -> IoT-23       rf_pred_pos          ref=0.0028   new=0.0026   diff=-0.0002
+   NF-BoT-IoT -> UNSW-NB15    rf_f1                ref=0.3438   new=0.3664   diff=+0.0226
+   NF-BoT-IoT -> UNSW-NB15    rf_roc               ref=0.4107   new=0.4099   diff=-0.0008
+   NF-BoT-IoT -> UNSW-NB15    dt_f1                ref=0.4526   new=0.4535   diff=+0.0009
+   NF-BoT-IoT -> UNSW-NB15    dt_roc               ref=0.4062   new=0.4074   diff=+0.0012
+   NF-BoT-IoT -> UNSW-NB15    rf_pred_pos          ref=0.3827   new=0.3104   diff=-0.0723
+   NF-BoT-IoT -> NF-ToN-IoT   rf_f1                ref=0.6118   new=0.5642   diff=-0.0476
+   NF-BoT-IoT -> NF-ToN-IoT   rf_roc               ref=0.7287   new=0.6657   diff=-0.0630
+   NF-BoT-IoT -> NF-ToN-IoT   dt_f1                ref=0.5931   new=0.5929   diff=-0.0002
+   NF-BoT-IoT -> NF-ToN-IoT   dt_roc               ref=0.5896   new=0.5888   diff=-0.0008
+   NF-BoT-IoT -> NF-ToN-IoT   rf_pred_pos          ref=0.3061   new=0.2501   diff=-0.0560
+   NF-BoT-IoT -> NF-UNSW      rf_f1                ref=0.3108   new=0.384    diff=+0.0732
+   NF-BoT-IoT -> NF-UNSW      rf_roc               ref=0.4709   new=0.4921   diff=+0.0212
+   NF-BoT-IoT -> NF-UNSW      dt_f1                ref=0.3608   new=0.358    diff=-0.0028
+   NF-BoT-IoT -> NF-UNSW      dt_roc               ref=0.4366   new=0.4377   diff=+0.0011
+   NF-BoT-IoT -> NF-UNSW      rf_pred_pos          ref=0.5938   new=0.4469   diff=-0.1469
+   NF-BoT-IoT -> NF-CIC2018   rf_f1                ref=0.5201   new=0.5401   diff=+0.0200
+   NF-BoT-IoT -> NF-CIC2018   rf_roc               ref=0.7816   new=0.7935   diff=+0.0119
+   NF-BoT-IoT -> NF-CIC2018   dt_f1                ref=0.5169   new=0.5172   diff=+0.0003
+   NF-BoT-IoT -> NF-CIC2018   dt_roc               ref=0.6784   new=0.6749   diff=-0.0035
+   NF-BoT-IoT -> NF-CIC2018   rf_pred_pos          ref=0.4713   new=0.4281   diff=-0.0432
+      NF-UNSW -> TON_IoT      rf_f1                ref=0.2782   new=0.304    diff=+0.0258
+      NF-UNSW -> TON_IoT      rf_roc               ref=0.3763   new=0.3933   diff=+0.0170
+      NF-UNSW -> TON_IoT      dt_roc               ref=0.5068   new=0.5066   diff=-0.0002
+      NF-UNSW -> TON_IoT      rf_pred_pos          ref=0.3769   new=0.4206   diff=+0.0437
+      NF-UNSW -> Bot-IoT      rf_f1                ref=0.3021   new=0.3082   diff=+0.0061
+      NF-UNSW -> Bot-IoT      rf_roc               ref=0.2903   new=0.2794   diff=-0.0109
+      NF-UNSW -> Bot-IoT      rf_pred_pos          ref=0.4329   new=0.4456   diff=+0.0127
+      NF-UNSW -> IoT-23       rf_f1                ref=0.072    new=0.071    diff=-0.0010
+      NF-UNSW -> IoT-23       rf_roc               ref=0.3955   new=0.4084   diff=+0.0129
+      NF-UNSW -> IoT-23       rf_pred_pos          ref=0.0457   new=0.047    diff=+0.0013
+      NF-UNSW -> NF-ToN-IoT   rf_f1                ref=0.3387   new=0.432    diff=+0.0933
+      NF-UNSW -> NF-ToN-IoT   rf_roc               ref=0.4684   new=0.4835   diff=+0.0151
+      NF-UNSW -> NF-ToN-IoT   dt_roc               ref=0.3883   new=0.3884   diff=+0.0001
+      NF-UNSW -> NF-ToN-IoT   rf_pred_pos          ref=0.0916   new=0.1692   diff=+0.0776
+      NF-UNSW -> NF-BoT-IoT   rf_f1                ref=0.3235   new=0.3313   diff=+0.0078
+      NF-UNSW -> NF-BoT-IoT   rf_roc               ref=0.5168   new=0.5339   diff=+0.0171
+      NF-UNSW -> NF-BoT-IoT   rf_pred_pos          ref=0.4682   new=0.4868   diff=+0.0186
+      NF-UNSW -> NF-CIC2018   rf_f1                ref=0.3593   new=0.2806   diff=-0.0787
+      NF-UNSW -> NF-CIC2018   rf_roc               ref=0.2085   new=0.2202   diff=+0.0117
+      NF-UNSW -> NF-CIC2018   rf_pred_pos          ref=0.3747   new=0.5347   diff=+0.1600
+   NF-CIC2018 -> TON_IoT      rf_f1                ref=0.1177   new=0.1181   diff=+0.0004
+   NF-CIC2018 -> TON_IoT      rf_roc               ref=0.7031   new=0.6938   diff=-0.0093
+   NF-CIC2018 -> TON_IoT      dt_f1                ref=0.0879   new=0.0878   diff=-0.0001
+   NF-CIC2018 -> TON_IoT      dt_roc               ref=0.6912   new=0.6899   diff=-0.0013
+   NF-CIC2018 -> TON_IoT      rf_pred_pos          ref=0.1006   new=0.1015   diff=+0.0009
+   NF-CIC2018 -> Bot-IoT      rf_f1                ref=0.0087   new=0.0145   diff=+0.0058
+   NF-CIC2018 -> Bot-IoT      rf_roc               ref=0.3317   new=0.3454   diff=+0.0137
+   NF-CIC2018 -> Bot-IoT      rf_pred_pos          ref=0.0086   new=0.0146   diff=+0.0060
+   NF-CIC2018 -> IoT-23       rf_f1                ref=0.1046   new=0.1047   diff=+0.0001
+   NF-CIC2018 -> IoT-23       rf_roc               ref=0.6218   new=0.6467   diff=+0.0249
+   NF-CIC2018 -> UNSW-NB15    rf_roc               ref=0.6458   new=0.6355   diff=-0.0103
+   NF-CIC2018 -> NF-ToN-IoT   rf_f1                ref=0.3491   new=0.3675   diff=+0.0184
+   NF-CIC2018 -> NF-ToN-IoT   rf_roc               ref=0.338    new=0.3512   diff=+0.0132
+   NF-CIC2018 -> NF-ToN-IoT   rf_pred_pos          ref=0.2048   new=0.2253   diff=+0.0205
+   NF-CIC2018 -> NF-BoT-IoT   rf_roc               ref=0.182    new=0.167    diff=-0.0150
+   NF-CIC2018 -> NF-BoT-IoT   rf_pred_pos          ref=0.0393   new=0.0395   diff=+0.0002
+   NF-CIC2018 -> NF-UNSW      rf_f1                ref=0.4991   new=0.5031   diff=+0.0040
+   NF-CIC2018 -> NF-UNSW      rf_roc               ref=0.5679   new=0.5593   diff=-0.0086
+   NF-CIC2018 -> NF-UNSW      rf_pred_pos          ref=0.0006   new=0.0008   diff=+0.0002
+
+No tree/nn/verdict label changed for any direction.
+
+========================================================================================================
+RESULT: baseline DID NOT reproduce exactly. Per CLAUDE.md, results_baseline_check.json is now the reference for this machine - do not build Task B on the documented numbers until this is reviewed.
+========================================================================================================

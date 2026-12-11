@@ -1,0 +1,185 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phase 0 — Guide Briefing</title>
+<style>
+:root{--ink:#14181d;--mut:#5d6673;--line:#dfe3e8;--ok:#0b7a3b;--okbg:#e8f6ed;--bad:#b21f1f;--badbg:#fdecec;--warn:#8a5a00;--warnbg:#fdf3e0;--acc:#1a4fb4;}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f4f6f8}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 24px 80px}
+header{border-bottom:3px solid var(--ink);padding-bottom:16px;margin-bottom:28px}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:-.4px}
+.sub{color:var(--mut);font-size:14px}
+h2{font-size:19px;margin:38px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:15px;margin:22px 0 8px;text-transform:uppercase;letter-spacing:.6px;color:var(--mut)}
+p{margin:10px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef1f4;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px;color:var(--mut)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+tr.hi td{background:var(--okbg);font-weight:600}
+.tag{display:inline-block;padding:1px 7px;border-radius:3px;font-size:11.5px;font-weight:700;letter-spacing:.3px}
+.ok{background:var(--okbg);color:var(--ok)}.bad{background:var(--badbg);color:var(--bad)}.warn{background:var(--warnbg);color:var(--warn)}
+.box{background:#fff;border-left:4px solid var(--acc);padding:14px 18px;margin:16px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.box.rec{border-left-color:var(--ok)}
+.box.dead{border-left-color:var(--bad)}
+.kpi{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+.kpi div{flex:1;min-width:150px;background:#fff;padding:14px;text-align:center;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.kpi b{display:block;font-size:26px;letter-spacing:-1px}
+.kpi span{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
+small{color:var(--mut)}
+@media print{body{background:#fff}.wrap{max-width:none;padding:0}table{box-shadow:none}h2{page-break-after:avoid}}
+</style></head><body><div class="wrap">
+<header>
+<h1>Phase 0 — Guide Briefing</h1>
+<div class="sub">Impact of Model Compression on Cross-Network Generalization in IoT IDS &nbsp;·&nbsp; 19 Aug 2026 &nbsp;·&nbsp; <b>One decision needed: approve Option A</b></div>
+</header>
+
+<div class="kpi">
+<div><b>8</b><span>datasets tested</span></div>
+<div><b>50</b><span>valid directions</span></div>
+<div><b>9</b><span>directions work</span></div>
+<div><b>0</b><span>two-way pairs</span></div>
+<div><b>≈0.25</b><span>gap to study</span></div>
+</div>
+
+<div class="box dead"><b>The plan's 2×2 symmetric design is not achievable.</b> We tested it exhaustively — 8 datasets, 28 pairings, 50 valid directions, 2 model families, 3 seeds, bootstrap CIs. Nine one-way transfers work. No pair works in both directions. <b>The project is still viable</b> — one-way transfer is stable and wide enough to study compression against. Phase 1's 2×2 table becomes a 1×2.</div>
+
+<h2>1. How many datasets, and why they failed</h2>
+<table><tr><th>Stage</th><th class="n">Count</th><th>Which</th></tr>
+<tr><td>In the original plan</td><td class="n">2</td><td>TON_IoT, Bot-IoT</td></tr>
+<tr><td>Downloaded and tested</td><td class="n">8</td><td>+ IoT-23, UNSW-NB15, NF-BoT-IoT-v2, NF-ToN-IoT-v2, NF-UNSW-NB15-v2, NF-CSE-CIC-IDS2018-v2</td></tr>
+<tr><td>Rejected without downloading</td><td class="n">3</td><td>CICIoT2023, CIC-IDS2017, Edge-IIoTset — less schema overlap than IoT-23 already had</td></tr></table>
+
+<table>
+<tr><th>Dataset</th><th>Extractor</th><th class="n">Benign %</th><th>As SOURCE</th><th>As TARGET</th><th>Role</th></tr>
+<tr><td><b>Bot-IoT</b></td><td>Argus</td><td class="n">0.013%</td><td class="n">2 / 6</td><td class="n">0 / 6</td><td><span class="tag ok">SOURCE only</span></td></tr>
+<tr><td><b>TON_IoT</b></td><td>Zeek</td><td class="n">13.18%</td><td class="n">1 / 6</td><td class="n">1 / 6</td><td><span class="tag warn">weak both</span></td></tr>
+<tr><td><b>IoT-23</b></td><td>Zeek</td><td class="n">11.73%</td><td class="n">1 / 7</td><td class="n">1 / 7</td><td><span class="tag warn">weak both</span></td></tr>
+<tr><td>UNSW-NB15</td><td>Argus</td><td class="n">36.09%</td><td class="n">2 / 6</td><td class="n">0 / 6</td><td><span class="tag warn">not IoT</span></td></tr>
+<tr><td>NF-BoT-IoT-v2</td><td>NetFlow</td><td class="n">0.36%</td><td class="n">2 / 6</td><td class="n">0 / 6</td><td><span class="tag ok">SOURCE only</span></td></tr>
+<tr><td>NF-ToN-IoT-v2</td><td>NetFlow</td><td class="n">36.03%</td><td class="n">1 / 6</td><td class="n">2 / 6</td><td><span class="tag warn">weak both</span></td></tr>
+<tr><td>NF-UNSW-NB15-v2</td><td>NetFlow</td><td class="n">96.02%</td><td class="n">0 / 6</td><td class="n">0 / 6</td><td><span class="tag bad">unusable</span></td></tr>
+<tr><td>NF-CSE-CIC-IDS2018-v2</td><td>NetFlow</td><td class="n">88.02%</td><td class="n">0 / 7</td><td class="n">5 / 7</td><td><span class="tag warn">TARGET only</span></td></tr>
+</table>
+<p><small>Pairs sharing an underlying capture (e.g. Bot-IoT ↔ NF-BoT-IoT) are excluded as invalid — hence 50 valid directions from 56.</small></p>
+
+<h3>All 41 failures reduce to three mechanisms</h3>
+<table>
+<tr><th class="n">Dirs</th><th>Mechanism</th><th>Evidence</th></tr>
+<tr><td class="n"><b>12</b></td><td><b>Target has no benign traffic.</b> Bot-IoT 0.013%, NF-BoT-IoT 0.36%.</td><td>macro-F1 arithmetically capped below baseline. Confirmed by oracle threshold tuning — even a cheating model can't clear it.</td></tr>
+<tr><td class="n"><b>22</b></td><td><b>Concept inversion.</b> The same feature means the opposite thing.</td><td>Zeek <code>SF</code> = 94% attack in TON_IoT, 62% <i>benign</i> in IoT-23. TON_IoT attacks are high-volume (AUC 0.74), UNSW-NB15's low-volume (0.24). ROC-AUC &lt; 0.5.</td></tr>
+<tr><td class="n"><b>7</b></td><td><b>Signal dead in target.</b> Features aren't backwards — they're flat.</td><td>IoT-23's best single feature reaches AUC 0.537. Nothing learnable to carry.</td></tr>
+</table>
+
+<div class="box"><b>Why two-way is structurally impossible, not just unlucky.</b> A dataset is a good <i>source</i> by being attack-rich with strong signal — which is exactly what makes it a useless <i>target</i> (no benign class left to score). A dataset is a good <i>target</i> by being benign-heavy and realistic — which starves it as a <i>source</i>. Bot-IoT: 0.013% benign, superb source, impossible target. NF-CIC2018: 88% benign, 5/7 as target, 0/7 as source. <b>We did not run out of datasets — we hit a property of how IDS datasets are built.</b></div>
+
+<h2>2. What works — nine directions</h2>
+<table>
+<tr><th>Source → Target</th><th class="n">macro-F1</th><th class="n">Baseline</th><th class="n">Margin</th><th class="n">ROC-AUC</th><th>Models</th></tr>
+<tr><td>UNSW-NB15 → NF-CIC2018</td><td class="n">0.7579</td><td class="n">0.4681</td><td class="n">+0.2898</td><td class="n">0.840</td><td>RF only</td></tr>
+<tr class="hi"><td>Bot-IoT → IoT-23</td><td class="n">0.7302</td><td class="n">0.4690</td><td class="n">+0.2612</td><td class="n">0.668</td><td>both ✓</td></tr>
+<tr class="hi"><td>Bot-IoT → TON_IoT</td><td class="n">0.7097</td><td class="n">0.4649</td><td class="n">+0.2448</td><td class="n">0.804</td><td>both ✓</td></tr>
+<tr><td>IoT-23 → NF-CIC2018</td><td class="n">0.7044</td><td class="n">0.4681</td><td class="n">+0.2363</td><td class="n">0.894</td><td>DT only</td></tr>
+<tr class="hi"><td>NF-BoT-IoT → NF-ToN-IoT</td><td class="n">0.6118</td><td class="n">0.3903</td><td class="n">+0.2215</td><td class="n">0.729</td><td>both ✓</td></tr>
+<tr><td>NF-ToN-IoT → NF-CIC2018</td><td class="n">0.6556</td><td class="n">0.4681</td><td class="n">+0.1875</td><td class="n">0.877</td><td>both ✓</td></tr>
+<tr><td>TON_IoT → NF-CIC2018</td><td class="n">0.5937</td><td class="n">0.4681</td><td class="n">+0.1256</td><td class="n">0.799</td><td>RF only</td></tr>
+<tr><td>UNSW-NB15 → NF-ToN-IoT</td><td class="n">0.4764</td><td class="n">0.3903</td><td class="n">+0.0861</td><td class="n">0.693</td><td>both ✓</td></tr>
+<tr><td>NF-BoT-IoT → NF-CIC2018</td><td class="n">0.5201</td><td class="n">0.4681</td><td class="n">+0.0520</td><td class="n">0.782</td><td>both ✓</td></tr>
+</table>
+<p><small><b>Caveat we must state:</b> 5 of 9 target NF-CIC2018 (88% benign), where a cautious model is rewarded for doing little. The three highlighted have targets at 11.7%, 13.2% and 36.0% benign. <b>Verified genuine:</b> the five strongest were bootstrapped (1,000 resamples, CI width 0.0041–0.0060) and each beats its own "oracle-inverted" cheating upper bound — so these are real transfer, not lucky thresholds on a backwards ranking. Three earlier candidates were rejected by exactly this check.</small></p>
+
+<h2>3. The three options</h2>
+
+<div class="box rec">
+<h3 style="margin-top:0;color:var(--ok)">Option A — one source, two targets &nbsp;<span class="tag ok">RECOMMENDED</span></h3>
+<p><b>Train on Bot-IoT. Test on TON_IoT and IoT-23.</b></p>
+<table>
+<tr><td>Extra data cost</td><td class="n"><b>0 weeks</b> — all downloaded &amp; preprocessed</td></tr>
+<tr><td>Cross macro-F1</td><td class="n">0.7097 (TON_IoT) · 0.7302 (IoT-23)</td></tr>
+<tr><td>Same-network reference</td><td class="n">0.9603</td></tr>
+<tr><td><b>Generalization gap to study</b></td><td class="n"><b>≈ 0.25</b></td></tr>
+<tr><td>Resolution</td><td class="n">CI width ≤ 0.006 → effects &gt; 0.01 measurable</td></tr>
+<tr><td>Both model families pass</td><td class="n">Yes, on both targets</td></tr>
+<tr><td>IoT framing intact</td><td class="n">Yes — all three are IoT testbeds</td></tr>
+</table>
+<p>Phases 2–5 (compression, Pi deployment, evaluation) unaffected. <b>We gain something:</b> two independent gap-vs-compression curves instead of one, so the headline claim is replicated rather than single-shot. <b>Optional +2 days:</b> add NF-BoT-IoT → NF-ToN-IoT — same conclusion under a completely different feature extractor.</p>
+</div>
+
+<div class="box">
+<h3 style="margin-top:0">Option B — the transfer-panel study</h3>
+<p>Use all 9 working directions and ask which <i>kinds</i> of transfer survive compression. Turns a compression paper into a compression-under-distribution-shift paper.</p>
+<p><b>Cost</b> ~3 extra weeks. <b>Risk</b> 5 of 9 lean on the 88%-benign target, which is a reviewer's first question; and Member D's Pi work waits on a larger training matrix. <b>Upside</b> a stronger contribution if Phase 3 finishes on time.</p>
+</div>
+
+<div class="box">
+<h3 style="margin-top:0">Option C — drop cross-network entirely &nbsp;<span class="tag warn">fallback only</span></h3>
+<p>Same-network compression study on TON_IoT alone. Safe, deliverable, and it abandons the part of the title that makes the project novel. <b>Not needed</b> — Option A works. Listed so the guide can see it was considered.</p>
+</div>
+
+<div class="box dead">
+<h3 style="margin-top:0;color:var(--bad)">Closed — the original symmetric 2×2</h3>
+<p>25 valid pairs, 50 directions, 0 two-way. Not a modelling failure and not fixable with more datasets.</p>
+</div>
+
+<h2>4. Datasets to use, concretely</h2>
+<table>
+<tr><th>Role</th><th>Dataset</th><th>Why</th></tr>
+<tr class="hi"><td>SOURCE</td><td>Bot-IoT (5% subset, all 4 files, shuffled)</td><td>Only dataset transferring to more than one IoT target with both model families</td></tr>
+<tr class="hi"><td>TARGET 1</td><td>TON_IoT (sampled across all 23 shards)</td><td>13.18% benign, IoT testbed, 0.7097</td></tr>
+<tr class="hi"><td>TARGET 2</td><td>IoT-23 (full attack taxonomy)</td><td>11.73% benign, <i>independent lab</i> (Stratosphere, not UNSW), 0.7302</td></tr>
+<tr><td><i>optional</i></td><td>NF-BoT-IoT → NF-ToN-IoT</td><td>Different feature extractor, same conclusion</td></tr>
+</table>
+<table>
+<tr><th>Do NOT use</th><th>Reason</th></tr>
+<tr><td>Anything <i>into</i> Bot-IoT / NF-BoT-IoT</td><td>0.013% / 0.36% benign — arithmetically impossible</td></tr>
+<tr><td>UNSW-NB15, NF-UNSW-NB15</td><td>Enterprise traffic, not IoT — weakens the title. NF-UNSW works in neither role (0/12)</td></tr>
+<tr><td>TON_IoT as a source</td><td>1 of 6; teaches "large flow = attack", wrong in every other testbed</td></tr>
+<tr><td>NF-CIC2018-target results as headline</td><td>Supporting evidence only, with the 88%-benign caveat stated</td></tr>
+</table>
+
+<h2>5. Five claims Phase 0 supports</h2>
+<table>
+<tr><td class="n">1</td><td><b>Cross-network IDS transfer is asymmetric.</b> Direction matters, and most published work reports one direction without saying which.</td></tr>
+<tr><td class="n">2</td><td><b>A dataset below ~1% benign cannot be a cross-network target at all</b>, regardless of model quality. Bot-IoT is widely used this way.</td></tr>
+<tr><td class="n">3</td><td><b>Schema compatibility ≠ label compatibility.</b> IoT-23 and TON_IoT share an identical Zeek feature space, code for code, and still invert.</td></tr>
+<tr><td class="n">4</td><td><b>Neither does shared provenance.</b> UNSW-NB15 is from the same lab as both TON_IoT and Bot-IoT and still inverts.</td></tr>
+<tr><td class="n">5</td><td><b>A per-feature AUC screen predicts transfer before any model is trained.</b> Costs minutes; correctly predicted the UNSW-NB15 failure in advance.</td></tr>
+</table>
+<p><small>Also: <b>domain-classifier AUC does not predict transferability.</b> Both working pairs sit at ≈0.999 — near-perfectly separable — and transfer usefully anyway. It measures covariate shift, the wrong thing.</small></p>
+
+<h2>6. Corrections made during Phase 0</h2>
+<p><small>All caught internally, before any result left the team. Logged in <code>07_CHANGELOG.md</code> rather than erased.</small></p>
+<table>
+<tr><th>Error</th><th>Impact</th><th>Fix</th></tr>
+<tr><td>Used 21,601-row Bot-IoT "Ground Truth" stand-in (98.9% TCP vs real 54% UDP)</td><td>Reversed the Gate 1 verdict once real data arrived</td><td>Downloaded the real 5% subset</td></tr>
+<tr><td>Deduplicated the cross-network <b>target</b></td><td>Distorted every figure by up to −0.311</td><td>Rule 3b — never dedup a target</td></tr>
+<tr><td>Baseline = always-predict-attack only</td><td>Understated the bar; one verdict flipped PASS → INVERTED</td><td>Rule 6 — max(always-attack, always-benign)</td></tr>
+<tr><td>Trusted a 4-capture IoT-23 sample that was ~99% C&amp;C</td><td>Scored 0.8520; full taxonomy gave 0.1839</td><td>Rule 8 — verify attack-type coverage</td></tr>
+<tr><td>Documented an unmeasured claim ("0 of 6 opposite")</td><td>Actual measurement is 1 of 6</td><td>Corrected across 04/05/06/07</td></tr>
+</table>
+<p><small><b>Known open issue:</b> the Rule 9 screen has a false negative — it detects <i>inverted</i> features but not <i>dead</i> ones, so it passes pairs that fail by Mechanism 3. A second condition is drafted, not yet validated.</small></p>
+
+<h2>7. What we need from this meeting</h2>
+<table>
+<tr><th class="n">#</th><th>Ask</th><th>Blocking?</th></tr>
+<tr><td class="n">1</td><td><b>Approve Option A</b> (or direct us to B / C)</td><td><span class="tag bad">YES</span> Phase 0 can't close; Member B can't build the Phase 1 harness</td></tr>
+<tr><td class="n">2</td><td>Confirm the two-way negative result is written up as a <i>contribution</i>, not dropped</td><td>Affects paper structure</td></tr>
+<tr><td class="n">3</td><td>Confirm NF-CIC2018 results may appear as supporting evidence with the caveat</td><td>Minor</td></tr>
+</table>
+<p>Everything else in Phase 0 is done. All measurement complete; the shared preprocessing module (<code>scripts/edi_data.py</code>) is written and smoke-tested. The only remaining engineering task — running it over all 23 TON_IoT shards and 4 Bot-IoT files to emit the final versioned aligned dataset — is mechanical, under a day.</p>
+
+<h2>8. If the guide asks for detail</h2>
+<table>
+<tr><th>Question</th><th>Document</th></tr>
+<tr><td>"Show me the raw numbers"</td><td><code>04_RESULTS.md</code>, <code>evidence/transfer_matrix_8datasets.html</code></td></tr>
+<tr><td>"Why did each pair fail?"</td><td><code>evidence/pair_diagnosis.html</code> — all 28 pairs, per direction</td></tr>
+<tr><td>"How do you know it isn't a threshold artifact?"</td><td><code>scripts/passes_ci.json</code> — bootstrap CIs + oracle-inverted checks</td></tr>
+<tr><td>"What exactly is on disk?"</td><td><code>01_DATA_INVENTORY.md</code></td></tr>
+<tr><td>"How will four people stay consistent?"</td><td><code>06_PREPROCESSING_CONTRACT.md</code> — binding, 10 rules</td></tr>
+<tr><td>"What went wrong along the way?"</td><td><code>07_CHANGELOG.md</code></td></tr>
+</table>
+
+<p style="margin-top:40px;color:var(--mut);font-size:12px;border-top:1px solid var(--line);padding-top:12px">
+Generated from <code>scripts/full8.json</code> (56 directions), <code>scripts/pairs.json</code> (28 pairings), <code>scripts/passes_ci.json</code> (bootstrap CIs). Seeds: sample 7, split 11, model 0/1/2. Six aligned features: proto, duration, src_bytes, dst_bytes, src_pkts, dst_pkts. Natural (non-deduplicated) targets throughout.
+</p>
+</div></body></html>

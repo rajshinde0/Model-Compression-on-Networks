@@ -1,0 +1,102 @@
+{
+ "_comment": "Single config file driving the whole Phase 2 sweep (plan requirement). Edit this, not the script. Spec: ../01_COMPRESSION_SWEEP_SPEC.md",
+ "data_version_expected": "v2.1-2026-09-06",
+ "seeds_triple": { "sample": 7, "split": 11 },
+
+ "sources": ["Bot-IoT", "NF-BoT-IoT", "NF-ToN-IoT"],
+ "_sources_note": "3 sources, not 4. Gate 2 froze the population at 4 directions drawn from these 3; UNSW-NB15 is no longer the source of any surviving direction. Spec S2.",
+
+ "representative_dataset": {
+  "n_samples": 200,
+  "drawn_from": "source calibration holdout split (harness.CALIB_FRACTION, split seed 11)",
+  "_rule": "Rule 11 / CLAUDE.md item 2 - NEVER the target"
+ },
+
+ "mlp": {
+  "family": "keras_mlp",
+  "architecture": "128,64,32",
+  "hidden_sizes": [128, 64, 32],
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "techniques": {
+   "fp32_tflite": {
+    "enabled": true,
+    "_why": "needed for MEASURED fp32 on-disk size (resolves the PI_SETUP.md 34.1 KB open question) and because LiteRT on the Pi cannot run a .keras file"
+   },
+   "ptq_int8": {
+    "enabled": true,
+    "io_dtype": "float32",
+    "_why": "ACCURACY artifact. Matches mde_pilot.py exactly, so acceptance criterion 3 can regression-check against results_mde_pilot.json"
+   },
+   "ptq_int8_io": {
+    "enabled": true,
+    "io_dtype": "int8",
+    "_why": "DEPLOYMENT artifact. Matches the 26 Sep Pi smoke test; removes the Python-side float->int conversion that dominates per-flow latency"
+   },
+   "qat_int8": {
+    "enabled": true,
+    "finetune_epochs": 10,
+    "batch_size": 256,
+    "_why": "quantization-aware training, fine-tuned from the fp32 parent's weights so the paired design survives"
+   },
+   "prune": {
+    "enabled": true,
+    "levels": [0.2, 0.4, 0.6, 0.8],
+    "finetune_epochs": 15,
+    "batch_size": 256,
+    "_why": "magnitude pruning + fine-tune (NOT one-shot zeroing, which would make pruning look artificially destructive)"
+   },
+   "prune_then_int8": {
+    "enabled": true,
+    "_why": "ENABLED 4 Nov on measurement, not assumption. Verified on Bot-IoT seed 0: pruning to 80% sparsity produces a .tflite of 49,096 bytes - BYTE-IDENTICAL to the unpruned fp32 model. Sparse weights are stored densely and dense kernels mean identical compute, so a pruned-only variant is indistinguishable from fp32 on every Phase 4 metric (size, latency, throughput, memory). Without this combination the entire pruning arm contributes nothing measurable to Phase 4. Costs one extra conversion per pruned model when run inline (~2 min); adding it later would mean redoing 120 fine-tunes (~24 min). Revertible by deleting the *__prune-NN-int8.tflite artifacts and re-running the accounting."
+   }
+  }
+ },
+
+ "mlp_reference": {
+  "family": "keras_mlp",
+  "architecture": "32,16",
+  "hidden_sizes": [32, 16],
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "_why": "OPTIONAL arm, spec S7. MLP(32,16) is 865 params and was the BEST transferer in the Phase 1 sweep (4 of 6 directions), but 04_MLP_ARCHITECTURE_DECISION.md S6 argues its compression is unmeasurable. Phase 2 measured flatbuffer overhead at ~4,751 bytes - a far larger FRACTION of an 865-param model than of an 11,649-param one - so running the same grid here converts that argument into a measurement. Not a Phase 4 deployment subject; the accuracy reference only.",
+  "techniques": {
+   "fp32_tflite": { "enabled": true },
+   "ptq_int8": { "enabled": true, "io_dtype": "float32" },
+   "ptq_int8_io": { "enabled": true, "io_dtype": "int8" },
+   "qat_int8": { "enabled": true, "finetune_epochs": 10, "batch_size": 256 },
+   "prune": { "enabled": true, "levels": [0.2, 0.4, 0.6, 0.8], "finetune_epochs": 15, "batch_size": 256 },
+   "prune_then_int8": { "enabled": true }
+  }
+ },
+
+ "logistic_regression": {
+  "family": "logistic_regression",
+  "architecture": "default",
+  "seeds": [0, 1, 2],
+  "techniques": {
+   "wq_int8": {
+    "enabled": true,
+    "scheme": "symmetric per-tensor",
+    "_why": "plan: LR compresses by weight quantization only - no pruning grid, no QAT. 10 parameters; expected unmeasurable, and recording that asymmetry IS the deliverable"
+   }
+  }
+ },
+
+ "decision_tree": {
+  "family": "decision_tree",
+  "architecture": "default",
+  "seeds": [0, 1, 2],
+  "techniques": {
+   "ccp": {
+    "enabled": true,
+    "target_node_reductions": [0.2, 0.4, 0.6, 0.8],
+    "_why": "cost-complexity pruning - the true analogue of magnitude pruning. Alphas chosen from sklearn's own cost_complexity_pruning_path to land nearest these node-count reductions, so DT's axis is comparable to the MLP's sparsity axis. Approved 4 Nov."
+   }
+  }
+ },
+
+ "acceptance": {
+  "sparsity_tolerance": 0.02,
+  "ptq_regression_tolerance": 0.0001,
+  "ptq_regression_reference": "../../Phase 1/scripts/results_mde_pilot.json"
+ }
+}

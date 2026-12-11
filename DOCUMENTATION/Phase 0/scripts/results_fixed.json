@@ -1,0 +1,26 @@
+{
+ "RandomForest(120)": {
+  "same_TON": 0.9883,
+  "same_IOT": 0.9452,
+  "TON2IOT_natural": 0.1839,
+  "TON2IOT_natural_auc": 0.2417,
+  "TON2IOT_dedup": 0.495,
+  "TON2IOT_dedup_auc": 0.2682,
+  "IOT2TON_natural": 0.1457,
+  "IOT2TON_natural_auc": 0.7801,
+  "IOT2TON_dedup": 0.1334,
+  "IOT2TON_dedup_auc": 0.6761
+ },
+ "DecisionTree(d=8)": {
+  "same_TON": 0.956,
+  "same_IOT": 0.9421,
+  "TON2IOT_natural": 0.1672,
+  "TON2IOT_natural_auc": 0.182,
+  "TON2IOT_dedup": 0.3283,
+  "TON2IOT_dedup_auc": 0.4532,
+  "IOT2TON_natural": 0.2944,
+  "IOT2TON_natural_auc": 0.723,
+  "IOT2TON_dedup": 0.3083,
+  "IOT2TON_dedup_auc": 0.5554
+ }
+}

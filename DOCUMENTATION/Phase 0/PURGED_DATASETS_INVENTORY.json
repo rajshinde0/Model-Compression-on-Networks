@@ -1,0 +1,57 @@
+{
+ "purged": "2026-11-08",
+ "what": "the raw Datasets/ tree",
+ "why": "Phases 2-5 and Security reference it in ZERO scripts; everything runs on the 22.2 MB DOCUMENTATION/Phase 0/frozen/ parquet set. All 8 datasets are public and re-downloadable; frozen/ is not.",
+ "kept": "DOCUMENTATION/Phase 0/frozen/ -- hashes in FROZEN_HASHES_PRE_PURGE.json",
+ "entries": {
+  ".claude": {
+   "gb": 0.0,
+   "dir": true
+  },
+  "BOT_IOT": {
+   "gb": 20.947,
+   "dir": true
+  },
+  "IOT_23": {
+   "gb": 35.436,
+   "dir": true
+  },
+  "NF-BoT-IoT-v2": {
+   "gb": 5.632,
+   "dir": true
+  },
+  "NF-CSE-CIC-IDS2018-v2": {
+   "gb": 3.0,
+   "dir": true
+  },
+  "NF-ToN-IoT-v2": {
+   "gb": 2.493,
+   "dir": true
+  },
+  "NF-UNSW-NB15-v2": {
+   "gb": 0.412,
+   "dir": true
+  },
+  "NF_sampled": {
+   "gb": 0.647,
+   "dir": true
+  },
+  "TON_IOT[Kaggle]": {
+   "gb": 0.028,
+   "dir": true
+  },
+  "TON_IOT[USNW]": {
+   "gb": 20.0,
+   "dir": true
+  },
+  "UNSW_NB15": {
+   "gb": 0.044,
+   "dir": true
+  },
+  "dataset_analysis.md": {
+   "gb": 0.0,
+   "dir": false
+  }
+ },
+ "total_gb": 88.64
+}

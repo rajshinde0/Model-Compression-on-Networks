@@ -1,0 +1,344 @@
+{
+ "generated": "2026-11-04 20:32:43",
+ "data_version": "v2.1-2026-09-06",
+ "n_variants": 783,
+ "n_variants_primary_arm": 423,
+ "n_variants_mlp32_optional_arm": 360,
+ "coverage_note": "criteria 1/2/4/5/6 cover both arms; criterion 3 keys on the (128,64,32) arm, the only one with an MDE-pilot reference",
+ "criteria": {
+  "1_paired_design_integrity": {
+   "pass": true,
+   "n_variants": 783,
+   "problems": []
+  },
+  "2_phase1_parents_untouched": {
+   "pass": true,
+   "n_files": 144,
+   "changed": []
+  },
+  "3_ptq_regression_vs_mde_pilot": {
+   "pass": true,
+   "tolerance": 0.0001,
+   "n_compared": 40,
+   "flagged": [],
+   "comparisons": [
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 0,
+     "mde_pilot_int8_f1": 0.7368,
+     "phase2_ptq_f1": 0.7368,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 1,
+     "mde_pilot_int8_f1": 0.7366,
+     "phase2_ptq_f1": 0.7366,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 2,
+     "mde_pilot_int8_f1": 0.7367,
+     "phase2_ptq_f1": 0.7367,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 3,
+     "mde_pilot_int8_f1": 0.7364,
+     "phase2_ptq_f1": 0.7364,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 4,
+     "mde_pilot_int8_f1": 0.7351,
+     "phase2_ptq_f1": 0.7351,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 5,
+     "mde_pilot_int8_f1": 0.7361,
+     "phase2_ptq_f1": 0.7361,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 6,
+     "mde_pilot_int8_f1": 0.737,
+     "phase2_ptq_f1": 0.737,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 7,
+     "mde_pilot_int8_f1": 0.7361,
+     "phase2_ptq_f1": 0.7361,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 8,
+     "mde_pilot_int8_f1": 0.7369,
+     "phase2_ptq_f1": 0.7369,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "seed": 9,
+     "mde_pilot_int8_f1": 0.7364,
+     "phase2_ptq_f1": 0.7364,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 0,
+     "mde_pilot_int8_f1": 0.5982,
+     "phase2_ptq_f1": 0.5982,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 1,
+     "mde_pilot_int8_f1": 0.5837,
+     "phase2_ptq_f1": 0.5837,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 2,
+     "mde_pilot_int8_f1": 0.6008,
+     "phase2_ptq_f1": 0.6008,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 3,
+     "mde_pilot_int8_f1": 0.5959,
+     "phase2_ptq_f1": 0.5959,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 4,
+     "mde_pilot_int8_f1": 0.5886,
+     "phase2_ptq_f1": 0.5886,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 5,
+     "mde_pilot_int8_f1": 0.5914,
+     "phase2_ptq_f1": 0.5914,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 6,
+     "mde_pilot_int8_f1": 0.6014,
+     "phase2_ptq_f1": 0.6014,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 7,
+     "mde_pilot_int8_f1": 0.5969,
+     "phase2_ptq_f1": 0.5969,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 8,
+     "mde_pilot_int8_f1": 0.5918,
+     "phase2_ptq_f1": 0.5918,
+     "diff": 0.0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "seed": 9,
+     "mde_pilot_int8_f1": 0.5868,
+     "phase2_ptq_f1": 0.5868,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 0,
+     "mde_pilot_int8_f1": 0.5259,
+     "phase2_ptq_f1": 0.5259,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 1,
+     "mde_pilot_int8_f1": 0.5351,
+     "phase2_ptq_f1": 0.5351,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 2,
+     "mde_pilot_int8_f1": 0.4178,
+     "phase2_ptq_f1": 0.4178,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 3,
+     "mde_pilot_int8_f1": 0.537,
+     "phase2_ptq_f1": 0.537,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 4,
+     "mde_pilot_int8_f1": 0.418,
+     "phase2_ptq_f1": 0.418,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 5,
+     "mde_pilot_int8_f1": 0.5367,
+     "phase2_ptq_f1": 0.5367,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 6,
+     "mde_pilot_int8_f1": 0.4168,
+     "phase2_ptq_f1": 0.4168,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 7,
+     "mde_pilot_int8_f1": 0.5356,
+     "phase2_ptq_f1": 0.5356,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 8,
+     "mde_pilot_int8_f1": 0.423,
+     "phase2_ptq_f1": 0.423,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "seed": 9,
+     "mde_pilot_int8_f1": 0.5383,
+     "phase2_ptq_f1": 0.5383,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 0,
+     "mde_pilot_int8_f1": 0.5923,
+     "phase2_ptq_f1": 0.5923,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 1,
+     "mde_pilot_int8_f1": 0.6309,
+     "phase2_ptq_f1": 0.6309,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 2,
+     "mde_pilot_int8_f1": 0.629,
+     "phase2_ptq_f1": 0.629,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 3,
+     "mde_pilot_int8_f1": 0.58,
+     "phase2_ptq_f1": 0.58,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 4,
+     "mde_pilot_int8_f1": 0.5971,
+     "phase2_ptq_f1": 0.5971,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 5,
+     "mde_pilot_int8_f1": 0.6644,
+     "phase2_ptq_f1": 0.6644,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 6,
+     "mde_pilot_int8_f1": 0.6367,
+     "phase2_ptq_f1": 0.6367,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 7,
+     "mde_pilot_int8_f1": 0.6489,
+     "phase2_ptq_f1": 0.6489,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 8,
+     "mde_pilot_int8_f1": 0.6063,
+     "phase2_ptq_f1": 0.6063,
+     "diff": 0.0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "seed": 9,
+     "mde_pilot_int8_f1": 0.5875,
+     "phase2_ptq_f1": 0.5875,
+     "diff": 0.0
+    }
+   ]
+  },
+  "4_sparsity_achieved": {
+   "pass": true,
+   "tolerance": 0.02,
+   "n_pruned_variants": 480,
+   "flagged": []
+  },
+  "5_accounting_complete": {
+   "pass": true,
+   "n_variants": 783,
+   "required_fields": {
+    "keras_mlp": [
+     "params_total",
+     "params_nonzero",
+     "macs_dense",
+     "file_bytes"
+    ],
+    "logistic_regression": [
+     "params_total",
+     "file_bytes",
+     "weights_bytes_theoretical"
+    ],
+    "decision_tree": [
+     "node_count",
+     "max_depth_actual",
+     "file_bytes"
+    ]
+   },
+   "missing": []
+  },
+  "6_rule11_representative_dataset": {
+   "pass": true,
+   "representative_dataset_source": "source calibration holdout split (harness.CALIB_FRACTION, split seed 11)",
+   "qat_exception": "QAT carries quantization ranges learned during training; nothing to calibrate. Rule 11's purpose (never calibrate on the target) is met by a different mechanism.",
+   "problems": []
+  }
+ },
+ "all_criteria_pass": true
+}

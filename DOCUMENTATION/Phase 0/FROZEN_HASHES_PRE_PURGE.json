@@ -1,0 +1,89 @@
+{
+ "taken": "2026-11-08",
+ "why": "Integrity record made immediately BEFORE deleting the raw Datasets/ tree. After this deletion frozen/ cannot be re-derived locally; these hashes are the proof that what remains is what every published result was computed from.",
+ "files": {
+  "MANIFEST.json": {
+   "bytes": 4689,
+   "sha256": "6691c22e22dd49a360562c5457ab618ffe4010f2d2bd5c60673eb60207fba582"
+  },
+  "MANIFEST.v2.0.bak.json": {
+   "bytes": 2546,
+   "sha256": "fdc2c885355a7ba3d673bf9144facbf1725ee652a8ee889e14c52e3b607cb361"
+  },
+  "README.md": {
+   "bytes": 3405,
+   "sha256": "ccdc4f92c4045636583d34c6625d28f03d0bb47a632cb67635b536cb03d18a3b"
+  },
+  "source_Bot-IoT.parquet": {
+   "bytes": 1924039,
+   "sha256": "5faaa74a024650fea95f1976f7475b0fbdf23f2e9f5cea9bdb84d5e83ea8d722"
+  },
+  "source_IoT-23.parquet": {
+   "bytes": 1308843,
+   "sha256": "8b73e3e1497b649bc4394d9da82222501c464ce3edb611f3b31b7805c1440b0d"
+  },
+  "source_NF-BoT-IoT.parquet": {
+   "bytes": 418785,
+   "sha256": "d84266f2f3ba90e2384ffee94fb72632d6269d7b29691ab797a176abfe4815af"
+  },
+  "source_NF-BoT-IoT.v2.0.bak.parquet": {
+   "bytes": 88394,
+   "sha256": "a213569fb92977100185cf08c2091991dd16166b81ad11605a565f0db7b12610"
+  },
+  "source_NF-CIC2018.parquet": {
+   "bytes": 1033578,
+   "sha256": "30f71e29fcdb30fac5507c5fc2975b93ae35a4ce98f8b8aaf01dfa2bcfd053a4"
+  },
+  "source_NF-ToN-IoT.parquet": {
+   "bytes": 686310,
+   "sha256": "db432b1af94b3bc9ceb029995723a48ba7639686ff87cd49821db683e900286e"
+  },
+  "source_NF-UNSW.parquet": {
+   "bytes": 459556,
+   "sha256": "7c9e0776014f29ef593f798519542d35641e51605b5fc0168a4c4d493d019ff6"
+  },
+  "source_TON_IoT.parquet": {
+   "bytes": 2041677,
+   "sha256": "f19a9304e483067d0d6567b54191924f7062602b602f341dee3b3f91425bac65"
+  },
+  "source_UNSW-NB15.parquet": {
+   "bytes": 1951592,
+   "sha256": "1e2a806bbb50775ff03940dce59948cb77d83b8c592266f325a2e20800797a34"
+  },
+  "target_Bot-IoT.parquet": {
+   "bytes": 2617027,
+   "sha256": "915e50a45f63a82ec99c53337420253859b4a6dfd00339170f1c46fac8569383"
+  },
+  "target_IoT-23.parquet": {
+   "bytes": 719719,
+   "sha256": "399541e76cceb1fdae97a89ed7212d9b4514288a7ce107a345862055726a2dd4"
+  },
+  "target_NF-BoT-IoT.parquet": {
+   "bytes": 881935,
+   "sha256": "25348528d335c9fa2ddf0addc52d1c2e2a159b220a54a5b1f40a9a552623431f"
+  },
+  "target_NF-CIC2018.parquet": {
+   "bytes": 1612176,
+   "sha256": "500800c7d85d0dcfb5ca67d084d89614c2f1a73badfb0fc44f5b434501d59f54"
+  },
+  "target_NF-ToN-IoT.parquet": {
+   "bytes": 1268115,
+   "sha256": "d0aac8c3f69b6c0b9b109ee213e7e63e5aa931108409ac05a31b443aa170dac2"
+  },
+  "target_NF-UNSW.parquet": {
+   "bytes": 1549933,
+   "sha256": "760443dd2a1f7029cc89b66867797ab28226797a649581709ee9ac6916c02039"
+  },
+  "target_TON_IoT.parquet": {
+   "bytes": 1959610,
+   "sha256": "a8f82ea4a4d2321a379c0330552ed6aff040985c2be39b55ef533c4a1ee352e3"
+  },
+  "target_UNSW-NB15.parquet": {
+   "bytes": 2790483,
+   "sha256": "d0d6032153a7db15d5be0ced173a01f1ada16bf56f476a1fe9dfddc41fe6f671"
+  }
+ },
+ "n_files": 20,
+ "total_bytes": 23322412,
+ "manifest_version": "v2.1-2026-09-06"
+}

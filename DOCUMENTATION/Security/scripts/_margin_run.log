@@ -1,0 +1,611 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793861229.013753    8960 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793861233.023504    8960 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+354 variants selected (354 to do); subsample 2048 flows/cell
+  [1/354] decision_tree     ccp              0.4  default     same ->Bot-IoT     | elig  2048 | unreach   8.5% | calls 22
+  [1/354] decision_tree     ccp              0.4  default     cross->IoT-23      | elig  2048 | unreach  99.8% | calls 22
+  [1/354] decision_tree     ccp              0.4  default     cross->TON_IoT     | elig  2048 | unreach  89.0% | calls 22
+  [2/354] decision_tree     ccp              0.4  default     same ->Bot-IoT     | elig  2048 | unreach   8.7% | calls 22
+  [2/354] decision_tree     ccp              0.4  default     cross->IoT-23      | elig  2048 | unreach  99.3% | calls 22
+  [2/354] decision_tree     ccp              0.4  default     cross->TON_IoT     | elig  2048 | unreach  88.7% | calls 22
+  [3/354] decision_tree     ccp              0.4  default     same ->Bot-IoT     | elig  2048 | unreach   9.6% | calls 22
+  [3/354] decision_tree     ccp              0.4  default     cross->IoT-23      | elig  2048 | unreach  99.5% | calls 22
+  [3/354] decision_tree     ccp              0.4  default     cross->TON_IoT     | elig  2048 | unreach  89.5% | calls 22
+  [4/354] decision_tree     ccp              0.4  default     same ->NF-BoT-IoT  | elig  2048 | unreach  38.9% | calls 22
+  [4/354] decision_tree     ccp              0.4  default     cross->NF-ToN-IoT  | elig  2048 | unreach  25.3% | calls 22
+  [5/354] decision_tree     ccp              0.4  default     same ->NF-BoT-IoT  | elig  2048 | unreach  38.4% | calls 22
+  [5/354] decision_tree     ccp              0.4  default     cross->NF-ToN-IoT  | elig  2048 | unreach  23.9% | calls 22
+  [6/354] decision_tree     ccp              0.4  default     same ->NF-BoT-IoT  | elig  2048 | unreach  37.7% | calls 22
+  [6/354] decision_tree     ccp              0.4  default     cross->NF-ToN-IoT  | elig  2048 | unreach  24.5% | calls 22
+  [7/354] decision_tree     ccp              0.4  default     same ->NF-ToN-IoT  | elig  2048 | unreach  17.2% | calls 22
+  [7/354] decision_tree     ccp              0.4  default     cross->NF-CIC2018  | elig  2048 | unreach   0.7% | calls 22
+  [8/354] decision_tree     ccp              0.4  default     same ->NF-ToN-IoT  | elig  2048 | unreach  16.9% | calls 22
+  [8/354] decision_tree     ccp              0.4  default     cross->NF-CIC2018  | elig  2048 | unreach   0.5% | calls 22
+  [9/354] decision_tree     ccp              0.4  default     same ->NF-ToN-IoT  | elig  2048 | unreach  16.0% | calls 22
+  [9/354] decision_tree     ccp              0.4  default     cross->NF-CIC2018  | elig  2048 | unreach   1.0% | calls 22
+  [10/354] decision_tree     ccp              0.6  default     same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [10/354] decision_tree     ccp              0.6  default     cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [10/354] decision_tree     ccp              0.6  default     cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [11/354] decision_tree     ccp              0.6  default     same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [11/354] decision_tree     ccp              0.6  default     cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [11/354] decision_tree     ccp              0.6  default     cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [12/354] decision_tree     ccp              0.6  default     same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [12/354] decision_tree     ccp              0.6  default     cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [12/354] decision_tree     ccp              0.6  default     cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [13/354] decision_tree     ccp              0.6  default     same ->NF-BoT-IoT  | elig  2048 | unreach  37.9% | calls 22
+  [13/354] decision_tree     ccp              0.6  default     cross->NF-ToN-IoT  | elig  2048 | unreach  26.3% | calls 22
+  [14/354] decision_tree     ccp              0.6  default     same ->NF-BoT-IoT  | elig  2048 | unreach  38.0% | calls 22
+  [14/354] decision_tree     ccp              0.6  default     cross->NF-ToN-IoT  | elig  2048 | unreach  25.1% | calls 22
+  [15/354] decision_tree     ccp              0.6  default     same ->NF-BoT-IoT  | elig  2048 | unreach  40.0% | calls 22
+  [15/354] decision_tree     ccp              0.6  default     cross->NF-ToN-IoT  | elig  2048 | unreach  26.0% | calls 22
+  [16/354] decision_tree     ccp              0.6  default     same ->NF-ToN-IoT  | elig  2048 | unreach  10.1% | calls 22
+  [16/354] decision_tree     ccp              0.6  default     cross->NF-CIC2018  | elig  2048 | unreach   0.4% | calls 22
+  [17/354] decision_tree     ccp              0.6  default     same ->NF-ToN-IoT  | elig  2048 | unreach   9.2% | calls 22
+  [17/354] decision_tree     ccp              0.6  default     cross->NF-CIC2018  | elig  2048 | unreach   0.8% | calls 22
+  [18/354] decision_tree     ccp              0.6  default     same ->NF-ToN-IoT  | elig  2048 | unreach  18.8% | calls 22
+  [18/354] decision_tree     ccp              0.6  default     cross->NF-CIC2018  | elig  2048 | unreach   1.1% | calls 22
+  [19/354] decision_tree     ccp              0.8  default     same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [19/354] decision_tree     ccp              0.8  default     cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [19/354] decision_tree     ccp              0.8  default     cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [20/354] decision_tree     ccp              0.8  default     same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [20/354] decision_tree     ccp              0.8  default     cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [20/354] decision_tree     ccp              0.8  default     cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [21/354] decision_tree     ccp              0.8  default     same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [21/354] decision_tree     ccp              0.8  default     cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [21/354] decision_tree     ccp              0.8  default     cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [22/354] decision_tree     ccp              0.8  default     same ->NF-BoT-IoT  | elig  2048 | unreach  50.4% | calls 22
+  [22/354] decision_tree     ccp              0.8  default     cross->NF-ToN-IoT  | elig  2048 | unreach  85.4% | calls 22
+  [23/354] decision_tree     ccp              0.8  default     same ->NF-BoT-IoT  | elig  2048 | unreach  50.8% | calls 22
+  [23/354] decision_tree     ccp              0.8  default     cross->NF-ToN-IoT  | elig  2048 | unreach  84.6% | calls 22
+  [24/354] decision_tree     ccp              0.8  default     same ->NF-BoT-IoT  | elig  2048 | unreach  51.1% | calls 22
+  [24/354] decision_tree     ccp              0.8  default     cross->NF-ToN-IoT  | elig  2048 | unreach  84.1% | calls 22
+  [25/354] decision_tree     ccp              0.8  default     same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 18
+  [25/354] decision_tree     ccp              0.8  default     cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 18
+  [26/354] decision_tree     ccp              0.8  default     same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 19
+  [26/354] decision_tree     ccp              0.8  default     cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 18
+  [27/354] decision_tree     ccp              0.8  default     same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 18
+  [27/354] decision_tree     ccp              0.8  default     cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 18
+  [28/354] decision_tree     fp32             None default     same ->Bot-IoT     | elig  2048 | unreach  99.8% | calls 22
+  [28/354] decision_tree     fp32             None default     cross->IoT-23      | elig  2048 | unreach  99.6% | calls 22
+  [28/354] decision_tree     fp32             None default     cross->TON_IoT     | elig  2048 | unreach  92.8% | calls 22WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+I0000 00:00:1793861314.712342    8960 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\optimizers\__init__.py:317: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+  [29/354] decision_tree     fp32             None default     same ->Bot-IoT     | elig  2048 | unreach  88.1% | calls 22
+  [29/354] decision_tree     fp32             None default     cross->IoT-23      | elig  2048 | unreach  99.7% | calls 22
+  [29/354] decision_tree     fp32             None default     cross->TON_IoT     | elig  2048 | unreach  90.6% | calls 22
+  [30/354] decision_tree     fp32             None default     same ->Bot-IoT     | elig  2048 | unreach  99.8% | calls 22
+  [30/354] decision_tree     fp32             None default     cross->IoT-23      | elig  2048 | unreach  99.4% | calls 22
+  [30/354] decision_tree     fp32             None default     cross->TON_IoT     | elig  2048 | unreach  92.9% | calls 22
+  [31/354] decision_tree     fp32             None default     same ->NF-BoT-IoT  | elig  2048 | unreach  40.2% | calls 22
+  [31/354] decision_tree     fp32             None default     cross->NF-ToN-IoT  | elig  2048 | unreach  24.9% | calls 22
+  [32/354] decision_tree     fp32             None default     same ->NF-BoT-IoT  | elig  2048 | unreach  37.9% | calls 22
+  [32/354] decision_tree     fp32             None default     cross->NF-ToN-IoT  | elig  2048 | unreach  22.7% | calls 22
+  [33/354] decision_tree     fp32             None default     same ->NF-BoT-IoT  | elig  2048 | unreach  39.5% | calls 22
+  [33/354] decision_tree     fp32             None default     cross->NF-ToN-IoT  | elig  2048 | unreach  24.2% | calls 22
+  [34/354] decision_tree     fp32             None default     same ->NF-ToN-IoT  | elig  2048 | unreach  16.5% | calls 22
+  [34/354] decision_tree     fp32             None default     cross->NF-CIC2018  | elig  2048 | unreach   0.6% | calls 22
+  [35/354] decision_tree     fp32             None default     same ->NF-ToN-IoT  | elig  2048 | unreach  19.1% | calls 22
+  [35/354] decision_tree     fp32             None default     cross->NF-CIC2018  | elig  2048 | unreach   0.9% | calls 22
+  [36/354] decision_tree     fp32             None default     same ->NF-ToN-IoT  | elig  2048 | unreach  18.4% | calls 22
+  [36/354] decision_tree     fp32             None default     cross->NF-CIC2018  | elig  2048 | unreach   0.8% | calls 22
+  [37/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [37/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach  89.0% | calls 22
+  [37/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  27.7% | calls 22
+  [38/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [38/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach  31.2% | calls 22
+  [38/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.7% | calls 22
+  [39/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [39/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.8% | calls 22
+  [39/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.4% | calls 22
+  [40/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [40/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.2% | calls 22
+  [40/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.2% | calls 22
+  [41/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [41/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.1% | calls 22
+  [41/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.3% | calls 22
+  [42/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [42/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [42/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.5% | calls 22
+  [43/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 19
+  [43/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 20
+  [43/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [44/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [44/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [44/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.2% | calls 22
+  [45/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [45/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach  99.8% | calls 22
+  [45/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  68.5% | calls 22
+  [46/354] keras_mlp         fp32_tflite      None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [46/354] keras_mlp         fp32_tflite      None 128,64,32   cross->IoT-23      | elig  2048 | unreach  89.3% | calls 22
+  [46/354] keras_mlp         fp32_tflite      None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  28.5% | calls 22
+  [47/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  76.7% | calls 22
+  [47/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  99.9% | calls 22
+  [48/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  75.7% | calls 22
+  [48/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  62.0% | calls 22
+  [49/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  67.5% | calls 22
+  [49/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  43.5% | calls 22
+  [50/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  75.1% | calls 22
+  [50/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  63.0% | calls 22
+  [51/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  76.6% | calls 22
+  [51/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  66.2% | calls 22
+  [52/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  83.4% | calls 22
+  [52/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  62.0% | calls 22
+  [53/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  18.1% | calls 22
+  [53/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  30.8% | calls 22
+  [54/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  87.9% | calls 22
+  [54/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  61.7% | calls 22
+  [55/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  64.6% | calls 22
+  [55/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  64.3% | calls 22
+  [56/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  76.7% | calls 22
+  [56/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  99.7% | calls 22
+  [57/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  26.2% | calls 22
+  [57/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach  13.4% | calls 22
+  [58/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  11.7% | calls 22
+  [58/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   3.7% | calls 22
+  [59/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.7% | calls 22
+  [59/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.2% | calls 22
+  [60/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  23.6% | calls 22
+  [60/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach  10.5% | calls 22
+  [61/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  16.7% | calls 22
+  [61/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach  14.0% | calls 22
+  [62/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  14.4% | calls 22
+  [62/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.8% | calls 22
+  [63/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   1.5% | calls 22
+  [63/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.2% | calls 22
+  [64/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   2.3% | calls 22
+  [64/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.4% | calls 22
+  [65/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  10.8% | calls 22
+  [65/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   7.9% | calls 22
+  [66/354] keras_mlp         fp32_tflite      None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  22.2% | calls 22
+  [66/354] keras_mlp         fp32_tflite      None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   2.2% | calls 22
+  [67/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [67/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  88.3% | calls 22
+  [67/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  26.2% | calls 22
+  [68/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [68/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.8% | calls 22
+  [68/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  67.7% | calls 22
+  [69/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach  12.7% | calls 22
+  [69/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.8% | calls 22
+  [69/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  82.4% | calls 22
+  [70/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [70/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  31.9% | calls 22
+  [70/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach   8.5% | calls 22
+  [71/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [71/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.0% | calls 22
+  [71/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  34.7% | calls 22
+  [72/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.4% | calls 22
+  [72/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  88.1% | calls 22
+  [72/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  28.4% | calls 22
+  [73/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [73/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.4% | calls 22
+  [73/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  35.4% | calls 22
+  [74/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [74/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  78.8% | calls 22
+  [74/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  27.4% | calls 22
+  [75/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.9% | calls 22
+  [75/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.9% | calls 22
+  [75/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  73.4% | calls 22
+  [76/354] keras_mlp         prune            0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [76/354] keras_mlp         prune            0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [76/354] keras_mlp         prune            0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.2% | calls 22
+  [77/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  59.9% | calls 22
+  [77/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  53.3% | calls 22
+  [78/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  74.3% | calls 22
+  [78/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  55.1% | calls 22
+  [79/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  12.2% | calls 22
+  [79/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  21.9% | calls 22
+  [80/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  62.4% | calls 22
+  [80/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  54.5% | calls 22
+  [81/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  71.7% | calls 22
+  [81/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  51.1% | calls 22
+  [82/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  32.6% | calls 22
+  [82/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  51.9% | calls 22
+  [83/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  21.4% | calls 22
+  [83/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  19.2% | calls 22
+  [84/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  51.7% | calls 22
+  [84/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  44.0% | calls 22
+  [85/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach   5.4% | calls 22
+  [85/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach   8.8% | calls 22
+  [86/354] keras_mlp         prune            0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach   3.2% | calls 22
+  [86/354] keras_mlp         prune            0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [87/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  24.7% | calls 22
+  [87/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach  13.2% | calls 22
+  [88/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.8% | calls 22
+  [88/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   8.1% | calls 22
+  [89/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.5% | calls 22
+  [89/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 22
+  [90/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   4.3% | calls 22
+  [90/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   7.7% | calls 22
+  [91/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   1.3% | calls 22
+  [91/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [92/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   7.6% | calls 22
+  [92/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   2.2% | calls 22
+  [93/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 19
+  [93/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [94/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [94/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [95/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 20
+  [95/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [96/354] keras_mlp         prune            0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.1% | calls 22
+  [96/354] keras_mlp         prune            0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.7% | calls 22
+  [97/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [97/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  87.8% | calls 22
+  [97/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  26.6% | calls 22
+  [98/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   1.8% | calls 22
+  [98/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.9% | calls 22
+  [98/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  69.1% | calls 22
+  [99/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach  16.8% | calls 22
+  [99/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.6% | calls 22
+  [99/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  81.0% | calls 22
+  [100/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [100/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [100/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.1% | calls 22
+  [101/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [101/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  98.9% | calls 22
+  [101/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  63.5% | calls 22
+  [102/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [102/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  89.2% | calls 22
+  [102/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  26.9% | calls 22
+  [103/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [103/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.5% | calls 22
+  [103/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  33.2% | calls 22
+  [104/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [104/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  89.4% | calls 22
+  [104/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  28.1% | calls 22
+  [105/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.9% | calls 22
+  [105/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach  99.6% | calls 22
+  [105/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach  71.4% | calls 22
+  [106/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [106/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [106/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [107/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  60.0% | calls 22
+  [107/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  52.9% | calls 22
+  [108/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  73.7% | calls 22
+  [108/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  55.6% | calls 22
+  [109/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  11.4% | calls 22
+  [109/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  21.6% | calls 22
+  [110/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  63.6% | calls 22
+  [110/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  48.2% | calls 22
+  [111/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  71.8% | calls 22
+  [111/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  50.6% | calls 22
+  [112/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  30.5% | calls 22
+  [112/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  56.5% | calls 22
+  [113/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  20.6% | calls 22
+  [113/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  19.7% | calls 22
+  [114/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  51.2% | calls 22
+  [114/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  44.9% | calls 22
+  [115/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach   7.3% | calls 22
+  [115/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  10.3% | calls 22
+  [116/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach   3.6% | calls 22
+  [116/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [117/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  24.6% | calls 22
+  [117/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach  13.4% | calls 22
+  [118/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   1.6% | calls 22
+  [118/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   9.4% | calls 22
+  [119/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.3% | calls 22
+  [119/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [120/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   4.3% | calls 22
+  [120/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   6.9% | calls 22
+  [121/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   2.5% | calls 22
+  [121/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 16
+  [122/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   8.0% | calls 22
+  [122/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   1.9% | calls 22
+  [123/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 19
+  [123/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [124/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [124/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 22
+  [125/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [125/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [126/354] keras_mlp         prune_then_int8  0.8  128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.1% | calls 22
+  [126/354] keras_mlp         prune_then_int8  0.8  128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 20
+  [127/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [127/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  88.7% | calls 22
+  [127/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  27.2% | calls 22
+  [128/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [128/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  33.3% | calls 22
+  [128/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.4% | calls 22
+  [129/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [129/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.8% | calls 22
+  [129/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.5% | calls 22
+  [130/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [130/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.2% | calls 22
+  [130/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.3% | calls 22
+  [131/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [131/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.1% | calls 22
+  [131/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.3% | calls 22
+  [132/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [132/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [132/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.1% | calls 22
+  [133/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 20
+  [133/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 20
+  [133/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 20
+  [134/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [134/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [134/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.2% | calls 22
+  [135/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [135/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  99.6% | calls 22
+  [135/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  69.5% | calls 22
+  [136/354] keras_mlp         ptq_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [136/354] keras_mlp         ptq_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  88.1% | calls 22
+  [136/354] keras_mlp         ptq_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  27.1% | calls 22
+  [137/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  77.1% | calls 22
+  [137/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  99.9% | calls 22
+  [138/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  76.9% | calls 22
+  [138/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  61.8% | calls 22
+  [139/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  68.4% | calls 22
+  [139/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  50.6% | calls 22
+  [140/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  75.1% | calls 22
+  [140/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  62.1% | calls 22
+  [141/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  77.1% | calls 22
+  [141/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  69.1% | calls 22
+  [142/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  82.5% | calls 22
+  [142/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  62.6% | calls 22
+  [143/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  17.5% | calls 22
+  [143/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  41.6% | calls 22
+  [144/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  87.5% | calls 22
+  [144/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  60.9% | calls 22
+  [145/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  60.4% | calls 22
+  [145/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  63.9% | calls 22
+  [146/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  75.9% | calls 22
+  [146/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  99.6% | calls 22
+  [147/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  25.5% | calls 22
+  [147/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach  12.4% | calls 22
+  [148/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  11.7% | calls 22
+  [148/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   2.6% | calls 22
+  [149/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.7% | calls 22
+  [149/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [150/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  23.1% | calls 22
+  [150/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach  12.3% | calls 22
+  [151/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  17.7% | calls 22
+  [151/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach  13.0% | calls 22
+  [152/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  16.1% | calls 22
+  [152/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.4% | calls 22
+  [153/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   1.7% | calls 22
+  [153/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   7.7% | calls 22
+  [154/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   3.1% | calls 22
+  [154/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.2% | calls 22
+  [155/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  10.4% | calls 22
+  [155/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   7.7% | calls 22
+  [156/354] keras_mlp         ptq_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  22.5% | calls 22
+  [156/354] keras_mlp         ptq_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   1.5% | calls 22
+  [157/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach  33.7% | calls 22
+  [157/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach 100.0% | calls 12
+  [157/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  70.9% | calls 22
+  [158/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [158/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  99.8% | calls 22
+  [158/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  68.7% | calls 22
+  [159/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [159/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  94.7% | calls 22
+  [159/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  27.1% | calls 22
+  [160/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [160/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  93.2% | calls 22
+  [160/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  63.9% | calls 22
+  [161/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [161/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  78.7% | calls 22
+  [161/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  27.8% | calls 22
+  [162/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [162/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  99.5% | calls 22
+  [162/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  27.0% | calls 22
+  [163/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [163/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  99.4% | calls 22
+  [163/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  28.1% | calls 22
+  [164/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [164/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  89.6% | calls 22
+  [164/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  27.5% | calls 22
+  [165/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [165/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach  89.1% | calls 22
+  [165/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach  28.2% | calls 22
+  [166/354] keras_mlp         qat_int8         None 128,64,32   same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [166/354] keras_mlp         qat_int8         None 128,64,32   cross->IoT-23      | elig  2048 | unreach   0.0% | calls 20
+  [166/354] keras_mlp         qat_int8         None 128,64,32   cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [167/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  17.2% | calls 22
+  [167/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  33.6% | calls 22
+  [168/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  27.1% | calls 22
+  [168/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  48.2% | calls 22
+  [169/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  67.1% | calls 22
+  [169/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  35.3% | calls 22
+  [170/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  72.9% | calls 22
+  [170/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  58.0% | calls 22
+  [171/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  54.9% | calls 22
+  [171/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  52.1% | calls 22
+  [172/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  75.3% | calls 22
+  [172/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  59.7% | calls 22
+  [173/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  19.8% | calls 22
+  [173/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  29.0% | calls 22
+  [174/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  66.1% | calls 22
+  [174/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  52.8% | calls 22
+  [175/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  37.6% | calls 22
+  [175/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  36.5% | calls 22
+  [176/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-BoT-IoT  | elig  2048 | unreach  43.3% | calls 22
+  [176/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-ToN-IoT  | elig  2048 | unreach  47.6% | calls 22
+  [177/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  13.9% | calls 22
+  [177/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   3.0% | calls 22
+  [178/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  14.1% | calls 22
+  [178/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   2.7% | calls 22
+  [179/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.7% | calls 22
+  [179/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.1% | calls 22
+  [180/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   4.1% | calls 22
+  [180/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.4% | calls 22
+  [181/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   2.6% | calls 22
+  [181/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [182/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  14.7% | calls 22
+  [182/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.9% | calls 22
+  [183/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   2.0% | calls 22
+  [183/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   1.2% | calls 22
+  [184/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   4.2% | calls 22
+  [184/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.1% | calls 22
+  [185/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [185/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [186/354] keras_mlp         qat_int8         None 128,64,32   same ->NF-ToN-IoT  | elig  2048 | unreach  19.1% | calls 22
+  [186/354] keras_mlp         qat_int8         None 128,64,32   cross->NF-CIC2018  | elig  2048 | unreach   0.4% | calls 22
+  [187/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [187/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach  99.4% | calls 22
+  [187/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach  27.4% | calls 22
+  [188/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [188/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach  89.0% | calls 22
+  [188/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach  27.4% | calls 22
+  [189/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [189/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach  33.2% | calls 22
+  [189/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach   0.4% | calls 22
+  [190/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [190/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach  99.4% | calls 22
+  [190/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach  33.6% | calls 22
+  [191/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [191/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach   1.0% | calls 22
+  [191/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach   0.5% | calls 22
+  [192/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [192/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach   0.8% | calls 22
+  [192/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach   0.7% | calls 22
+  [193/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [193/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach   0.5% | calls 22
+  [193/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach   0.4% | calls 22
+  [194/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.2% | calls 22
+  [194/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach   0.9% | calls 22
+  [194/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach   0.5% | calls 22
+  [195/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.3% | calls 22
+  [195/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach  87.6% | calls 22
+  [195/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach  29.2% | calls 22
+  [196/354] keras_mlp         fp32_tflite      None 32,16       same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [196/354] keras_mlp         fp32_tflite      None 32,16       cross->IoT-23      | elig  2048 | unreach   0.0% | calls 22
+  [196/354] keras_mlp         fp32_tflite      None 32,16       cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 22
+  [197/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  61.7% | calls 22
+  [197/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  62.4% | calls 22
+  [198/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  77.0% | calls 22
+  [198/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  75.5% | calls 22
+  [199/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  66.4% | calls 22
+  [199/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  63.7% | calls 22
+  [200/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  58.9% | calls 22
+  [200/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  62.5% | calls 22
+  [201/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  31.6% | calls 22
+  [201/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  74.6% | calls 22
+  [202/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  76.2% | calls 22
+  [202/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  82.2% | calls 22
+  [203/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  89.1% | calls 22
+  [203/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  61.5% | calls 22
+  [204/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  76.5% | calls 22
+  [204/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  99.4% | calls 22
+  [205/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  76.2% | calls 22
+  [205/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  61.3% | calls 22
+  [206/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  77.1% | calls 22
+  [206/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  64.1% | calls 22
+  [207/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.3% | calls 22
+  [207/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   1.2% | calls 22
+  [208/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.1% | calls 22
+  [208/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   1.1% | calls 22
+  [209/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.1% | calls 22
+  [209/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   1.5% | calls 22
+  [210/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach  10.2% | calls 22
+  [210/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   1.5% | calls 22
+  [211/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.2% | calls 22
+  [211/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 22
+  [212/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach  17.5% | calls 22
+  [212/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   9.2% | calls 22
+  [213/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.2% | calls 22
+  [213/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   1.6% | calls 22
+  [214/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.7% | calls 22
+  [214/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.1% | calls 22
+  [215/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.6% | calls 22
+  [215/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 22
+  [216/354] keras_mlp         fp32_tflite      None 32,16       same ->NF-ToN-IoT  | elig  2048 | unreach  13.7% | calls 22
+  [216/354] keras_mlp         fp32_tflite      None 32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.4% | calls 22
+  [217/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach  65.1% | calls 22
+  [217/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig   896 | unreach  97.4% | calls 22
+  [217/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach 100.0% | calls 12
+  [218/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 21
+  [218/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach  90.1% | calls 22
+  [218/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  65.8% | calls 22
+  [219/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 21
+  [219/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach  89.6% | calls 22
+  [219/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  27.3% | calls 22
+  [220/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach  69.1% | calls 22
+  [220/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach  99.9% | calls 22
+  [220/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  92.6% | calls 22
+  [221/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [221/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach  26.8% | calls 22
+  [221/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach   0.7% | calls 22
+  [222/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [222/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach  88.2% | calls 22
+  [222/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  27.5% | calls 22
+  [223/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [223/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach   3.0% | calls 22
+  [223/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach   0.3% | calls 22
+  [224/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [224/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach  99.5% | calls 22
+  [224/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  34.7% | calls 22
+  [225/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach  13.5% | calls 22
+  [225/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach  99.9% | calls 22
+  [225/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  75.0% | calls 22
+  [226/354] keras_mlp         prune            0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 20
+  [226/354] keras_mlp         prune            0.8  32,16       cross->IoT-23      | elig  2048 | unreach   0.0% | calls 21
+  [226/354] keras_mlp         prune            0.8  32,16       cross->TON_IoT     | elig  2048 | unreach   0.0% | calls 21
+  [227/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  76.0% | calls 22
+  [227/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  99.8% | calls 22
+  [228/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  70.8% | calls 22
+  [228/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  59.5% | calls 22
+  [229/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  27.1% | calls 22
+  [229/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  83.0% | calls 22
+  [230/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  73.4% | calls 22
+  [230/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  96.0% | calls 22
+  [231/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach   1.4% | calls 22
+  [231/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach   5.3% | calls 22
+  [232/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach   9.5% | calls 22
+  [232/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  17.5% | calls 22
+  [233/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  12.7% | calls 22
+  [233/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  71.6% | calls 22
+  [234/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  75.8% | calls 22
+  [234/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  59.5% | calls 22
+  [235/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  73.9% | calls 22
+  [235/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  53.8% | calls 22
+  [236/354] keras_mlp         prune            0.8  32,16       same ->NF-BoT-IoT  | elig  2048 | unreach  17.2% | calls 22
+  [236/354] keras_mlp         prune            0.8  32,16       cross->NF-ToN-IoT  | elig  2048 | unreach  80.7% | calls 22
+  [237/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 20
+  [237/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [238/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [238/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 21
+  [239/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 19
+  [239/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 18
+  [240/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.9% | calls 22
+  [240/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   1.9% | calls 22
+  [241/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [241/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 21
+  [242/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 19
+  [242/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [243/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 22
+  [243/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 21
+  [244/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach   0.0% | calls 19
+  [244/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   0.0% | calls 17
+  [245/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach  30.8% | calls 22
+  [245/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   7.3% | calls 22
+  [246/354] keras_mlp         prune            0.8  32,16       same ->NF-ToN-IoT  | elig  2048 | unreach  47.6% | calls 22
+  [246/354] keras_mlp         prune            0.8  32,16       cross->NF-CIC2018  | elig  2048 | unreach   2.8% | calls 22
+  [247/354] keras_mlp         prune_then_int8  0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach  65.0% | calls 22
+  [247/354] keras_mlp         prune_then_int8  0.8  32,16       cross->IoT-23      | elig  1235 | unreach  98.1% | calls 22
+  [247/354] keras_mlp         prune_then_int8  0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  99.9% | calls 22
+  [248/354] keras_mlp         prune_then_int8  0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [248/354] keras_mlp         prune_then_int8  0.8  32,16       cross->IoT-23      | elig  2048 | unreach  89.2% | calls 22
+  [248/354] keras_mlp         prune_then_int8  0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  66.7% | calls 22
+  [249/354] keras_mlp         prune_then_int8  0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 21
+  [249/354] keras_mlp         prune_then_int8  0.8  32,16       cross->IoT-23      | elig  2048 | unreach  89.2% | calls 22
+  [249/354] keras_mlp         prune_then_int8  0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  26.6% | calls 22
+  [250/354] keras_mlp         prune_then_int8  0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach  71.6% | calls 22
+  [250/354] keras_mlp         prune_then_int8  0.8  32,16       cross->IoT-23      | elig  2048 | unreach 100.0% | calls 12
+  [250/354] keras_mlp         prune_then_int8  0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  94.4% | calls 22
+  [251/354] keras_mlp         prune_then_int8  0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22
+  [251/354] keras_mlp         prune_then_int8  0.8  32,16       cross->IoT-23      | elig  2048 | unreach  78.3% | calls 22
+  [251/354] keras_mlp         prune_then_int8  0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  65.2% | calls 22
+  [252/354] keras_mlp         prune_then_int8  0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [252/354] keras_mlp         prune_then_int8  0.8  32,16       cross->IoT-23      | elig  2048 | unreach  89.0% | calls 22
+  [252/354] keras_mlp         prune_then_int8  0.8  32,16       cross->TON_IoT     | elig  2048 | unreach  28.9% | calls 22
+  [253/354] keras_mlp         prune_then_int8  0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.0% | calls 22
+  [253/354] keras_mlp         prune_then_int8  0.8  32,16       cross->IoT-23      | elig  2048 | unreach   3.2% | calls 22
+  [253/354] keras_mlp         prune_then_int8  0.8  32,16       cross->TON_IoT     | elig  2048 | unreach   0.4% | calls 22
+  [254/354] keras_mlp         prune_then_int8  0.8  32,16       same ->Bot-IoT     | elig  2048 | unreach   0.1% | calls 22

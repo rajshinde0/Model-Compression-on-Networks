@@ -1,0 +1,48 @@
+{
+ "spec": "DOCUMENTATION/Security/02_MARGIN_SPEC.md section 7",
+ "run_complete": true,
+ "n_variants_complete": 354,
+ "n_variants_selected": 354,
+ "criteria": [
+  {
+   "criterion": 1,
+   "name": "eps=0 reproduces Phase 3 to 4 dp",
+   "pass": true,
+   "detail": "eps=0 GATE  Bot-IoT -> IoT-23  keras_mlp_128-64-32_Bot-IoT_s7-11-0__fp32\nthis driver      : macro-F1 0.5148  ROC-AUC 0.6749\nPhase 3 reference: macro-F1 0.5148  ROC-AUC 0.6749\ndifference       : +0.000000 / +0.000000\nGATE: PASS"
+  },
+  {
+   "criterion": 2,
+   "name": "cone assertions hold, and FIRE on violations",
+   "pass": true,
+   "detail": "256,000 generated rows checked across 4 directions x 8 budgets (scalar and vector);\n9 injected violations, 9 caught"
+  },
+  {
+   "criterion": 3,
+   "name": "harness.py / mde_pilot.py / compression_sweep.py untouched",
+   "pass": true,
+   "detail": "harness.py             sha256 1850306e1c6eb6f0  mtime 2026-09-06 16:33 ok\nmde_pilot.py           sha256 c6914d49eca47669  mtime 2026-09-07 00:49 ok\ncompression_sweep.py   sha256 71b4397a5dc316f9  mtime 2026-11-04 19:59 ok"
+  },
+  {
+   "criterion": 4,
+   "name": "nothing written into frozen/",
+   "pass": true,
+   "detail": "20 files in frozen/, 17 parquet (16 real pools + 1 retained v2.0 backup);\n0 modified since the security work began"
+  },
+  {
+   "criterion": 5,
+   "name": "Rule 6 reported for every cell",
+   "pass": true,
+   "detail": "704 cells, all carrying macro-F1 + trivial baseline + ROC-AUC;\n16 fp32 cells FAIL the Rule 6 bar and are listed but excluded from margin conclusions"
+  },
+  {
+   "criterion": 6,
+   "name": "both floors per cell + non-comparability rule applied",
+   "pass": true,
+   "detail": "974 paired cells (d_margin 446 + d_unreach 528), all carrying mde_cell and mde_conservative;\nsd upper factors n=3 -> 6.28x, n=10 -> 1.83x;\n1637 pairs excluded, 1047 of them as non-comparable at tol 0.1 (medians over different sub-populations);\nmedian suppressed above 50% unreachable"
+  }
+ ],
+ "n_pass": 6,
+ "n_total": 6,
+ "all_pass": true,
+ "verdict": "6 of 6 criteria PASS"
+}

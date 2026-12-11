@@ -1,0 +1,18 @@
+{
+ "captured_by": "capture_environment.py \u2014 regenerate, do not hand-edit",
+ "python": "3.12.10",
+ "platform": "Windows 11",
+ "TF_USE_LEGACY_KERAS": "1",
+ "tensorflow": "2.21.0",
+ "tf.keras_resolves_to": "tf_keras.api._v2.keras",
+ "keras_2_legacy_shim_active": true,
+ "tf_keras_package_version": "2.21.0",
+ "keras_standalone_version_installed": "3.15.1",
+ "tensorflow_model_optimization": "0.8.1",
+ "sklearn": "1.9.0",
+ "pandas": "3.0.5",
+ "numpy": "2.5.2",
+ "pyarrow": "25.0.1",
+ "gpu_devices_visible": [],
+ "cpu_only": true
+}

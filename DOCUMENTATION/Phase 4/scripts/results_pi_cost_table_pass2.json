@@ -1,0 +1,237 @@
+{
+ "generated_from": [
+  "results_pi_benchmark_sklearn.json",
+  "results_pi_benchmark_sklearn_reversed.json",
+  "results_pi_cost_table.json"
+ ],
+ "n_accepted_forward": 63,
+ "n_accepted_reversed": 63,
+ "cells": [
+  {
+   "family": "decision_tree",
+   "technique": "ccp",
+   "level": 0.2,
+   "n_artifacts": 9,
+   "file_bytes": 16042.0,
+   "node_count": 183.0,
+   "tree_depth": 8.0,
+   "per_flow_same_us": 910.2967777777778,
+   "per_flow_same_sd": 5.497593025083294,
+   "per_flow_cross_us": 908.7021666666666,
+   "throughput_1024_same": 802949.2604121431,
+   "rss_model_kb": 0.0,
+   "rss_sklearn_import_kb": 18765.777777777777,
+   "load_s": 0.003072365000030509
+  },
+  {
+   "family": "decision_tree",
+   "technique": "ccp",
+   "level": 0.4,
+   "n_artifacts": 9,
+   "file_bytes": 12397.555555555555,
+   "node_count": 137.44444444444446,
+   "tree_depth": 8.0,
+   "per_flow_same_us": 909.4512222222222,
+   "per_flow_same_sd": 6.381556775736172,
+   "per_flow_cross_us": 907.3557777777778,
+   "throughput_1024_same": 809173.5287763623,
+   "rss_model_kb": 2.2222222222222223,
+   "rss_sklearn_import_kb": 18759.555555555555,
+   "load_s": 0.003067209333342665
+  },
+  {
+   "family": "decision_tree",
+   "technique": "ccp",
+   "level": 0.6,
+   "n_artifacts": 9,
+   "file_bytes": 8699.777777777777,
+   "node_count": 91.22222222222223,
+   "tree_depth": 8.0,
+   "per_flow_same_us": 907.1741111111111,
+   "per_flow_same_sd": 5.154658122621809,
+   "per_flow_cross_us": 905.8082222222222,
+   "throughput_1024_same": 798610.9691023425,
+   "rss_model_kb": 1.3333333333333333,
+   "rss_sklearn_import_kb": 18748.0,
+   "load_s": 0.0030339544444915293
+  },
+  {
+   "family": "decision_tree",
+   "technique": "ccp",
+   "level": 0.8,
+   "n_artifacts": 9,
+   "file_bytes": 5055.333333333333,
+   "node_count": 45.666666666666664,
+   "tree_depth": 6.666666666666667,
+   "per_flow_same_us": 908.0371666666666,
+   "per_flow_same_sd": 5.566822618199735,
+   "per_flow_cross_us": 906.2748333333334,
+   "throughput_1024_same": 828307.1365101342,
+   "rss_model_kb": 1.7777777777777777,
+   "rss_sklearn_import_kb": 18748.444444444445,
+   "load_s": 0.0029858293333846733
+  },
+  {
+   "family": "decision_tree",
+   "technique": "fp32",
+   "level": null,
+   "n_artifacts": 9,
+   "file_bytes": 19600.444444444445,
+   "node_count": 228.55555555555554,
+   "tree_depth": 8.0,
+   "per_flow_same_us": 908.6001666666666,
+   "per_flow_same_sd": 4.300189792323121,
+   "per_flow_cross_us": 907.7229444444444,
+   "throughput_1024_same": 796330.3803212992,
+   "rss_model_kb": 0.8888888888888888,
+   "rss_sklearn_import_kb": 18760.88888888889,
+   "load_s": 0.0030844913333617618
+  },
+  {
+   "family": "logistic_regression",
+   "technique": "fp32",
+   "level": null,
+   "n_artifacts": 9,
+   "file_bytes": 1529.0,
+   "node_count": null,
+   "tree_depth": null,
+   "per_flow_same_us": 2182.9401666666668,
+   "per_flow_same_sd": 11.854203616228318,
+   "per_flow_cross_us": 2181.113611111111,
+   "throughput_1024_same": 674045.0593906926,
+   "rss_model_kb": 1.7777777777777777,
+   "rss_sklearn_import_kb": 15090.222222222223,
+   "load_s": 0.0029221591111207898
+  },
+  {
+   "family": "logistic_regression",
+   "technique": "wq_int8",
+   "level": null,
+   "n_artifacts": 9,
+   "file_bytes": 1677.0,
+   "node_count": null,
+   "tree_depth": null,
+   "per_flow_same_us": 2181.0041111111113,
+   "per_flow_same_sd": 9.614829765711473,
+   "per_flow_cross_us": 2186.4347222222223,
+   "throughput_1024_same": 689268.2019192267,
+   "rss_model_kb": 0.4444444444444444,
+   "rss_sklearn_import_kb": 15089.333333333334,
+   "load_s": 0.003150199888927495
+  }
+ ],
+ "order_control": [
+  {
+   "family": "decision_tree",
+   "n": 45,
+   "same_first_mean_us": -1.5390999999999975,
+   "same_first_sd": 2.878839279592949,
+   "same_first_mde_us": 1.20162566075372,
+   "cross_first_mean_us": 0.5683777777777727,
+   "cross_first_sd": 2.9140896835179735,
+   "sign_flipped_on_reversal": true,
+   "baseline_per_flow_us": 908.7118888888888,
+   "worst_abs_effect_us": 1.5390999999999975,
+   "worst_abs_effect_pct_of_call": 0.16937161479001936,
+   "verdict": "ORDER ARTIFACT \u2014 the sign reverses when the measurement order reverses, so this is cache/branch warming, not the data"
+  },
+  {
+   "family": "logistic_regression",
+   "n": 18,
+   "same_first_mean_us": 1.8020277777777665,
+   "same_first_sd": 7.762939513885293,
+   "same_first_mde_us": 5.123278694062005,
+   "cross_first_mean_us": 2.021277777777843,
+   "cross_first_sd": 12.735794634694923,
+   "sign_flipped_on_reversal": false,
+   "baseline_per_flow_us": 2181.972138888889,
+   "worst_abs_effect_us": 2.021277777777843,
+   "worst_abs_effect_pct_of_call": 0.09263536145824139,
+   "verdict": "consistent in sign across both orderings"
+  }
+ ],
+ "tree_size_test": {
+  "n": 45,
+  "node_min": 13,
+  "node_max": 373,
+  "node_range_x": 28.692307692307693,
+  "latency_min_us": 896.279,
+  "latency_max_us": 920.421,
+  "latency_range_x": 1.02693580905053,
+  "pearson_nodes_vs_latency": 0.31326519941717973
+ },
+ "cross_family": [
+  {
+   "family": "keras_mlp(32,16)",
+   "technique": "ptq_int8",
+   "runtime": "ai-edge-litert (compiled C++)",
+   "per_flow_us": 21.302,
+   "file_bytes": 4945.777777777777,
+   "throughput_1024": 2586098.882014556,
+   "slower_than_fastest_x": 1.0
+  },
+  {
+   "family": "keras_mlp(128,64,32)",
+   "technique": "qat_int8",
+   "runtime": "ai-edge-litert (compiled C++)",
+   "per_flow_us": 27.17577777777778,
+   "file_bytes": 16312.0,
+   "throughput_1024": 320135.1331467626,
+   "slower_than_fastest_x": 1.2757383239967035
+  },
+  {
+   "family": "keras_mlp(128,64,32)",
+   "technique": "ptq_int8",
+   "runtime": "ai-edge-litert (compiled C++)",
+   "per_flow_us": 27.21055555555556,
+   "file_bytes": 21005.333333333332,
+   "throughput_1024": 320501.9057918374,
+   "slower_than_fastest_x": 1.2773709302204281
+  },
+  {
+   "family": "keras_mlp(128,64,32)",
+   "technique": "fp32_tflite",
+   "runtime": "ai-edge-litert (compiled C++)",
+   "per_flow_us": 32.580777777777776,
+   "file_bytes": 49110.666666666664,
+   "throughput_1024": 252439.91817354478,
+   "slower_than_fastest_x": 1.5294703679362396
+  },
+  {
+   "family": "decision_tree ccp 0.8",
+   "technique": "ccp",
+   "runtime": "scikit-learn (Python dispatch)",
+   "per_flow_us": 908.0371666666666,
+   "file_bytes": 5055.333333333333,
+   "throughput_1024": 828307.1365101342,
+   "slower_than_fastest_x": 42.62685037398679
+  },
+  {
+   "family": "decision_tree",
+   "technique": "fp32",
+   "runtime": "scikit-learn (Python dispatch)",
+   "per_flow_us": 908.6001666666666,
+   "file_bytes": 19600.444444444445,
+   "throughput_1024": 796330.3803212992,
+   "slower_than_fastest_x": 42.65327981723156
+  },
+  {
+   "family": "logistic_regression",
+   "technique": "wq_int8",
+   "runtime": "scikit-learn (Python dispatch)",
+   "per_flow_us": 2181.0041111111113,
+   "file_bytes": 1677.0,
+   "throughput_1024": 689268.2019192267,
+   "slower_than_fastest_x": 102.3849455971792
+  },
+  {
+   "family": "logistic_regression",
+   "technique": "fp32",
+   "runtime": "scikit-learn (Python dispatch)",
+   "per_flow_us": 2182.9401666666668,
+   "file_bytes": 1529.0,
+   "throughput_1024": 674045.0593906926,
+   "slower_than_fastest_x": 102.47583169029512
+  }
+ ]
+}

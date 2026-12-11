@@ -1,0 +1,128 @@
+{
+ "version": "v2.1-2026-09-06",
+ "features": [
+  "proto",
+  "duration",
+  "src_bytes",
+  "dst_bytes",
+  "src_pkts",
+  "dst_pkts"
+ ],
+ "seeds": {
+  "sample": 7,
+  "split": 11,
+  "model": [
+   0,
+   1,
+   2
+  ]
+ },
+ "ton_iot_note": "built from all 23 USNW shards, 1-in-12 systematic sample, read by header name; Kaggle derivative EXCLUDED per Rule 2",
+ "datasets": {
+  "TON_IoT": {
+   "full_rows": 1861600,
+   "full_benign_pct": 3.5494,
+   "source_pool_rows": 150000,
+   "source_pool_benign": 6078,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 8799,
+   "target_baseline": 0.491,
+   "source_sha256_16": "ef86f5ca404013cc",
+   "sampling_strategy": "systematic 1-in-12",
+   "distinct_benign": 6078,
+   "enrichment_applied": false
+  },
+  "Bot-IoT": {
+   "full_rows": 3668522,
+   "full_benign_pct": 0.013,
+   "source_pool_rows": 150000,
+   "source_pool_benign": 101,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 35,
+   "target_baseline": 0.5,
+   "source_sha256_16": "860a8f7c63186080",
+   "sampling_strategy": "random sample post-dedup",
+   "distinct_benign": 101,
+   "enrichment_applied": false
+  },
+  "IoT-23": {
+   "full_rows": 2426970,
+   "full_benign_pct": 11.7305,
+   "source_pool_rows": 120225,
+   "source_pool_benign": 34818,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 29228,
+   "target_baseline": 0.469,
+   "source_sha256_16": "d1b994d65798f229",
+   "sampling_strategy": "random sample post-dedup",
+   "distinct_benign": 34818,
+   "enrichment_applied": false
+  },
+  "UNSW-NB15": {
+   "full_rows": 257673,
+   "full_benign_pct": 36.0923,
+   "source_pool_rows": 124368,
+   "source_pool_benign": 68034,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 90223,
+   "target_baseline": 0.3899,
+   "source_sha256_16": "18b7cb78a01fdc4a",
+   "sampling_strategy": "random sample post-dedup",
+   "distinct_benign": 68034,
+   "enrichment_applied": false
+  },
+  "NF-ToN-IoT": {
+   "full_rows": 996500,
+   "full_benign_pct": 36.0312,
+   "source_pool_rows": 88846,
+   "source_pool_benign": 18616,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 89994,
+   "target_baseline": 0.3903,
+   "source_sha256_16": "9562d47d5c7b52f8",
+   "sampling_strategy": "random sample post-dedup",
+   "distinct_benign": 18616,
+   "enrichment_applied": false
+  },
+  "NF-BoT-IoT": {
+   "full_rows": 37763497,
+   "full_benign_pct": 0.3576,
+   "source_pool_rows": 45270,
+   "source_pool_benign": 12084,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 880,
+   "target_baseline": 0.4991,
+   "source_sha256_16": "ae70366fa28f4b04",
+   "sampling_strategy": "benign-enriched, attack-filled to cap",
+   "distinct_benign": 12084,
+   "enrichment_applied": true
+  },
+  "NF-UNSW": {
+   "full_rows": 1195138,
+   "full_benign_pct": 96.0239,
+   "source_pool_rows": 49987,
+   "source_pool_benign": 32952,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 240021,
+   "target_baseline": 0.4898,
+   "source_sha256_16": "6d1ea8c0ccd1f7cb",
+   "sampling_strategy": "random sample post-dedup",
+   "distinct_benign": 32952,
+   "enrichment_applied": false
+  },
+  "NF-CIC2018": {
+   "full_rows": 944686,
+   "full_benign_pct": 88.0229,
+   "source_pool_rows": 117665,
+   "source_pool_benign": 86662,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 220054,
+   "target_baseline": 0.4681,
+   "source_sha256_16": "44aaf85368244853",
+   "sampling_strategy": "random sample post-dedup",
+   "distinct_benign": 86662,
+   "enrichment_applied": false
+  }
+ },
+ "nf_bot_iot_note": "v2.1: resampled from the full 37,763,497-row NF-BoT-IoT-v2 raw release (previously a partial draw of ~993,777 rows that captured only 777 distinct benign). Both classes deduplicated against their FULL population (every row in the 37,763,497-row file streamed and compared, not a subsample) - benign yields 12,084 distinct rows, attack yields only 33,186 distinct rows out of 37,628,460 raw attack rows (99.91% duplicate rate). That attack-side ceiling is a genuine property of this dataset, not an artifact of undersampling: a first attempt using a systematic 1-in-94 attack presample before dedup found only 9,657 distinct rows, which a full-population check then showed was undersampling, not the true ceiling. The final pool is capped at 45,270 rows (12,084 benign + all 33,186 distinct attack rows available), well under the intended 150,000, because no more distinct attack rows exist in the release. Ratio NOT artificially balanced (02_D1_SPEC.md S3 / Rule 12); the resulting pool is 26.69% benign, a large shift from v2.0's 6.07%, driven entirely by the attack-side ceiling."
+}

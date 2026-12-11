@@ -1,0 +1,892 @@
+{
+ "generated_by": "tradeoff.py",
+ "sources": {
+  "accuracy": "Phase 3\\scripts\\results_phase3_summary.json",
+  "cost_pass1": "Phase 4\\scripts\\results_pi_cost_table.json",
+  "cost_pass2": "Phase 4\\scripts\\results_pi_cost_table_pass2.json",
+  "evasion": "Security\\scripts\\results_evasion_summary.json",
+  "margin": "Security\\scripts\\results_margin_summary.json"
+ },
+ "rule": {
+  "name": "conservative-floor rule, v1",
+  "buys_bytes_min": 1,
+  "buys_latency_min_pct": 3.0,
+  "latency_regression_pct": 10.0,
+  "penalty_requires": "conservative",
+  "verdict_logic": [
+   "NOT WORTH IT      -- no size gain AND no latency gain (regardless of penalty)",
+   "BAD TRADE         -- no gain AND an established penalty on any axis",
+   "TRADE-OFF         -- a real gain AND an established penalty on any axis",
+   "FREE              -- a real gain AND no established penalty on any axis",
+   "UNRESOLVED        -- a real gain but an axis was never measured for this row",
+   "LATENCY PENALTY counts as a penalty axis in its own right, alongside accuracy and robustness -- a variant that saves bytes while running 4.9x slower is not a free win"
+  ],
+  "note": "Memory is deliberately NOT part of the gain test: Phase 4 established that resident memory cannot separate variants at all (the framework is ~892x the model), so a memory column would contribute noise, not signal."
+ },
+ "n_rows": 27,
+ "n_rows_all_three_axes": 12,
+ "rows": [
+  {
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.00019166666666665483,
+    "worst_d_gap": 0.0,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 16042.0,
+    "bytes_saved": 3558.4444444444453,
+    "per_flow_us": 910.2967777777778,
+    "per_flow_vs_fp32": 1.0018672802112016,
+    "throughput_1024": 802949.2604121431,
+    "peak_rss_kb": null,
+    "model_rss_kb": 0.0,
+    "measured_on": "Pi pass 2 (scikit-learn)"
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +3,558 B but robustness never measured for this variant"
+  },
+  {
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.00825833333333335,
+    "worst_d_gap": 0.019399999999999973,
+    "n_established": 3,
+    "n_established_worse": 1,
+    "is_worse": true
+   },
+   "cost": {
+    "file_bytes": 12397.555555555555,
+    "bytes_saved": 7202.8888888888905,
+    "per_flow_us": 909.4512222222222,
+    "per_flow_vs_fp32": 1.0009366667394282,
+    "throughput_1024": 809173.5287763623,
+    "peak_rss_kb": null,
+    "model_rss_kb": 2.2222222222222223,
+    "measured_on": "Pi pass 2 (scikit-learn)"
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": 0.09645851358434997,
+    "worst_d_evade": 0.5560585459635253,
+    "mean_d_unreach": -0.13071986607142858,
+    "n_established_worse": 5,
+    "n_established_better": 0,
+    "is_worse": true,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +7,203 B; costs accuracy and robustness"
+  },
+  {
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.041233333333333344,
+    "worst_d_gap": 0.027466666666666712,
+    "n_established": 4,
+    "n_established_worse": 1,
+    "is_worse": true
+   },
+   "cost": {
+    "file_bytes": 8699.777777777777,
+    "bytes_saved": 10900.666666666668,
+    "per_flow_us": 907.1741111111111,
+    "per_flow_vs_fp32": 0.9984304916421188,
+    "throughput_1024": 798610.9691023425,
+    "peak_rss_kb": null,
+    "model_rss_kb": 1.3333333333333333,
+    "measured_on": "Pi pass 2 (scikit-learn)"
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": 0.40785817654934703,
+    "worst_d_evade": 0.9962546986165037,
+    "mean_d_unreach": -0.4164574032738095,
+    "n_established_worse": 5,
+    "n_established_better": 0,
+    "is_worse": true,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +10,901 B; costs accuracy and robustness"
+  },
+  {
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.07685000000000002,
+    "worst_d_gap": 0.022833333333333334,
+    "n_established": 3,
+    "n_established_worse": 2,
+    "is_worse": true
+   },
+   "cost": {
+    "file_bytes": 5055.333333333333,
+    "bytes_saved": 14545.111111111113,
+    "per_flow_us": 908.0371666666666,
+    "per_flow_vs_fp32": 0.9993803655109756,
+    "throughput_1024": 828307.1365101342,
+    "peak_rss_kb": null,
+    "model_rss_kb": 1.7777777777777777,
+    "measured_on": "Pi pass 2 (scikit-learn)"
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": 0.3292281541486254,
+    "worst_d_evade": 0.9962546986165037,
+    "mean_d_unreach": -0.3342401413690476,
+    "n_established_worse": 7,
+    "n_established_better": 2,
+    "is_worse": true,
+    "is_better_somewhere": true
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +14,545 B; costs accuracy and robustness"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.02223500000000001,
+    "worst_d_gap": 0.051590000000000004,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 49110.666666666664,
+    "bytes_saved": 0.0,
+    "per_flow_us": 32.66177777777778,
+    "per_flow_vs_fp32": 1.0024861284943065,
+    "throughput_1024": 252691.70674095716,
+    "peak_rss_kb": 43331.555555555555,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.05101749999999999,
+    "worst_d_gap": 0.03387000000000003,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 49110.666666666664,
+    "bytes_saved": 0.0,
+    "per_flow_us": 32.65038888888889,
+    "per_flow_vs_fp32": 1.0021365699611564,
+    "throughput_1024": 252161.14992876552,
+    "peak_rss_kb": 43381.77777777778,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.04894499999999999,
+    "worst_d_gap": 0.027510000000000017,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 49110.666666666664,
+    "bytes_saved": 0.0,
+    "per_flow_us": 32.72,
+    "per_flow_vs_fp32": 1.0042731399223128,
+    "throughput_1024": 252109.33159184834,
+    "peak_rss_kb": 43435.11111111111,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.0621425,
+    "worst_d_gap": -0.017939999999999977,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 49110.666666666664,
+    "bytes_saved": 0.0,
+    "per_flow_us": 32.67355555555556,
+    "per_flow_vs_fp32": 1.0028476231724912,
+    "throughput_1024": 252564.0633931054,
+    "peak_rss_kb": 43472.0,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": -0.05714240005125708,
+    "worst_d_evade": 0.3017111570418854,
+    "mean_d_unreach": 0.004568917410714286,
+    "n_established_worse": 0,
+    "n_established_better": 0,
+    "is_worse": false,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.0593325,
+    "worst_d_gap": 0.06082999999999998,
+    "n_established": 1,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 21005.333333333332,
+    "bytes_saved": 28105.333333333332,
+    "per_flow_us": 27.245444444444445,
+    "per_flow_vs_fp32": 0.8362429107824314,
+    "throughput_1024": 320567.314348101,
+    "peak_rss_kb": 42952.444444444445,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +28,105 B and 16% faster but robustness never measured for this variant"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.06576749999999999,
+    "worst_d_gap": 0.05222999999999998,
+    "n_established": 1,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 21005.333333333332,
+    "bytes_saved": 28105.333333333332,
+    "per_flow_us": 27.314444444444447,
+    "per_flow_vs_fp32": 0.8383607239442481,
+    "throughput_1024": 320610.37833108153,
+    "peak_rss_kb": 42980.0,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +28,105 B and 16% faster but robustness never measured for this variant"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.0669425,
+    "worst_d_gap": 0.03242000000000002,
+    "n_established": 1,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 21005.333333333332,
+    "bytes_saved": 28105.333333333332,
+    "per_flow_us": 27.372777777777777,
+    "per_flow_vs_fp32": 0.840151145699407,
+    "throughput_1024": 320594.606842166,
+    "peak_rss_kb": 43031.555555555555,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +28,105 B and 16% faster but robustness never measured for this variant"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.0735125,
+    "worst_d_gap": -0.009699999999999981,
+    "n_established": 1,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 21005.333333333332,
+    "bytes_saved": 28105.333333333332,
+    "per_flow_us": 27.187555555555555,
+    "per_flow_vs_fp32": 0.8344661303358831,
+    "throughput_1024": 320426.7678287456,
+    "peak_rss_kb": 43073.333333333336,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": -0.061048111514139795,
+    "worst_d_evade": 0.29864132279470784,
+    "mean_d_unreach": 0.004645647321428563,
+    "n_established_worse": 0,
+    "n_established_better": 1,
+    "is_worse": false,
+    "is_better_somewhere": true
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +28,105 B and 17% faster; no established penalty on any axis"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.057422499999999994,
+    "worst_d_gap": 0.009319999999999995,
+    "n_established": 2,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 21005.333333333332,
+    "bytes_saved": 28105.333333333332,
+    "per_flow_us": 27.21055555555556,
+    "per_flow_vs_fp32": 0.8351720680564888,
+    "throughput_1024": 320501.9057918374,
+    "peak_rss_kb": 43080.88888888889,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": -0.002922149087571539,
+    "worst_d_evade": 1.0000556854850018e-07,
+    "mean_d_unreach": 0.0029017857142857144,
+    "n_established_worse": 0,
+    "n_established_better": 0,
+    "is_worse": false,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +28,105 B and 16% faster; no established penalty on any axis"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "accuracy": null,
+   "cost": {
+    "file_bytes": 20645.333333333332,
+    "bytes_saved": 28465.333333333332,
+    "per_flow_us": 159.69527777777776,
+    "per_flow_vs_fp32": 4.901518277648375,
+    "throughput_1024": 324469.1454691354,
+    "peak_rss_kb": 43282.666666666664,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": true
+   },
+   "robustness": null,
+   "axes_measured": 1,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +28,465 B; costs latency (4.9x slower) (robustness still unmeasured)"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.07613,
+    "worst_d_gap": 0.0011699999999999987,
+    "n_established": 1,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 16312.0,
+    "bytes_saved": 32798.666666666664,
+    "per_flow_us": 27.17577777777778,
+    "per_flow_vs_fp32": 0.8341046356576987,
+    "throughput_1024": 320135.1331467626,
+    "peak_rss_kb": 43028.0,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": -0.06849472321577868,
+    "worst_d_evade": 0.17549336652085237,
+    "mean_d_unreach": 0.04119001116071429,
+    "n_established_worse": 0,
+    "n_established_better": 0,
+    "is_worse": false,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +32,799 B and 17% faster; no established penalty on any axis"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.02755499999999999,
+    "worst_d_gap": 0.005519999999999997,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 5538.666666666667,
+    "bytes_saved": 0.0,
+    "per_flow_us": 21.46411111111111,
+    "per_flow_vs_fp32": 1.001220577221593,
+    "throughput_1024": 2668886.320746647,
+    "peak_rss_kb": 42855.11111111111,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.013179999999999997,
+    "worst_d_gap": 0.007070000000000021,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 5538.666666666667,
+    "bytes_saved": 0.0,
+    "per_flow_us": 21.400333333333336,
+    "per_flow_vs_fp32": 0.9982455822101519,
+    "throughput_1024": 2638579.999720736,
+    "peak_rss_kb": 42935.11111111111,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.022835000000000005,
+    "worst_d_gap": -0.009309999999999995,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 5538.666666666667,
+    "bytes_saved": 0.0,
+    "per_flow_us": 21.527666666666665,
+    "per_flow_vs_fp32": 1.0041852063967576,
+    "throughput_1024": 2656840.83299164,
+    "peak_rss_kb": 42998.666666666664,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.07792500000000001,
+    "worst_d_gap": -0.004020000000000001,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 5538.666666666667,
+    "bytes_saved": 0.0,
+    "per_flow_us": 21.406111111111112,
+    "per_flow_vs_fp32": 0.9985150939533487,
+    "throughput_1024": 2664129.664075238,
+    "peak_rss_kb": 43030.666666666664,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": -0.05807916057817425,
+    "worst_d_evade": 0.24486601770775898,
+    "mean_d_unreach": 0.061393893494897975,
+    "n_established_worse": 0,
+    "n_established_better": 0,
+    "is_worse": false,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.06668,
+    "worst_d_gap": -0.008890000000000009,
+    "n_established": 2,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 4945.777777777777,
+    "bytes_saved": 592.8888888888896,
+    "per_flow_us": 21.249833333333335,
+    "per_flow_vs_fp32": 0.9912253195916898,
+    "throughput_1024": 2586515.2390498524,
+    "peak_rss_kb": 43172.88888888889,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +593 B but robustness never measured for this variant"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.07139999999999999,
+    "worst_d_gap": -0.016879999999999996,
+    "n_established": 2,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 4945.777777777777,
+    "bytes_saved": 592.8888888888896,
+    "per_flow_us": 21.284777777777776,
+    "per_flow_vs_fp32": 0.9928553473462163,
+    "throughput_1024": 2564435.2004746716,
+    "peak_rss_kb": 43223.555555555555,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +593 B but robustness never measured for this variant"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.0793275,
+    "worst_d_gap": -0.026600000000000002,
+    "n_established": 2,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 4945.777777777777,
+    "bytes_saved": 592.8888888888896,
+    "per_flow_us": 21.238333333333333,
+    "per_flow_vs_fp32": 0.9906888875643654,
+    "throughput_1024": 2586924.7126526055,
+    "peak_rss_kb": 43261.333333333336,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +593 B but robustness never measured for this variant"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.0860275,
+    "worst_d_gap": 0.011109999999999976,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 4945.777777777777,
+    "bytes_saved": 592.8888888888896,
+    "per_flow_us": 21.296166666666668,
+    "per_flow_vs_fp32": 0.9933865964554024,
+    "throughput_1024": 2586635.411122275,
+    "peak_rss_kb": 43313.77777777778,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": -0.061006807170934395,
+    "worst_d_evade": 0.23976972879286756,
+    "mean_d_unreach": 0.08255342570669463,
+    "n_established_worse": 0,
+    "n_established_better": 0,
+    "is_worse": false,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +593 B; no established penalty on any axis"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.06528249999999998,
+    "worst_d_gap": 0.007400000000000006,
+    "n_established": 2,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 4945.777777777777,
+    "bytes_saved": 592.8888888888896,
+    "per_flow_us": 21.302,
+    "per_flow_vs_fp32": 0.9936586996576683,
+    "throughput_1024": 2586098.882014556,
+    "peak_rss_kb": 43361.333333333336,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": -0.008652387541955867,
+    "worst_d_evade": 1.3413145434648665e-05,
+    "mean_d_unreach": 0.0029227120535714286,
+    "n_established_worse": 0,
+    "n_established_better": 0,
+    "is_worse": false,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +593 B; no established penalty on any axis"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "accuracy": null,
+   "cost": {
+    "file_bytes": 4591.111111111111,
+    "bytes_saved": 947.5555555555557,
+    "per_flow_us": 152.99388888888888,
+    "per_flow_vs_fp32": 7.136593216078448,
+    "throughput_1024": 2708742.8535288284,
+    "peak_rss_kb": 43682.22222222222,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": true
+   },
+   "robustness": null,
+   "axes_measured": 1,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +948 B; costs latency (7.1x slower) (robustness still unmeasured)"
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": -0.07007500000000001,
+    "worst_d_gap": -0.018990000000000007,
+    "n_established": 2,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 4351.111111111111,
+    "bytes_saved": 1187.5555555555557,
+    "per_flow_us": 21.25588888888889,
+    "per_flow_vs_fp32": 0.9915077886302326,
+    "throughput_1024": 2587358.0000166395,
+    "peak_rss_kb": 43459.11111111111,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": 0.07493397178437804,
+    "worst_d_evade": 0.24642833246899304,
+    "mean_d_unreach": -0.09498465401785715,
+    "n_established_worse": 2,
+    "n_established_better": 0,
+    "is_worse": true,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +1,188 B; costs robustness"
+  },
+  {
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "accuracy": {
+    "n_direction_cells": 4,
+    "mean_d_gap": 0.0008749999999999869,
+    "worst_d_gap": 0.0031999999999999806,
+    "n_established": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "cost": {
+    "file_bytes": 1677.0,
+    "bytes_saved": -148.0,
+    "per_flow_us": 2181.0041111111113,
+    "per_flow_vs_fp32": 0.9991130972872647,
+    "throughput_1024": 689268.2019192267,
+    "peak_rss_kb": null,
+    "model_rss_kb": 0.4444444444444444,
+    "measured_on": "Pi pass 2 (scikit-learn)"
+   },
+   "robustness": {
+    "n_evade_cells": 7,
+    "n_unreach_cells": 7,
+    "mean_d_evade": 0.00015459091848281587,
+    "worst_d_evade": 0.0012634004251752054,
+    "mean_d_unreach": -0.00025576636904761906,
+    "n_established_worse": 0,
+    "n_established_better": 0,
+    "is_worse": false,
+    "is_better_somewhere": false
+   },
+   "axes_measured": 3,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either"
+  }
+ ]
+}

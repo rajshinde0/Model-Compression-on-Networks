@@ -1,0 +1,217 @@
+{
+ "test": "pi_thermal_profile",
+ "timestamp_utc": "2026-11-04T14:34:50+00:00",
+ "before": {
+  "raw": "0x80000",
+  "live": 0,
+  "sticky": 524288
+ },
+ "samples": [
+  {
+   "elapsed_s": 0.0,
+   "temp_c": 48.3,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 15.0,
+   "temp_c": 50.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 30.1,
+   "temp_c": 50.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 45.1,
+   "temp_c": 52.1,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 60.1,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 75.1,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 90.1,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 105.1,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 120.2,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 135.2,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 150.2,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 165.2,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 180.2,
+   "temp_c": 50.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 195.3,
+   "temp_c": 52.1,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 210.3,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 225.3,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 240.3,
+   "temp_c": 51.5,
+   "clock_hz": 1400002000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 255.3,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 270.4,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 285.4,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 300.4,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 315.4,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 330.4,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  },
+  {
+   "elapsed_s": 345.4,
+   "temp_c": 51.5,
+   "clock_hz": 1400000000,
+   "throttled_raw": "0x80000",
+   "live_bits": 0,
+   "sticky_bits": 524288
+  }
+ ],
+ "verdict": {
+  "cores": 1,
+  "minutes": 6.0,
+  "model": "/home/rajshinde/keras_mlp_128-64-32_Bot-IoT_s7-11-0__ptq-int8-io.tflite",
+  "temp_max_c": 52.1,
+  "temp_mean_c": 51.29,
+  "temp_below_soft_limit": true,
+  "clock_min_hz": 1400000000,
+  "clock_held_at_nominal": true,
+  "any_live_throttle_bit": false,
+  "sticky_bit_present_from_earlier_run": true,
+  "inferences_completed": 14592500,
+  "CLEAN": true
+ }
+}

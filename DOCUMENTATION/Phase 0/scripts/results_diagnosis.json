@@ -1,0 +1,85 @@
+[
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-CIC2018",
+  "group": "LOST",
+  "tree_roc": 0.8395,
+  "nn_roc": 0.531,
+  "lr_roc": 0.9182,
+  "opposite_features": [
+   "src_bytes",
+   "dst_bytes",
+   "src_pkts",
+   "dst_pkts"
+  ],
+  "mechanism": "both agree"
+ },
+ {
+  "source": "IoT-23",
+  "target": "NF-CIC2018",
+  "group": "LOST",
+  "tree_roc": 0.8943,
+  "nn_roc": 0.1321,
+  "lr_roc": 0.2346,
+  "opposite_features": [
+   "dst_pkts"
+  ],
+  "mechanism": "monotone trend REVERSED (tree survives, smooth models invert)"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-CIC2018",
+  "group": "LOST",
+  "tree_roc": 0.7469,
+  "nn_roc": 0.4498,
+  "lr_roc": 0.9105,
+  "opposite_features": [],
+  "mechanism": "partial"
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "NF-CIC2018",
+  "group": "KEPT",
+  "tree_roc": 0.877,
+  "nn_roc": 0.8066,
+  "lr_roc": 0.8399,
+  "opposite_features": [],
+  "mechanism": "both agree"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "NF-CIC2018",
+  "group": "KEPT",
+  "tree_roc": 0.7816,
+  "nn_roc": 0.7689,
+  "lr_roc": 0.3052,
+  "opposite_features": [
+   "dst_bytes",
+   "dst_pkts"
+  ],
+  "mechanism": "monotone trend REVERSED (tree survives, smooth models invert)"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "IoT-23",
+  "group": "KEPT",
+  "tree_roc": 0.668,
+  "nn_roc": 0.76,
+  "lr_roc": 0.6027,
+  "opposite_features": [],
+  "mechanism": "both agree"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "NF-ToN-IoT",
+  "group": "KEPT",
+  "tree_roc": 0.7287,
+  "nn_roc": 0.6307,
+  "lr_roc": 0.3567,
+  "opposite_features": [
+   "dst_bytes",
+   "dst_pkts"
+  ],
+  "mechanism": "monotone trend REVERSED (tree survives, smooth models invert)"
+ }
+]

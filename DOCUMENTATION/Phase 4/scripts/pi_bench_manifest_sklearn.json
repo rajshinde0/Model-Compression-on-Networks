@@ -1,0 +1,1143 @@
+{
+ "generated_by": "pass2 manifest builder",
+ "pass": 2,
+ "pass_note": "DecisionTree + LogisticRegression (sklearn pickles). Requires scikit-learn on the Pi -- a recorded relaxation of PI_SETUP.md s4 rule 5. Pass 1 measured first.",
+ "n_variants": 63,
+ "n_cells": 7,
+ "variants": [
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-20",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-0__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-0__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5642,
+   "node_count_pc": 53
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-20",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-1__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-1__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5642,
+   "node_count_pc": 53
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-20",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-2__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-2__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5642,
+   "node_count_pc": 53
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-20",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 17482,
+   "node_count_pc": 201
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-20",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 17162,
+   "node_count_pc": 197
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-20",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 17162,
+   "node_count_pc": 197
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-20",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 25162,
+   "node_count_pc": 297
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-20",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 25162,
+   "node_count_pc": 297
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-20",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-20.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-20.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 25322,
+   "node_count_pc": 299
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-40",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-0__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-0__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4682,
+   "node_count_pc": 41
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-40",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-1__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-1__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4682,
+   "node_count_pc": 41
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-40",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-2__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-2__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4682,
+   "node_count_pc": 41
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-40",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 13322,
+   "node_count_pc": 149
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-40",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 13322,
+   "node_count_pc": 149
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-40",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 13162,
+   "node_count_pc": 147
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-40",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 19242,
+   "node_count_pc": 223
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-40",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 19242,
+   "node_count_pc": 223
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-40",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-40.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-40.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 19242,
+   "node_count_pc": 223
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-60",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-0__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-0__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 3562,
+   "node_count_pc": 27
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-60",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-1__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-1__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 3562,
+   "node_count_pc": 27
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-60",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-2__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-2__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 3562,
+   "node_count_pc": 27
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-60",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 9482,
+   "node_count_pc": 101
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-60",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 9162,
+   "node_count_pc": 97
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-60",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 9162,
+   "node_count_pc": 97
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-60",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 13162,
+   "node_count_pc": 147
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-60",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 13162,
+   "node_count_pc": 147
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-60",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-60.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-60.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 13482,
+   "node_count_pc": 151
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-80",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-0__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-0__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 2442,
+   "node_count_pc": 13
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-80",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-1__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-1__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 2442,
+   "node_count_pc": 13
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-80",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-2__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_Bot-IoT_s7-11-2__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 2442,
+   "node_count_pc": 13
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-80",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5322,
+   "node_count_pc": 49
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-80",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5322,
+   "node_count_pc": 49
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-80",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5322,
+   "node_count_pc": 49
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-80",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 7402,
+   "node_count_pc": 75
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-80",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 7402,
+   "node_count_pc": 75
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-80",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-80.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-80.joblib",
+   "from": "zoo",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 7402,
+   "node_count_pc": 75
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__fp32",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-0.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_Bot-IoT_s7-11-0.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 6676,
+   "node_count_pc": 67
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__fp32",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-1.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_Bot-IoT_s7-11-1.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 6676,
+   "node_count_pc": 67
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__fp32",
+   "artifact": "decision_tree_default_Bot-IoT_s7-11-2.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_Bot-IoT_s7-11-2.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 6676,
+   "node_count_pc": 67
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__fp32",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-0.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_NF-BoT-IoT_s7-11-0.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21236,
+   "node_count_pc": 249
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__fp32",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-1.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_NF-BoT-IoT_s7-11-1.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21076,
+   "node_count_pc": 247
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__fp32",
+   "artifact": "decision_tree_default_NF-BoT-IoT_s7-11-2.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_NF-BoT-IoT_s7-11-2.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20916,
+   "node_count_pc": 245
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__fp32",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-0.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_NF-ToN-IoT_s7-11-0.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 30996,
+   "node_count_pc": 371
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__fp32",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-1.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_NF-ToN-IoT_s7-11-1.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 30996,
+   "node_count_pc": 371
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__fp32",
+   "artifact": "decision_tree_default_NF-ToN-IoT_s7-11-2.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\decision_tree_default_NF-ToN-IoT_s7-11-2.joblib",
+   "from": "phase1",
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 31156,
+   "node_count_pc": 373
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-0__fp32",
+   "artifact": "logistic_regression_default_Bot-IoT_s7-11-0.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_Bot-IoT_s7-11-0.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-1__fp32",
+   "artifact": "logistic_regression_default_Bot-IoT_s7-11-1.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_Bot-IoT_s7-11-1.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-2__fp32",
+   "artifact": "logistic_regression_default_Bot-IoT_s7-11-2.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_Bot-IoT_s7-11-2.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-0__fp32",
+   "artifact": "logistic_regression_default_NF-BoT-IoT_s7-11-0.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_NF-BoT-IoT_s7-11-0.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-1__fp32",
+   "artifact": "logistic_regression_default_NF-BoT-IoT_s7-11-1.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_NF-BoT-IoT_s7-11-1.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-2__fp32",
+   "artifact": "logistic_regression_default_NF-BoT-IoT_s7-11-2.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_NF-BoT-IoT_s7-11-2.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-0__fp32",
+   "artifact": "logistic_regression_default_NF-ToN-IoT_s7-11-0.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_NF-ToN-IoT_s7-11-0.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-1__fp32",
+   "artifact": "logistic_regression_default_NF-ToN-IoT_s7-11-1.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_NF-ToN-IoT_s7-11-1.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-2__fp32",
+   "artifact": "logistic_regression_default_NF-ToN-IoT_s7-11-2.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 1\\models\\logistic_regression_default_NF-ToN-IoT_s7-11-2.joblib",
+   "from": "phase1",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "fp32",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 1529,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-0__wq-int8",
+   "artifact": "logistic_regression_default_Bot-IoT_s7-11-0__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_Bot-IoT_s7-11-0__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 1673,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-1__wq-int8",
+   "artifact": "logistic_regression_default_Bot-IoT_s7-11-1__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_Bot-IoT_s7-11-1__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 1673,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-2__wq-int8",
+   "artifact": "logistic_regression_default_Bot-IoT_s7-11-2__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_Bot-IoT_s7-11-2__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 1673,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-0__wq-int8",
+   "artifact": "logistic_regression_default_NF-BoT-IoT_s7-11-0__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_NF-BoT-IoT_s7-11-0__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 1682,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-1__wq-int8",
+   "artifact": "logistic_regression_default_NF-BoT-IoT_s7-11-1__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_NF-BoT-IoT_s7-11-1__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 1682,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-2__wq-int8",
+   "artifact": "logistic_regression_default_NF-BoT-IoT_s7-11-2__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_NF-BoT-IoT_s7-11-2__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 1682,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-0__wq-int8",
+   "artifact": "logistic_regression_default_NF-ToN-IoT_s7-11-0__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_NF-ToN-IoT_s7-11-0__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 1676,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-1__wq-int8",
+   "artifact": "logistic_regression_default_NF-ToN-IoT_s7-11-1__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_NF-ToN-IoT_s7-11-1__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 1676,
+   "node_count_pc": null
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-2__wq-int8",
+   "artifact": "logistic_regression_default_NF-ToN-IoT_s7-11-2__wq-int8.joblib",
+   "src_path": "G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Phase 2\\models\\logistic_regression_default_NF-ToN-IoT_s7-11-2__wq-int8.joblib",
+   "from": "zoo",
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 1676,
+   "node_count_pc": null
+  }
+ ]
+}

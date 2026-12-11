@@ -1,0 +1,169 @@
+<title>EDI Project Status</title>
+<style>
+:root{--ink:#14181d;--mut:#5d6673;--line:#dfe3e8;--pan:#fff;--bg:#f4f6f8;--ok:#0b7a3b;--okbg:#e8f6ed;--bad:#b21f1f;--badbg:#fdecec;--warn:#8a5a00;--warnbg:#fdf3e0;--acc:#1a4fb4;--accbg:#e8eefb}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 24px 80px}
+header{border-bottom:3px solid var(--ink);padding-bottom:16px;margin-bottom:24px}
+h1{font-size:27px;margin:0 0 6px;letter-spacing:-.5px}
+.sub{color:var(--mut);font-size:14px}
+h2{font-size:19px;margin:40px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:13px;margin:22px 0 8px;text-transform:uppercase;letter-spacing:.7px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;background:var(--pan);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eef1f4;font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--mut)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+tr.ok td{background:var(--okbg)}tr.bad td{background:var(--badbg)}tr.warn td{background:var(--warnbg)}
+.tag{display:inline-block;padding:1px 7px;border-radius:3px;font-size:11px;font-weight:700;white-space:nowrap}
+.g{background:var(--okbg);color:var(--ok)}.r{background:var(--badbg);color:var(--bad)}.y{background:var(--warnbg);color:var(--warn)}.b{background:var(--accbg);color:var(--acc)}
+.kpi{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.kpi div{flex:1;min-width:132px;background:var(--pan);padding:14px 10px;text-align:center;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.kpi b{display:block;font-size:27px;letter-spacing:-1px;line-height:1.1}
+.kpi span{font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
+.box{background:var(--pan);border-left:4px solid var(--acc);padding:14px 18px;margin:16px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.box.r{border-left-color:var(--bad)}.box.g{border-left-color:var(--ok)}.box.y{border-left-color:var(--warn)}
+.tl{position:relative;margin:20px 0 8px;overflow-x:auto}
+.tl table{min-width:640px}
+.trk{height:22px;background:var(--line);border-radius:3px;position:relative;overflow:hidden;min-width:110px}
+.trk i{position:absolute;top:0;bottom:0;border-radius:3px;display:block}
+.done{background:var(--ok)}.now{background:var(--acc)}.next{background:#b9c2cd}
+.gate{background:var(--pan);border:2px solid var(--bad);padding:12px 16px;margin:14px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.gate.p{border-color:var(--ok)}
+code{background:#eef1f4;padding:1px 5px;border-radius:3px;font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+small{color:var(--mut)}
+ul{margin:8px 0 8px 20px;padding:0}li{margin:4px 0}
+@media print{body{background:#fff}.wrap{padding:0;max-width:none}table{box-shadow:none}h2{page-break-after:avoid}}
+</style>
+<div class="wrap">
+<header>
+<h1>Project Status — Compression &amp; Cross-Network Generalization in IoT IDS</h1>
+<div class="sub">4 November 2026 &nbsp;·&nbsp; Phases 0, 1 complete · Pi built &amp; toolchain proven &nbsp;·&nbsp; <b>Gate 2 PASSED at its floor</b> &nbsp;·&nbsp; <b>~4 weeks to the December deadline, no buffer left</b> &nbsp;·&nbsp; data + plan versions: see <code>frozen/MANIFEST.json</code> and <code>implementation_plan.md</code></div>
+</header>
+
+<div class="kpi">
+<div><b style="color:var(--ok)">✓</b><span>Phase 0<br>complete</span></div>
+<div><b>8</b><span>datasets<br>tested</span></div>
+<div><b>50</b><span>directions<br>measured</span></div>
+<div><b style="color:var(--warn)">4</b><span>in the<br>study</span></div>
+<div><b>0</b><span>two-way<br>pairs</span></div>
+<div><b style="color:var(--bad)">~4</b><span>weeks<br>remaining</span></div>
+<div><b style="color:var(--ok)">✓</b><span>Pi 3<br>secured</span></div>
+</div>
+
+<div class="box g"><b>Where the project stands.</b> Phase 0 and Phase 1 are both complete. The datasets are cleaned, aligned and frozen (NF-BoT-IoT re-sampled 6 Sep, all four D1 acceptance criteria passed). The harness, three model families and the MLP architecture sweep are built and run. <b>Gate 2 passed on 6 Sep</b> — at its floor. <b>The project already has a publishable contribution secured</b> — the zero-two-way result, the three-mechanism failure taxonomy and the model-family dependence of transfer stand independently of anything Phases 2–5 produce.</div>
+
+<div class="box"><b>📅 Scope change to brief at the October mid-sem review.</b> The guide's 24 Aug sign-off was on a <b>6</b>-direction population; Gate 2 froze it at <b>4</b>. Progress is briefed in one sitting at mid-sems, so this is <b>scheduled work, not an open blocker</b>. What to cover then: the trajectory <b>9 &rarr; 6 &rarr; 4</b> across two corrections (both self-found, both logged); Gate 2 passing at exactly its floor; and the Panel 2 demotion to a single descriptive observation (<code>Phase 1/05_PANEL2_DECISION.md</code>). Framing: the model-family sensitivity that drove the population down <i>is itself the finding</i>, not a setback.</div>
+
+<h2>1. Phase status</h2>
+<div class="tl"><table>
+<tr><th>Phase</th><th>Weeks</th><th>Dates</th><th>Owner</th><th>Progress</th><th>Status</th></tr>
+<tr class="ok"><td><b>0 — Feasibility gate</b></td><td class="n">1–2</td><td>13–23 Aug</td><td>A / all</td><td><div class="trk"><i class="done" style="left:0;width:100%"></i></div></td><td><span class="tag g">COMPLETE</span></td></tr>
+<tr class="ok"><td><b>1 — Baselines + Gate 2</b></td><td class="n">1–3</td><td>24 Aug – 13 Sep</td><td>B</td><td><div class="trk"><i class="done" style="left:0;width:100%"></i></div></td><td><span class="tag g">COMPLETE (6 Sep, ahead of schedule)</span></td></tr>
+<tr class="ok"><td>0-parallel — <b>Pi build + int8 smoke test</b></td><td class="n">—</td><td><b>26 Sep</b> (out of order, from the laptop)</td><td>D</td><td><div class="trk"><i class="done" style="left:0;width:80%"></i></div></td><td><span class="tag g">BUILT · TOOLCHAIN PROVEN</span> <small>2 of 6 acceptance checks outstanding</small></td></tr>
+<tr class="warn"><td><b>2 — Compression sweep</b></td><td class="n">—</td><td><b>4–10 Nov</b> <small>(was 14 Sep – 4 Oct)</small></td><td>C</td><td><div class="trk"><i class="now" style="left:0;width:8%"></i></div></td><td><span class="tag b">SPECIFIED · starting</span></td></tr>
+<tr><td>3 — Cross-eval of compressed models</td><td class="n">—</td><td><b>11–16 Nov</b> <small>(was 5–18 Oct)</small></td><td>B + C</td><td><div class="trk"></div></td><td>pending</td></tr>
+<tr><td>4 — Pi measurement + dashboard</td><td class="n">—</td><td><b>17–23 Nov</b> <small>(was 19 Oct – 1 Nov)</small></td><td>D</td><td><div class="trk"></div></td><td>Pi ready; 2 checks first</td></tr>
+<tr><td>5 — Analysis, decision rule, paper</td><td class="n">—</td><td><b>24 Nov – 1 Dec</b> <small>(was 2–22 Nov)</small></td><td>D + all</td><td><div class="trk"></div></td><td>pending</td></tr>
+<tr class="bad"><td>Buffer + submission prep</td><td class="n">14</td><td><s>23–29 Nov</s></td><td>all</td><td><div class="trk"></div></td><td><span class="tag r">NO BUFFER LEFT</span></td></tr>
+</table></div>
+
+<div class="gate p"><b>🚪 GATE 1 — PASSED (partial), 18 Aug.</b> Aligned feature set is meaningful (6 semantically matched features + binary label). Cross-network result is degraded-but-real. <b>But the symmetric both-directions design was refuted</b> — 50 directions, 0 two-way pairs.</div>
+
+<div class="gate p"><b>🚪 GATE 2 — PASSED, 6 Sep, at exactly its floor.</b><br>
+Ran on <code>frozen/</code> v2.1 with the model families the plan actually specifies — DecisionTree, Keras MLP (3 architectures swept), logistic regression — 10 seeds for the NN.<br>
+<b>Criterion (restated 6 Sep, item 1.6):</b> ≥4 directions clear <code>macro-F1 &gt; baseline + 0.02</code> AND <code>ROC-AUC &gt; 0.55</code> under <b>DecisionTree AND ≥1 smooth family</b>, with ≥2 in Panel 1.<br>
+<b>Result: 4 of 7 evaluated directions pass, 3 in Panel 1.</b> One fewer and the gate would have failed. Full per-direction, per-family numbers (generated, not typed): <code>Phase 1/scripts/results_gate2_table.md</code>.</div>
+
+<h2>2. The study population — 4 directions, FROZEN at Gate 2</h2>
+<p>Down from the 6-direction Phase 0 candidate set. Gate 2 ran on <code>frozen/</code> v2.1 with Phase 1's actual model families — <b>not</b> RandomForest, which had silently carried one Phase 0 direction. <b>Full per-direction, per-family numbers with baseline and ROC-AUC together are generated into <code>Phase 1/scripts/results_gate2_table.md</code></b> — read that rather than any number restated here.</p>
+<table>
+<tr><th class="n">#</th><th>Source → Target</th><th class="n">DT F1</th><th class="n">Baseline</th><th>Panel</th><th>Type</th></tr>
+<tr class="ok"><td class="n">1</td><td><b>Bot-IoT → IoT-23</b></td><td class="n">0.727</td><td class="n">0.469</td><td><span class="tag g">1</span></td><td><b>IoT → IoT</b></td></tr>
+<tr class="ok"><td class="n">2</td><td><b>Bot-IoT → TON_IoT</b></td><td class="n">0.626</td><td class="n">0.491</td><td><span class="tag g">1</span></td><td><b>IoT → IoT</b></td></tr>
+<tr class="ok"><td class="n">3</td><td><b>NF-BoT-IoT → NF-ToN-IoT</b></td><td class="n">0.592</td><td class="n">0.390</td><td><span class="tag g">1</span></td><td><b>IoT → IoT</b></td></tr>
+<tr class="ok"><td class="n">4</td><td><b>NF-ToN-IoT → NF-CIC2018</b></td><td class="n">0.553</td><td class="n">0.468</td><td><span class="tag y">2</span></td><td>IoT → enterprise</td></tr>
+</table>
+<h3>Dropped at Gate 2 — evaluated, did not clear the criterion</h3>
+<table>
+<tr><th>Source → Target</th><th>Why it dropped</th></tr>
+<tr class="bad"><td><b>NF-BoT-IoT → NF-CIC2018</b></td><td>Passed in Phase 0 only because <b>RandomForest</b> carried it (RF 0.505 vs DT 0.482). RF is not a Phase 1 family. Ranking is intact (MLP ROC ≈0.80) and a source-calibrated threshold would rescue it — but 0.5 is the pre-registered headline. A calibration candidate, not a transfer failure.</td></tr>
+<tr class="bad"><td><b>UNSW-NB15 → NF-ToN-IoT</b></td><td><b>Model-class failure, not marginality.</b> DT passes (F1 0.4856, ROC 0.609) while all three MLP architectures rank <i>backwards</i> (ROC 0.481 / 0.438 / 0.424, all &lt;0.5) despite clearing the F1 bar. Rule 6 is what rejected them. Not recoverable by calibration.</td></tr>
+<tr class="bad"><td><i>NF-BoT-IoT → NF-UNSW</i> <small>(candidate, item 5.3)</small></td><td>Fails outright under corrected v2.1 data under every family — no longer a borderline call, so its pre-registered tie-break rule never had to be applied.</td></tr>
+</table>
+<div class="box"><b>These two drops are a finding, not attrition.</b> One direction only an axis-aligned model can do at all; one only smooth models rank correctly on. That is direct evidence for the project's central claim that transfer depends on model family — and it was invisible until Gate 2 ran with the families the plan actually specifies.</div>
+
+<h3>Pre-registered analysis split — fixed 23 Aug, before any compression result exists</h3>
+<table>
+<tr><th>Panel</th><th class="n">Dirs</th><th>Targets</th><th class="n">Target benign %</th><th>Role</th></tr>
+<tr class="ok"><td><b>Panel 1</b></td><td class="n">3</td><td>IoT-23, TON_IoT, NF-ToN-IoT</td><td class="n">3.9 – 49.1%</td><td><b>carries the headline claim</b></td></tr>
+<tr class="warn"><td><b>Panel 2</b></td><td class="n">1</td><td>NF-CIC2018</td><td class="n">88.0%</td><td>single benign-heavy-target observation, reported descriptively</td></tr>
+</table>
+<p><small>Compression makes models more conservative, and a conservative model is over-rewarded on an 88%-benign target. Reporting the panels separately stops that artifact from contaminating the headline curve. <b>Decided (Option A), 6 Sep 2026 — see Phase 1/05_PANEL2_DECISION.md:</b> Panel 2 fell to n=1 at Gate 2, so it can no longer support a robustness-check or divergence claim; the split stays, the role is demoted, the "primary contribution" claim below is withdrawn.</small></p>
+
+<div class="box g"><b>✓ Framing — strengthened by the population shrinking.</b> <b>3 of 4</b> surviving directions are IoT → IoT, a <i>higher</i> fraction than the old 6-direction set (3 of 6), because the direction that dropped was enterprise-target. The recommendation is unchanged and now easier to defend: <b>lead with the three IoT→IoT directions</b>, present <code>NF-ToN-IoT → NF-CIC2018</code> as the sole enterprise-target check. The title stays honest. Confirm with the guide before Phase 5 writing starts.</div>
+
+<h2>3. What Phase 0 established</h2>
+<table>
+<tr><th>Finding</th><th>Evidence</th></tr>
+<tr><td><b>No dataset pair transfers in both directions.</b> The symmetric 2×2 design in plan v1 does not exist.</td><td>8 datasets · 28 pairings · 50 valid directions · 2 tree families · 3 seeds · bootstrap CIs</td></tr>
+<tr><td><b>Why it is structural, not bad luck.</b> A good <i>source</i> is attack-rich with strong signal — exactly what makes it a useless <i>target</i>. A good <i>target</i> is benign-heavy — which starves it as a <i>source</i>. The roles are mutually exclusive.</td><td>Bot-IoT: 0.013% benign, 2/6 as source, 0/6 as target. NF-CIC2018: 88% benign, 5/7 as target, 0/7 as source.</td></tr>
+<tr><td><b>All 41 failures reduce to exactly three mechanisms.</b></td><td>12 = target has no benign class · 18 = concept inversion (ROC &lt; 0.5) · 11 = ranking survives but the threshold does not (a <i>calibration</i> failure, not a transfer failure). <small>Counts corrected from 12/22/7 — see <code>PHASE0_TEAM_REFERENCE.md</code> §8 error #7.</small></td></tr>
+<tr><td><b>Transferability depends on the model family, before compression.</b> 6 of 9 directions survive a change from trees to a neural network; one <i>new</i> direction appears that the trees had backwards. Of the 3 that do not survive, <b>only one is a real model-class effect</b> — on the other two, logistic regression beats every model (ROC 0.918 / 0.911), so the MLP was the failure, not the transfer.</td><td>Corrected matrix + 4 diagnostic tests, 23 Aug — <code>Phase 0/11</code></td></tr><tr><td><b>A dataset-provenance error was caught internally and corrected.</b> The v1.0 TON_IoT freeze used 2 of 23 shards plus a derivative file, overstating benign traffic 3.7×.</td><td>Rebuilt as v2.0; all 50 directions re-measured; <code>Bot-IoT → TON_IoT</code> margin fell +0.2448 → +0.1552</td></tr>
+<tr><td><b>The neural network is not weak — it just doesn't travel.</b> Same-network it trails the forest by only 0.043 macro-F1, ROC-AUC ≥ 0.943 on all 8 datasets.</td><td>Same-network held-out check, identical splits</td></tr>
+<tr><td><b>Cross-network behaviour is far less stable than same-network.</b> Identical architecture, identical data — different random seed, completely different generalization.</td><td>NN seed std: same-network 0.0034 vs cross-network 0.0467 (Phase 0 sklearn probe). <small>⚠ Phase 1's Keras harness measures a different spread on the current population — cite <code>Phase 1/scripts/results_phase1_summary.json</code> for anything current.</small></td></tr>
+<tr class="ok"><td><b>Confirmed and sharpened at Gate 2 (Phase 1).</b> Running the matrix with the families the plan actually specifies cut the population 6 → 4. Two of the drops are the model-family effect itself: one direction only trees can do, one only smooth models rank correctly on.</td><td><code>Phase 1/scripts/results_gate2_table.md</code> · <code>results_gate2_verdict.json</code> · <code>Phase 1/07_CHANGELOG.md</code> 6 Sep</td></tr>
+</table>
+
+<h2>4. Deliverables on disk</h2>
+<table>
+<tr><th>Artifact</th><th>Location</th><th>Status</th></tr>
+<tr class="ok"><td>Versioned aligned datasets — 8 source pools + 8 target pools + manifest</td><td><code>Phase 0/frozen/</code> — version in <code>MANIFEST.json</code>; see <code>frozen/README.md</code> for what is and isn't authoritative</td><td><span class="tag g">DONE · v2.1, D1 verified</span></td></tr>
+<tr class="ok"><td>Preprocessing contract — binding</td><td><code>Phase 0/06_PREPROCESSING_CONTRACT.md</code></td><td><span class="tag g">DONE · Rule 12 added 6 Sep</span></td></tr>
+<tr class="bad"><td>Shared loader module <b>— DO NOT IMPORT</b></td><td><code>Phase 0/scripts/edi_data.py</code></td><td><span class="tag r">SUPERSEDED — predates the 8-dataset path and the v2.0/v2.1 freeze. Read <code>frozen/</code> directly.</span></td></tr>
+<tr class="ok"><td>50-direction transfer matrix + per-pair diagnosis</td><td><code>Phase 0/evidence/</code> (matrix regenerated from v2.1 results)</td><td><span class="tag g">DONE</span></td></tr>
+<tr class="ok"><td>Guide briefing + approved scope + Gate 2 probe</td><td><code>Phase 0/08, 09, 10</code></td><td><span class="tag g">DONE</span></td></tr>
+<tr class="ok"><td><b>Implementation plan</b> <small>(version in the file's own header)</small></td><td><code>EDI/implementation_plan.md</code></td><td><span class="tag g">CURRENT</span></td></tr>
+<tr class="ok"><td>Evaluation harness — unaggregated per-seed, paired-design ready, 0.5 + ROC-AUC + source-calibrated threshold</td><td><code>Phase 1/scripts/harness.py</code></td><td><span class="tag g">DONE 6 Sep</span></td></tr>
+<tr class="ok"><td>Three model families × 4 sources + MLP architecture sweep (3 sizes × 10 seeds)</td><td><code>Phase 1/scripts/train_phase1.py</code> · <code>Phase 1/models/</code> (144 fp32 models)</td><td><span class="tag g">DONE 6 Sep · 396 per-seed records</span></td></tr>
+<tr class="ok"><td>MLP architecture decision + Panel 2 decision (pre-registered records)</td><td><code>Phase 1/04_MLP_ARCHITECTURE_DECISION.md</code> · <code>05_PANEL2_DECISION.md</code></td><td><span class="tag g">DONE</span></td></tr>
+<tr class="ok"><td>MDE pilot — measured paired noise floor, all 4 directions</td><td><code>Phase 1/scripts/results_mde_pilot.json</code> · <code>results_gate_check.json</code></td><td><span class="tag g">DONE 7 Sep</span></td></tr>
+<tr><td>Compressed model zoo</td><td>Phase 2</td><td>not started</td></tr>
+<tr class="ok"><td><b>Working Pi + proven int8 toolchain</b> — <code>edi-pi</code>, aarch64, <code>ai-edge-litert</code> 2.2.0, desktop off (~730 MiB free)</td><td><code>Phase 4/01_PI_AS_BUILT.md</code></td><td><span class="tag g">BUILT 26 Sep</span> <small>stress-loop + thermal checks outstanding</small></td></tr>
+<tr class="warn"><td>Phase 2 spec — 273-artifact zoo, 6 acceptance criteria</td><td><code>Phase 2/01_COMPRESSION_SWEEP_SPEC.md</code></td><td><span class="tag b">SPECIFIED 4 Nov</span> <small>1 open decision: DT compression path</small></td></tr>
+<tr class="bad"><td><b>Project backup</b></td><td>—</td><td><span class="tag r">NONE — single copy on the AIO's G:\</span></td></tr>
+</table>
+
+<h2>5. This week — 4–10 Nov</h2>
+<table>
+<tr><th class="n">#</th><th>Action</th><th>Owner</th><th>Why it matters</th></tr>
+<tr class="bad"><td class="n">0</td><td><b>Back the project up</b> — to the laptop and to cloud storage</td><td>you</td><td><b>Today.</b> 144 trained models, the frozen datasets, every result JSON and the whole doc set exist in <i>one</i> place, on a machine just back from repair. The only risk here that working harder cannot recover.</td></tr>
+<tr class="ok"><td class="n">1</td><td><s>Buy and fit Pi cooling</s> → <b>not needed. Phase 4 unblocked.</b> Reboot the Pi, then re-run the formal acceptance test</td><td>D</td><td><b>Measured 4 Nov.</b> All-core stress throttles (clock 1.4 → 1.2 GHz) and <b>heatsinks gave no measurable benefit</b> — but Phase 4's real workload is <b>single-threaded inference</b>, and that runs <b>CLEAN: 51.5 °C, 1400 MHz held, zero live throttle, +8.5 °C headroom</b>. Phase 4 proceeds <b>single-core, <code>taskset</code>-pinned</b>. Only remaining step: reboot to clear the sticky <code>0x80000</code> bit so check 5 can read <code>0x0</code>.</td></tr>
+<tr class="ok"><td class="n">2</td><td><s><b>Phase 2 — compression sweep</b></s></td><td>C</td><td><b>DONE 4 Nov.</b> 423 variants, 405 artifacts, 44 min. <b>All six acceptance criteria PASS</b>; criterion 3 reproduced the MDE pilot exactly on 40 comparisons. See <code>Phase 2/07_CHANGELOG.md</code>.</td></tr>
+<tr class="warn"><td class="n">3</td><td><b>Phase 3 — cross-evaluate the zoo.</b> Decide first: fold the evasion experiment in, or run it as a separate pass</td><td>B</td><td>~900 evaluations, ~30–40 min. The security/evasion study is an <i>extra axis on Phase 3</i>, so deciding now means building Phase 3 once instead of twice.</td></tr>
+<tr class="ok"><td class="n">4</td><td><s>Join <code>edi-pi</code> to the project network</s></td><td>D</td><td><b>Done.</b> Home Wi-Fi, <code>192.168.0.163</code>, SSH key login verified <i>directly from the AIO</i> — no laptop intermediary needed for Phase 4.</td></tr>
+<tr class="ok"><td class="n">5</td><td><s>Record the <b>calibration-drift</b> finding as a plan-level change</s></td><td>B</td><td><b>Done.</b> Plan v2.5 — source-calibrated threshold raised to co-primary, plus the mandatory calibration-vs-capacity labelling rule.</td></tr>
+<tr class="warn"><td class="n">4</td><td>Close the documentation debt: environment/Keras provenance, Phase 0 RF non-reproducibility, samples-per-parameter 1.1→3.9, source-prior shift, dedup-limited pool, architecture trade-off as a limitation</td><td>A</td><td>None blocks Phase 2, all are expensive to reconstruct in November. See <code>Phase 1/07_CHANGELOG.md</code>.</td></tr>
+<tr><td class="n">5</td><td>Run <code>cleanup_phase0.ps1 -Execute</code> (~61 GB) and delete the orphaned <code>d1_intermediate_presample.parquet</code></td><td>A</td><td>Safe now: D1 is complete and the pool is dedup-limited, so the raw bag has no further computational use. Dry-run reviewed.</td></tr>
+</table>
+
+<h2>6. Risk register — live</h2>
+<table>
+<tr><th>Risk</th><th>Severity</th><th>Fallback</th></tr>
+<tr class="ok"><td><s><b>Gate 2 fails — fewer than 4 directions survive</b></s></td><td><span class="tag g">CLOSED 6 Sep</span></td><td>Passed with exactly 4. The fallback (2 strongest + same-network study) was not needed — but the margin was zero, so the population cannot absorb another loss without reopening this.</td></tr>
+<tr class="warn"><td><b>Population has no margin</b> — Gate 2 passed at exactly its floor</td><td><span class="tag y">MED</span></td><td>4 of 4 surviving directions are load-bearing. If any is later invalidated, the gate retroactively fails and the MVP fallback applies. Do not silently drop a direction in Phases 2–5.</td></tr>
+<tr class="warn"><td><b>Compression effect is below the noise floor on half the population</b></td><td><span class="tag y">MED</span></td><td>MDE pilot, 7 Sep: 2 of 4 directions show an int8 effect smaller than their own paired MDE at n=10 — and the gate check confirms those are robust, well-above-baseline models, so this is a real null, not a floor artifact. Report the null; do not chase it with seed count (<code>Bot-IoT → IoT-23</code> would need ≈100 seeds).</td></tr>
+<tr class="ok"><td><s>Pi hardware arrives late</s></td><td><span class="tag g">CLOSED</span></td><td>Pi 3 (1 GB) borrowed 23 Aug. The one dependency with an uncontrollable delivery time is closed.</td></tr><tr class="bad"><td><b>Model too small for compression to be measurable</b></td><td><span class="tag r">HIGH</span></td><td>MLP(32,16) is 865 params — int8 saves 2.5 KB against ~20–100 µs of interpreter overhead. Unmeasurable on <i>any</i> Pi. Select architecture on compressibility range too; include MLP(128,64,32). Report throughput, not per-inference latency.</td></tr><tr class="warn"><td>Under-voltage or thermal throttling corrupts Phase 4</td><td><span class="tag y">MED</span></td><td>5 V/2.5 A PSU + heatsink. Log <code>get_throttled</code> and <code>measure_temp</code> per window; discard throttled runs. Throttling mimics exactly the effect being measured.</td></tr>
+<tr class="warn"><td>Keras NN underperforms the sklearn probe</td><td><span class="tag y">MED</span></td><td>Architecture sweep already scoped. If it still underperforms, report DT as the working line and the NN failure as the which-survives finding.</td></tr>
+<tr><td>A family won't compress (accuracy cliff)</td><td><span class="tag b">LOW</span></td><td>This <i>is</i> a finding. Report it; do not force it.</td></tr>
+<tr><td>Which-survives map shows no differentiation</td><td><span class="tag b">LOW</span></td><td>Uniform degradation is still a result. Curves + decision rule stand; drop the map to secondary.</td></tr>
+<tr class="bad"><td><b>CLOSED — Panel 2 divergence no longer available</b></td><td><span class="tag r">LOST</span></td><td>Panel 2 fell to n=1 at Gate 2; a single direction can't "diverge." Decided (Option A) 6 Sep — see Phase 1/05_PANEL2_DECISION.md. Withdrawn as a lost contribution, not an omission.</td></tr>
+</table>
+
+<h2>7. Minimum viable project</h2>
+<div class="box">If everything runs late, the smallest defensible deliverable is: <b>Gate 1 passed + the zero-two-way structural finding + baseline gap on ≥2 directions + a coarse compression sweep + full and most-compressed models measured on the Pi + the decision-rule framing.</b>
+<p style="margin-bottom:0">The negative results — zero two-way transfer across 50 directions, the three-mechanism failure taxonomy, and the model-family dependence of transfer (now confirmed twice: at the Phase 0 probe and again at Gate 2, where it cut the population 6 → 4) — are <b>already secured and already publishable</b>, independent of anything Phases 2–5 produce. <b>The project can no longer fail to have a contribution.</b> Everything beyond the MVP is upside.</p></div>
+
+<p style="margin-top:40px;color:var(--mut);font-size:12px;border-top:1px solid var(--line);padding-top:12px">
+Status as of <b>7 Sep 2026</b>. Phase 1 figures from <code>Phase 1/scripts/results_gate2_verdict.json</code>, <code>results_gate2_table.md</code> (generated), <code>results_phase1_summary.json</code> (396 unaggregated per-seed records), <code>results_mde_pilot.json</code> and <code>results_gate_check.json</code>. Phase 0 figures from <code>Phase 0/scripts/results_full8.json</code>, <code>results_nn_probe.json</code>, <code>results_samenet.json</code>, <code>results_passes_ci.json</code>. Seeds: sample 7, split 11, model 0/1/2 (0–9 for the Keras NN). Six aligned features; natural (non-deduplicated) targets throughout. <b>Where this page and a <code>results_*.json</code> disagree, the results file wins</b> — regenerate rather than hand-edit.
+</p>
+</div>

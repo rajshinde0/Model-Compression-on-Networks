@@ -1,0 +1,77 @@
+{
+ "directions": [
+  {
+   "source": "Bot-IoT",
+   "target": "IoT-23",
+   "tree_pass": true,
+   "logistic_regression_pass": true,
+   "mlp_128_64_32_pass": true,
+   "any_mlp_arch_pass": true,
+   "gate2_pass": true,
+   "panel": "Panel 1"
+  },
+  {
+   "source": "Bot-IoT",
+   "target": "TON_IoT",
+   "tree_pass": true,
+   "logistic_regression_pass": false,
+   "mlp_128_64_32_pass": true,
+   "any_mlp_arch_pass": true,
+   "gate2_pass": true,
+   "panel": "Panel 1"
+  },
+  {
+   "source": "NF-BoT-IoT",
+   "target": "NF-CIC2018",
+   "tree_pass": false,
+   "logistic_regression_pass": false,
+   "mlp_128_64_32_pass": false,
+   "any_mlp_arch_pass": false,
+   "gate2_pass": false,
+   "panel": "Panel 2"
+  },
+  {
+   "source": "NF-BoT-IoT",
+   "target": "NF-ToN-IoT",
+   "tree_pass": true,
+   "logistic_regression_pass": false,
+   "mlp_128_64_32_pass": true,
+   "any_mlp_arch_pass": true,
+   "gate2_pass": true,
+   "panel": "Panel 1"
+  },
+  {
+   "source": "NF-BoT-IoT",
+   "target": "NF-UNSW",
+   "tree_pass": false,
+   "logistic_regression_pass": false,
+   "mlp_128_64_32_pass": false,
+   "any_mlp_arch_pass": false,
+   "gate2_pass": false,
+   "panel": "Panel 2 (NF-UNSW rule)"
+  },
+  {
+   "source": "NF-ToN-IoT",
+   "target": "NF-CIC2018",
+   "tree_pass": true,
+   "logistic_regression_pass": true,
+   "mlp_128_64_32_pass": true,
+   "any_mlp_arch_pass": true,
+   "gate2_pass": true,
+   "panel": "Panel 2"
+  },
+  {
+   "source": "UNSW-NB15",
+   "target": "NF-ToN-IoT",
+   "tree_pass": true,
+   "logistic_regression_pass": false,
+   "mlp_128_64_32_pass": false,
+   "any_mlp_arch_pass": false,
+   "gate2_pass": false,
+   "panel": "Panel 1"
+  }
+ ],
+ "n_directions_passing": 4,
+ "panel1_passing": 3,
+ "gate2_result": "PASS"
+}

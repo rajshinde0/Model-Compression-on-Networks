@@ -1,0 +1,32 @@
+[
+ {
+  "direction": "Bot-IoT->IoT-23",
+  "seed": 0,
+  "f1_float_io": 0.7368,
+  "f1_int8_io": 0.7368,
+  "roc_float_io": 0.6748,
+  "roc_int8_io": 0.6748,
+  "d_f1": 0.0,
+  "d_roc": 0.0
+ },
+ {
+  "direction": "Bot-IoT->TON_IoT",
+  "seed": 0,
+  "f1_float_io": 0.5982,
+  "f1_int8_io": 0.5982,
+  "roc_float_io": 0.659,
+  "roc_int8_io": 0.659,
+  "d_f1": 0.0,
+  "d_roc": 0.0
+ },
+ {
+  "direction": "NF-BoT-IoT->NF-ToN-IoT",
+  "seed": 3,
+  "f1_float_io": 0.537,
+  "f1_int8_io": 0.537,
+  "roc_float_io": 0.6443,
+  "roc_int8_io": 0.6443,
+  "d_f1": 0.0,
+  "d_roc": 0.0
+ }
+]

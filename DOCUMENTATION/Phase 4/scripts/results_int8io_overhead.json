@@ -1,0 +1,29 @@
+{
+ "model_int8_io": "models/keras_mlp_128-64-32_Bot-IoT_s7-11-0__ptq-int8-io.tflite",
+ "model_float_io": "models/keras_mlp_128-64-32_Bot-IoT_s7-11-0__ptq-int8.tflite",
+ "reps": 3000,
+ "warmup": 300,
+ "core": 3,
+ "input_scale": 0.10563132166862488,
+ "input_zero_point": -84,
+ "measurements_us": {
+  "A  numpy quantize (as benchmarked)": 78.906,
+  "B  scalar/Python quantize": 23.489,
+  "C  buffered numpy quantize": 75.625,
+  "D  dequantize output": 26.927,
+  "E  set_tensor+invoke+get_tensor (no conversion)": 26.198
+ },
+ "float_io_per_flow_us": 26.875,
+ "numpy_quantize_us": 78.906,
+ "scalar_quantize_us": 23.489,
+ "buffered_numpy_quantize_us": 75.625,
+ "dequantize_us": 26.927,
+ "pure_inference_us": 26.198,
+ "conversion_as_implemented_us": 105.833,
+ "conversion_best_us": 50.416,
+ "conversion_over_inference_as_implemented": 4.0397358576990605,
+ "conversion_over_inference_best": 1.9244217115810365,
+ "float_io_overhead_vs_pure_inference_us": 0.6769999999999996,
+ "numpy_vs_scalar_ratio": 3.359274554046575,
+ "conclusion": "The int8-I/O per-flow penalty is client-side conversion, not the model. The float-I/O sibling performs the same conversion inside the graph at effectively zero cost. numpy is SLOWER than scalar Python arithmetic at this array size because per-call overhead dominates 6 elements."
+}

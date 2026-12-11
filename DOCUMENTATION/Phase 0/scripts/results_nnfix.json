@@ -1,0 +1,167 @@
+[
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-CIC2018",
+  "recipe": "probe  (32,16) early-stop",
+  "f1": 0.344,
+  "std": 0.07,
+  "roc": 0.2198,
+  "epochs": 84,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-CIC2018",
+  "recipe": "relaxed(32,16) patient-stop",
+  "f1": 0.3422,
+  "std": 0.0717,
+  "roc": 0.2048,
+  "epochs": 79,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-CIC2018",
+  "recipe": "wider (128,64,32) patient-stop",
+  "f1": 0.3625,
+  "std": 0.0777,
+  "roc": 0.14,
+  "epochs": 69,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-CIC2018",
+  "recipe": "probe  (32,16) early-stop",
+  "f1": 0.4506,
+  "std": 0.0036,
+  "roc": 0.6637,
+  "epochs": 75,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-CIC2018",
+  "recipe": "relaxed(32,16) patient-stop",
+  "f1": 0.4518,
+  "std": 0.0023,
+  "roc": 0.6692,
+  "epochs": 80,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-CIC2018",
+  "recipe": "wider (128,64,32) patient-stop",
+  "f1": 0.4679,
+  "std": 0.0028,
+  "roc": 0.8154,
+  "epochs": 80,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "IoT-23",
+  "target": "NF-CIC2018",
+  "recipe": "probe  (32,16) early-stop",
+  "f1": 0.4697,
+  "std": 0.0042,
+  "roc": 0.5376,
+  "epochs": 56,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "IoT-23",
+  "target": "NF-CIC2018",
+  "recipe": "relaxed(32,16) patient-stop",
+  "f1": 0.4714,
+  "std": 0.0041,
+  "roc": 0.3957,
+  "epochs": 80,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "IoT-23",
+  "target": "NF-CIC2018",
+  "recipe": "wider (128,64,32) patient-stop",
+  "f1": 0.472,
+  "std": 0.0017,
+  "roc": 0.1833,
+  "epochs": 80,
+  "baseline": 0.4681,
+  "verdict": "fail"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "TON_IoT",
+  "recipe": "probe  (32,16) early-stop",
+  "f1": 0.3922,
+  "std": 0.2125,
+  "roc": 0.668,
+  "epochs": 14,
+  "baseline": 0.491,
+  "verdict": "fail"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "TON_IoT",
+  "recipe": "relaxed(32,16) patient-stop",
+  "f1": 0.3922,
+  "std": 0.2125,
+  "roc": 0.668,
+  "epochs": 26,
+  "baseline": 0.491,
+  "verdict": "fail"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "TON_IoT",
+  "recipe": "wider (128,64,32) patient-stop",
+  "f1": 0.5496,
+  "std": 0.0108,
+  "roc": 0.6725,
+  "epochs": 42,
+  "baseline": 0.491,
+  "verdict": "PASS"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "IoT-23",
+  "recipe": "probe  (32,16) early-stop",
+  "f1": 0.4227,
+  "std": 0.3146,
+  "roc": 0.5717,
+  "epochs": 14,
+  "baseline": 0.469,
+  "verdict": "fail"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "IoT-23",
+  "recipe": "relaxed(32,16) patient-stop",
+  "f1": 0.4227,
+  "std": 0.3146,
+  "roc": 0.5717,
+  "epochs": 26,
+  "baseline": 0.469,
+  "verdict": "fail"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "IoT-23",
+  "recipe": "wider (128,64,32) patient-stop",
+  "f1": 0.5059,
+  "std": 0.0005,
+  "roc": 0.6646,
+  "epochs": 42,
+  "baseline": 0.469,
+  "verdict": "PASS"
+ }
+]

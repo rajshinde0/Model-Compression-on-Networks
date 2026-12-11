@@ -1,0 +1,1097 @@
+{
+ "generated_by": "make_figures.py",
+ "figures": {
+  "F1": {
+   "file": "F1_gap_vs_level.png",
+   "source": "Phase 3/scripts/results_phase3_summary.json",
+   "n_series": 20,
+   "note": "rings mark cells detectable at the conservative floor",
+   "series": [
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "decision_tree",
+      "default"
+     ],
+     "technique": "ccp",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.20733333333333334,
+      0.20733333333333334,
+      0.18923333333333334,
+      0.11779999999999997,
+      0.010199999999999987
+     ],
+     "n_established": 2
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "prune",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.21456,
+      0.13289,
+      0.054749999999999986,
+      0.08634,
+      0.05626999999999999
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "prune",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.22476000000000002,
+      0.15525000000000003,
+      0.23183000000000004,
+      0.21545,
+      0.020819999999999995
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "prune_then_int8",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.21456,
+      0.002410000000000012,
+      -0.024550000000000016,
+      0.007220000000000027,
+      0.014570000000000005
+     ],
+     "n_established": 4
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "prune_then_int8",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.22476000000000002,
+      0.02370000000000001,
+      0.030700000000000015,
+      0.016969999999999985,
+      -0.009370000000000007
+     ],
+     "n_established": 3
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "decision_tree",
+      "default"
+     ],
+     "technique": "ccp",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.3088666666666667,
+      0.3088666666666667,
+      0.2907,
+      0.2261333333333333,
+      0.1646333333333333
+     ],
+     "n_established": 2
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "prune",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.20561,
+      0.20335999999999999,
+      0.14631,
+      0.16072000000000003,
+      0.17421999999999999
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "prune",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.21185,
+      0.19184,
+      0.21482,
+      0.19847,
+      0.13058999999999998
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "prune_then_int8",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.20561,
+      0.15608,
+      0.13652999999999998,
+      0.15326,
+      0.1631
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "prune_then_int8",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.21185,
+      0.16473,
+      0.16892000000000001,
+      0.15791000000000002,
+      0.1122
+     ],
+     "n_established": 3
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "decision_tree",
+      "default"
+     ],
+     "technique": "ccp",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.37766666666666665,
+      0.37716666666666665,
+      0.3970666666666666,
+      0.40513333333333335,
+      0.4004999999999999
+     ],
+     "n_established": 3
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "prune",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.4803,
+      0.53189,
+      0.51417,
+      0.50781,
+      0.46236
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "prune",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.44198000000000004,
+      0.44749999999999995,
+      0.42545,
+      0.41422,
+      0.41950000000000004
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "prune_then_int8",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.4803,
+      0.54113,
+      0.53253,
+      0.5127200000000001,
+      0.4706
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "prune_then_int8",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.44198000000000004,
+      0.43309,
+      0.42510000000000003,
+      0.41538,
+      0.42054
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "decision_tree",
+      "default"
+     ],
+     "technique": "ccp",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.2793666666666667,
+      0.2791,
+      0.2632,
+      0.2592333333333333,
+      0.2905
+     ],
+     "n_established": 3
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "prune",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.24689999999999998,
+      0.19029,
+      0.22807,
+      0.19672000000000003,
+      0.20595
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "prune",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.21486999999999998,
+      0.18865000000000004,
+      0.16863999999999998,
+      0.17397999999999997,
+      0.21084999999999998
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "prune_then_int8",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.24689999999999998,
+      0.21042,
+      0.23979000000000003,
+      0.2064,
+      0.20505
+     ],
+     "n_established": 0
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "prune_then_int8",
+     "levels": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8
+     ],
+     "gaps": [
+      0.21486999999999998,
+      0.20522,
+      0.18314,
+      0.18588999999999997,
+      0.22598
+     ],
+     "n_established": 0
+    }
+   ]
+  },
+  "F1b": {
+   "file": "F1b_point_techniques.png",
+   "source": "Phase 3/scripts/results_phase3_summary.json",
+   "n_bars": 20,
+   "rows": [
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "ptq_int8",
+     "mean_d_gap": -0.19603,
+     "established": true
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "ptq_int8",
+     "mean_d_gap": -0.19717999999999997,
+     "established": true
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "qat_int8",
+     "mean_d_gap": -0.19853,
+     "established": true
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "qat_int8",
+     "mean_d_gap": -0.19462000000000002,
+     "established": true
+    },
+    {
+     "direction": "Bot-IoT->IoT-23",
+     "arm": [
+      "logistic_regression",
+      "default"
+     ],
+     "technique": "wq_int8",
+     "mean_d_gap": -9.999999999998899e-05,
+     "established": false
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "ptq_int8",
+     "mean_d_gap": -0.04421999999999998,
+     "established": true
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "ptq_int8",
+     "mean_d_gap": -0.04422999999999998,
+     "established": true
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "qat_int8",
+     "mean_d_gap": -0.03551999999999998,
+     "established": false
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "qat_int8",
+     "mean_d_gap": -0.04025999999999998,
+     "established": true
+    },
+    {
+     "direction": "Bot-IoT->TON_IoT",
+     "arm": [
+      "logistic_regression",
+      "default"
+     ],
+     "technique": "wq_int8",
+     "mean_d_gap": -9.999999999998899e-05,
+     "established": false
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "ptq_int8",
+     "mean_d_gap": 0.0012400000000000189,
+     "established": false
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "ptq_int8",
+     "mean_d_gap": -0.02712,
+     "established": false
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "qat_int8",
+     "mean_d_gap": 0.0011699999999999987,
+     "established": false
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "qat_int8",
+     "mean_d_gap": -0.018990000000000007,
+     "established": false
+    },
+    {
+     "direction": "NF-BoT-IoT->NF-ToN-IoT",
+     "arm": [
+      "logistic_regression",
+      "default"
+     ],
+     "technique": "wq_int8",
+     "mean_d_gap": 0.0004999999999999449,
+     "established": false
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "ptq_int8",
+     "mean_d_gap": 0.009319999999999995,
+     "established": false
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "ptq_int8",
+     "mean_d_gap": 0.007400000000000006,
+     "established": false
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "keras_mlp",
+      "128,64,32"
+     ],
+     "technique": "qat_int8",
+     "mean_d_gap": -0.07164000000000001,
+     "established": false
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "keras_mlp",
+      "32,16"
+     ],
+     "technique": "qat_int8",
+     "mean_d_gap": -0.02643000000000002,
+     "established": false
+    },
+    {
+     "direction": "NF-ToN-IoT->NF-CIC2018",
+     "arm": [
+      "logistic_regression",
+      "default"
+     ],
+     "technique": "wq_int8",
+     "mean_d_gap": 0.0031999999999999806,
+     "established": false
+    }
+   ],
+   "n_established": 7,
+   "n_established_widened": 0,
+   "caption_claim_checked": "no point technique is established as having WIDENED the gap; 7 are established and all narrowed"
+  },
+  "F2": {
+   "file": "F2_evasion_vs_budget.png",
+   "source": "Security/scripts/results_evasion_records.json",
+   "curve_definition": "one curve per (family, architecture, technique, level, source, pool, kind, threshold, seed) on direction == 'all' -- matches evasion_analyse.py build_seed_rows()",
+   "grid": [
+    0.12,
+    0.45,
+    1.6,
+    5.6,
+    20.0,
+    69.0
+   ],
+   "n_curves_complete": 1298,
+   "n_non_monotonic": 518,
+   "frac_non_monotonic_recomputed": 0.39907550077041604,
+   "frac_non_monotonic_in_summary": 0.399075500770416,
+   "context_per_axis": {
+    "note": "the SAME test applied per perturbation axis (dur/byt/pkt/all) rather than to the combined axis only. A different population, reported here as context and never as the headline.",
+    "n_curves": 1298,
+    "n_non_monotonic": 518,
+    "frac_non_monotonic": 0.39907550077041604
+   },
+   "highlighted": [
+    {
+     "key": [
+      "keras_mlp",
+      "128,64,32",
+      "qat_int8",
+      "None",
+      "NF-ToN-IoT",
+      "NF-CIC2018",
+      "cross",
+      "fixed_0.5",
+      "7"
+     ],
+     "rates": [
+      0.24850903968067622,
+      0.31232683728574784,
+      0.8909133599436487,
+      0.045221883071143464,
+      0.0054003287156609535,
+      0.00023479690068091102
+     ],
+     "largest_drop": 0.8456914768725052
+    },
+    {
+     "key": [
+      "keras_mlp",
+      "128,64,32",
+      "fp32_tflite",
+      "None",
+      "NF-ToN-IoT",
+      "NF-CIC2018",
+      "cross",
+      "source_calibrated",
+      "7"
+     ],
+     "rates": [
+      0.023316298594634056,
+      0.05845044716189086,
+      0.8916773133783538,
+      0.057811644460668006,
+      0.006296769483482388,
+      0.0013688629311918233
+     ],
+     "largest_drop": 0.8338656689176858
+    },
+    {
+     "key": [
+      "keras_mlp",
+      "128,64,32",
+      "ptq_int8",
+      "None",
+      "NF-ToN-IoT",
+      "NF-CIC2018",
+      "cross",
+      "source_calibrated",
+      "7"
+     ],
+     "rates": [
+      0.030657596371882086,
+      0.1600453514739229,
+      0.8946031746031746,
+      0.06984126984126984,
+      0.005578231292517007,
+      0.0007709750566893424
+     ],
+     "largest_drop": 0.8247619047619048
+    },
+    {
+     "key": [
+      "keras_mlp",
+      "128,64,32",
+      "prune",
+      "0.8",
+      "NF-ToN-IoT",
+      "NF-CIC2018",
+      "cross",
+      "fixed_0.5",
+      "9"
+     ],
+     "rates": [
+      0.12018696778970751,
+      0.3002128841169937,
+      0.9847741577193632,
+      0.9904202147352832,
+      0.9047112180673824,
+      0.08668085894113291
+     ],
+     "largest_drop": 0.8180303591262496
+    },
+    {
+     "key": [
+      "keras_mlp",
+      "128,64,32",
+      "prune_then_int8",
+      "0.8",
+      "NF-ToN-IoT",
+      "NF-CIC2018",
+      "cross",
+      "fixed_0.5",
+      "9"
+     ],
+     "rates": [
+      0.12040674832447423,
+      0.2180263461982898,
+      0.9905708342962791,
+      0.9906632770972961,
+      0.9093136122024498,
+      0.09627917725907095
+     ],
+     "largest_drop": 0.8130344349433788
+    },
+    {
+     "key": [
+      "keras_mlp",
+      "128,64,32",
+      "fp32_tflite",
+      "None",
+      "NF-ToN-IoT",
+      "NF-CIC2018",
+      "cross",
+      "fixed_0.5",
+      "0"
+     ],
+     "rates": [
+      0.15287885766927684,
+      0.19599263012436666,
+      0.7196683555964993,
+      0.8645785352372178,
+      0.05481345002303086,
+      0.015891294334408106
+     ],
+     "largest_drop": 0.809765085214187
+    }
+   ]
+  },
+  "F3": {
+   "file": "F3_tradeoff_scatter.png",
+   "source": "Phase 5/scripts/results_tradeoff.json",
+   "y_scale": "log -- a single 7.1x outlier flattens a linear axis",
+   "n_points": 27,
+   "points": [
+    {
+     "family": "decision_tree",
+     "architecture": "default",
+     "technique": "ccp",
+     "level": 0.2,
+     "bytes_saved": 3558.4444444444453,
+     "per_flow_vs_fp32": 1.0018672802112016,
+     "verdict": "UNRESOLVED"
+    },
+    {
+     "family": "decision_tree",
+     "architecture": "default",
+     "technique": "ccp",
+     "level": 0.4,
+     "bytes_saved": 7202.8888888888905,
+     "per_flow_vs_fp32": 1.0009366667394282,
+     "verdict": "TRADE-OFF"
+    },
+    {
+     "family": "decision_tree",
+     "architecture": "default",
+     "technique": "ccp",
+     "level": 0.6,
+     "bytes_saved": 10900.666666666668,
+     "per_flow_vs_fp32": 0.9984304916421188,
+     "verdict": "TRADE-OFF"
+    },
+    {
+     "family": "decision_tree",
+     "architecture": "default",
+     "technique": "ccp",
+     "level": 0.8,
+     "bytes_saved": 14545.111111111113,
+     "per_flow_vs_fp32": 0.9993803655109756,
+     "verdict": "TRADE-OFF"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "prune",
+     "level": 0.2,
+     "bytes_saved": 0.0,
+     "per_flow_vs_fp32": 1.0024861284943065,
+     "verdict": "NOT WORTH IT"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "prune",
+     "level": 0.4,
+     "bytes_saved": 0.0,
+     "per_flow_vs_fp32": 1.0021365699611564,
+     "verdict": "NOT WORTH IT"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "prune",
+     "level": 0.6,
+     "bytes_saved": 0.0,
+     "per_flow_vs_fp32": 1.0042731399223128,
+     "verdict": "NOT WORTH IT"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "prune",
+     "level": 0.8,
+     "bytes_saved": 0.0,
+     "per_flow_vs_fp32": 1.0028476231724912,
+     "verdict": "NOT WORTH IT"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "prune_then_int8",
+     "level": 0.2,
+     "bytes_saved": 28105.333333333332,
+     "per_flow_vs_fp32": 0.8362429107824314,
+     "verdict": "UNRESOLVED"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "prune_then_int8",
+     "level": 0.4,
+     "bytes_saved": 28105.333333333332,
+     "per_flow_vs_fp32": 0.8383607239442481,
+     "verdict": "UNRESOLVED"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "prune_then_int8",
+     "level": 0.6,
+     "bytes_saved": 28105.333333333332,
+     "per_flow_vs_fp32": 0.840151145699407,
+     "verdict": "UNRESOLVED"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "prune_then_int8",
+     "level": 0.8,
+     "bytes_saved": 28105.333333333332,
+     "per_flow_vs_fp32": 0.8344661303358831,
+     "verdict": "FREE"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "ptq_int8",
+     "level": null,
+     "bytes_saved": 28105.333333333332,
+     "per_flow_vs_fp32": 0.8351720680564888,
+     "verdict": "FREE"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "ptq_int8_io",
+     "level": null,
+     "bytes_saved": 28465.333333333332,
+     "per_flow_vs_fp32": 4.901518277648375,
+     "verdict": "TRADE-OFF"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "128,64,32",
+     "technique": "qat_int8",
+     "level": null,
+     "bytes_saved": 32798.666666666664,
+     "per_flow_vs_fp32": 0.8341046356576987,
+     "verdict": "FREE"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "prune",
+     "level": 0.2,
+     "bytes_saved": 0.0,
+     "per_flow_vs_fp32": 1.001220577221593,
+     "verdict": "NOT WORTH IT"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "prune",
+     "level": 0.4,
+     "bytes_saved": 0.0,
+     "per_flow_vs_fp32": 0.9982455822101519,
+     "verdict": "NOT WORTH IT"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "prune",
+     "level": 0.6,
+     "bytes_saved": 0.0,
+     "per_flow_vs_fp32": 1.0041852063967576,
+     "verdict": "NOT WORTH IT"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "prune",
+     "level": 0.8,
+     "bytes_saved": 0.0,
+     "per_flow_vs_fp32": 0.9985150939533487,
+     "verdict": "NOT WORTH IT"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "prune_then_int8",
+     "level": 0.2,
+     "bytes_saved": 592.8888888888896,
+     "per_flow_vs_fp32": 0.9912253195916898,
+     "verdict": "UNRESOLVED"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "prune_then_int8",
+     "level": 0.4,
+     "bytes_saved": 592.8888888888896,
+     "per_flow_vs_fp32": 0.9928553473462163,
+     "verdict": "UNRESOLVED"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "prune_then_int8",
+     "level": 0.6,
+     "bytes_saved": 592.8888888888896,
+     "per_flow_vs_fp32": 0.9906888875643654,
+     "verdict": "UNRESOLVED"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "prune_then_int8",
+     "level": 0.8,
+     "bytes_saved": 592.8888888888896,
+     "per_flow_vs_fp32": 0.9933865964554024,
+     "verdict": "FREE"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "ptq_int8",
+     "level": null,
+     "bytes_saved": 592.8888888888896,
+     "per_flow_vs_fp32": 0.9936586996576683,
+     "verdict": "FREE"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "ptq_int8_io",
+     "level": null,
+     "bytes_saved": 947.5555555555557,
+     "per_flow_vs_fp32": 7.136593216078448,
+     "verdict": "TRADE-OFF"
+    },
+    {
+     "family": "keras_mlp",
+     "architecture": "32,16",
+     "technique": "qat_int8",
+     "level": null,
+     "bytes_saved": 1187.5555555555557,
+     "per_flow_vs_fp32": 0.9915077886302326,
+     "verdict": "TRADE-OFF"
+    },
+    {
+     "family": "logistic_regression",
+     "architecture": "default",
+     "technique": "wq_int8",
+     "level": null,
+     "bytes_saved": -148.0,
+     "per_flow_vs_fp32": 0.9991130972872647,
+     "verdict": "NOT WORTH IT"
+    }
+   ]
+  }
+ },
+ "non_monotonic_crosscheck": {
+  "recomputed": 0.39907550077041604,
+  "published": 0.399075500770416,
+  "delta": 5.551115123125783e-17,
+  "agrees": true
+ }
+}

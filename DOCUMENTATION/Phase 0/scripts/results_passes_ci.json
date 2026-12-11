@@ -1,0 +1,77 @@
+[
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-CIC2018",
+  "f1": 0.7881,
+  "ci": [
+   0.7858,
+   0.7902
+  ],
+  "ci_width": 0.0044,
+  "baseline": 0.468,
+  "roc": 0.8418,
+  "oracle": 0.8143,
+  "oracle_inv": 0.491,
+  "genuine": true
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "IoT-23",
+  "f1": 0.7109,
+  "ci": [
+   0.7078,
+   0.7138
+  ],
+  "ci_width": 0.006,
+  "baseline": 0.4691,
+  "roc": 0.606,
+  "oracle": 0.7462,
+  "oracle_inv": 0.5779,
+  "genuine": true
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "TON_IoT",
+  "f1": 0.7098,
+  "ci": [
+   0.7068,
+   0.7126
+  ],
+  "ci_width": 0.0058,
+  "baseline": 0.4649,
+  "roc": 0.8032,
+  "oracle": 0.7277,
+  "oracle_inv": 0.4637,
+  "genuine": true
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "NF-CIC2018",
+  "f1": 0.6608,
+  "ci": [
+   0.6587,
+   0.6628
+  ],
+  "ci_width": 0.0041,
+  "baseline": 0.468,
+  "roc": 0.8762,
+  "oracle": 0.8043,
+  "oracle_inv": 0.4457,
+  "genuine": true
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-CIC2018",
+  "f1": 0.6032,
+  "ci": [
+   0.601,
+   0.6052
+  ],
+  "ci_width": 0.0042,
+  "baseline": 0.468,
+  "roc": 0.7313,
+  "oracle": 0.6733,
+  "oracle_inv": 0.4741,
+  "genuine": true
+ }
+]

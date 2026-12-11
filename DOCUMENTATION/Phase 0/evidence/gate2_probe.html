@@ -1,0 +1,62 @@
+<title>Gate 2 Probe</title><style>
+:root{--ink:#14181d;--mut:#5d6673;--line:#dfe3e8;--ok:#0b7a3b;--okbg:#e8f6ed;--bad:#b21f1f;--badbg:#fdecec;--warn:#8a5a00;--warnbg:#fdf3e0;--acc:#1a4fb4}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f4f6f8}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 24px 80px}
+header{border-bottom:3px solid var(--ink);padding-bottom:16px;margin-bottom:28px}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:-.4px}.sub{color:var(--mut);font-size:14px}
+h2{font-size:19px;margin:38px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:14px;margin:22px 0 8px;text-transform:uppercase;letter-spacing:.6px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef1f4;font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px;color:var(--mut)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+tr.ok td{background:var(--okbg)}tr.bad td{background:var(--badbg)}tr.new td{background:var(--warnbg)}
+.tag{display:inline-block;padding:1px 7px;border-radius:3px;font-size:11.5px;font-weight:700}
+.g{background:var(--okbg);color:var(--ok)}.r{background:var(--badbg);color:var(--bad)}.y{background:var(--warnbg);color:var(--warn)}
+.kpi{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+.kpi div{flex:1;min-width:140px;background:#fff;padding:14px;text-align:center;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.kpi b{display:block;font-size:28px;letter-spacing:-1px}.kpi span{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
+.box{background:#fff;border-left:4px solid var(--acc);padding:14px 18px;margin:16px 0;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.box.r{border-left-color:var(--bad)}.box.g{border-left-color:var(--ok)}
+.bar{height:14px;background:var(--line);position:relative;border-radius:2px;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--acc)}
+small{color:var(--mut)}
+@media print{body{background:#fff}.wrap{padding:0;max-width:none}}
+</style><div class="wrap">
+<header><h1>Gate 2 Probe — does the neural network hold the nine directions?</h1><div class="sub">23 Aug 2026 · small MLP (32-16) vs RandomForest/DecisionTree · identical splits &amp; seeds as the 8-dataset matrix · <b>PROBE, not Gate 2 itself</b></div></header>
+<div class="kpi"><div><b>9</b><span>pass under trees</span></div><div><b>6</b><span>pass under NN</span></div><div><b>5</b><span>survive both</span></div><div><b>4</b><span>lost</span></div><div><b>1</b><span>new</span></div><div><b>14×</b><span>NN instability<br>cross vs same</span></div></div>
+<div class="box r"><b>The headline loss: <code>Bot-IoT → TON_IoT</code></b> — the direction that was the entire Option A recommendation. Under the NN it scores macro-F1 0.5950 against a 0.4649 baseline, which <i>looks</i> like a pass — but ROC-AUC is <b>0.5326</b>. The ranking is near-random and the margin is a threshold artifact. Rule 6 catches it. Without the ROC-AUC requirement it would have been reported as a pass.</div>
+<h2>Survive Gate 2 — pass under trees AND neural network</h2><table><tr><th>Source → Target</th><th class="n">Tree F1</th><th class="n">NN F1</th><th class="n">NN margin</th><th class="n">NN ROC</th><th class="n">NN seed std</th></tr>
+<tr class="ok"><td><b>NF-ToN-IoT → NF-CIC2018</b></td><td class="n">0.6556</td><td class="n">0.6463</td><td class="n">+0.1782</td><td class="n">0.807</td><td class="n">0.0237</td></tr>
+<tr class="ok"><td><b>NF-BoT-IoT → NF-ToN-IoT</b></td><td class="n">0.6118</td><td class="n">0.5450</td><td class="n">+0.1547</td><td class="n">0.631</td><td class="n">0.0123</td></tr>
+<tr class="ok"><td><b>NF-BoT-IoT → NF-CIC2018</b></td><td class="n">0.5201</td><td class="n">0.5534</td><td class="n">+0.0852</td><td class="n">0.769</td><td class="n">0.0073</td></tr>
+<tr class="ok"><td><b>UNSW-NB15 → NF-ToN-IoT</b></td><td class="n">0.4764</td><td class="n">0.4563</td><td class="n">+0.0661</td><td class="n">0.557</td><td class="n">0.0186</td></tr>
+<tr class="ok"><td><b>Bot-IoT → IoT-23</b></td><td class="n">0.7302</td><td class="n">0.5142</td><td class="n">+0.0452</td><td class="n">0.760</td><td class="n">0.0001</td></tr>
+</table>
+<h2>Lost — passed under trees, fails under the neural network</h2><table><tr><th>Source → Target</th><th class="n">Tree F1</th><th>Tree verdict</th><th class="n">NN F1</th><th class="n">NN ROC</th><th>NN verdict</th></tr>
+<tr class="bad"><td><b>IoT-23 → NF-CIC2018</b></td><td class="n">0.7044</td><td>PASS(dt)</td><td class="n">0.4699</td><td class="n"><b>0.132</b></td><td><span class="tag r">INVERTED</span></td></tr>
+<tr class="bad"><td><b>TON_IoT → NF-CIC2018</b></td><td class="n">0.5937</td><td>PASS(rf)</td><td class="n">0.4388</td><td class="n"><b>0.323</b></td><td><span class="tag r">INVERTED</span></td></tr>
+<tr class="bad"><td><b>UNSW-NB15 → NF-CIC2018</b></td><td class="n">0.7579</td><td>PASS(rf)</td><td class="n">0.4023</td><td class="n"><b>0.531</b></td><td><span class="tag r">FAIL</span></td></tr>
+<tr class="bad"><td><b>Bot-IoT → TON_IoT</b></td><td class="n">0.7097</td><td>PASS(both)</td><td class="n">0.5950</td><td class="n"><b>0.533</b></td><td><span class="tag r">FAIL</span></td></tr>
+</table><p><small>Three of the four were already single-family passes under trees (RF-only or DT-only). Only <code>Bot-IoT → TON_IoT</code> passed with both tree families and still fails the NN.</small></p>
+<h2>New — failed under trees, passes under the neural network</h2><table><tr><th>Source → Target</th><th class="n">Tree F1</th><th>Tree verdict</th><th class="n">NN F1</th><th class="n">NN margin</th><th class="n">NN ROC</th></tr>
+<tr class="new"><td><b>NF-BoT-IoT → NF-UNSW</b></td><td class="n">0.3608</td><td><span class="tag r">INVERTED</span></td><td class="n">0.5917</td><td class="n">+0.1019</td><td class="n">0.723</td></tr>
+</table><p><small>Under trees this direction <b>inverts</b>. Under the NN it transfers. Transferability is a property of the (dataset pair, model family) combination — not of the pair alone.</small></p>
+<h2>Is the NN just a weaker model? No.</h2>
+<p>The obvious objection, tested directly. Same-network held-out, identical splits (Rule 3a, 80/20, seed 11).</p>
+<table><tr><th>Dataset</th><th class="n">RF F1</th><th class="n">NN F1</th><th class="n">NN ROC</th><th class="n">RF − NN</th><th>deficit</th></tr>
+<tr><td>TON_IoT</td><td class="n">0.9831</td><td class="n">0.9076</td><td class="n">0.9944</td><td class="n">+0.0755</td><td><div class="bar"><i style="width:69%"></i></div></td></tr>
+<tr><td>Bot-IoT</td><td class="n">0.8773</td><td class="n">0.7712</td><td class="n">1.0000</td><td class="n">+0.1060</td><td><div class="bar"><i style="width:96%"></i></div></td></tr>
+<tr><td>IoT-23</td><td class="n">0.9375</td><td class="n">0.9292</td><td class="n">0.9731</td><td class="n">+0.0082</td><td><div class="bar"><i style="width:7%"></i></div></td></tr>
+<tr><td>UNSW-NB15</td><td class="n">0.8894</td><td class="n">0.8508</td><td class="n">0.9430</td><td class="n">+0.0386</td><td><div class="bar"><i style="width:35%"></i></div></td></tr>
+<tr><td>NF-ToN-IoT</td><td class="n">0.9071</td><td class="n">0.8565</td><td class="n">0.9564</td><td class="n">+0.0506</td><td><div class="bar"><i style="width:46%"></i></div></td></tr>
+<tr><td>NF-BoT-IoT</td><td class="n">0.9444</td><td class="n">0.9292</td><td class="n">0.9960</td><td class="n">+0.0152</td><td><div class="bar"><i style="width:14%"></i></div></td></tr>
+<tr><td>NF-UNSW</td><td class="n">0.9071</td><td class="n">0.8695</td><td class="n">0.9535</td><td class="n">+0.0376</td><td><div class="bar"><i style="width:34%"></i></div></td></tr>
+<tr><td>NF-CIC2018</td><td class="n">0.9831</td><td class="n">0.9717</td><td class="n">0.9914</td><td class="n">+0.0114</td><td><div class="bar"><i style="width:10%"></i></div></td></tr>
+<tr><td><b>mean</b></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"><b>+0.0429</b></td><td></td></tr></table>
+<div class="box g"><b>The network is competent.</b> It trails the forest by a mean of 0.043 macro-F1 on its own network, with ROC-AUC ≥ 0.943 everywhere. It learns the source distribution nearly as well as the forest does. What it does not do is carry that solution to another network.</div>
+<h3>The stability contrast is sharper than the accuracy contrast</h3><table><tr><th>NN seed-to-seed std</th><th class="n">value</th></tr><tr class="ok"><td>Same-network</td><td class="n">0.0034</td></tr><tr class="bad"><td>Cross-network</td><td class="n">0.0467</td></tr><tr><td><b>Ratio</b></td><td class="n"><b>14×</b></td></tr></table><p><small>Same-network the NN is essentially deterministic across seeds. Cross-network, individual directions reach std 0.20–0.29 (UNSW-NB15 → IoT-23 at 0.2278; NF-CIC2018 → IoT-23 at 0.2928). Different random initialisations of the same architecture on the same data land on solutions that generalize completely differently. <b>This is a finding, and it arrives before compression is applied at all.</b></small></p>
+<h2>Effect on Option B&rsquo;s study population</h2><table><tr><th></th><th class="n">Directions</th><th class="n">Panel 1 (IoT targets)</th><th class="n">Panel 2 (NF-CIC2018)</th></tr><tr><td>As scoped in <code>09</code></td><td class="n">9</td><td class="n">4</td><td class="n">5</td></tr><tr class="ok"><td><b>After this probe</b></td><td class="n"><b>5</b></td><td class="n"><b>3</b></td><td class="n"><b>2</b></td></tr><tr><td>If the NN-only direction is admitted</td><td class="n">6</td><td class="n">4</td><td class="n">2</td></tr></table><p><small>The 88%-benign concentration that motivated the two-panel split drops from 5-of-9 to 2-of-5 — the concern is materially reduced. Keep the split anyway: it is already pre-registered and costs nothing. Five directions across four sources and three targets, each verified under two genuinely different function classes, is a stronger foundation than nine where a third were single-family artifacts.</small></p>
+<h2>Why this is a probe, not Gate 2</h2><table><tr><th class="n">#</th><th>Reason it must be re-run in Phase 1</th></tr><tr><td class="n">1</td><td><b>Wrong toolchain.</b> sklearn <code>MLPClassifier</code>; the Pi path is Keras → TFLite, and Phase 2 needs QAT, which sklearn cannot do at all.</td></tr><tr><td class="n">2</td><td><b>No architecture search.</b> (32,16) was chosen, not tuned. Right now the claim is only "<i>this</i> NN loses four directions."</td></tr><tr><td class="n">3</td><td><b>Three seeds is too few</b> given cross-network std reaching 0.29. Use 5 minimum and report the spread.</td></tr><tr><td class="n">4</td><td><b>Early stopping may under-train.</b> Confirm against a fixed-epoch run.</td></tr></table><p><small>None of these make the <i>direction</i> of the result likely to reverse — the same-network evidence shows the network is competent, and a 14× stability gap is not an artifact of a slightly undersized hidden layer. <b>Treat 5 as the planning number; confirm in Phase 1.</b></small></p>
+<h2>New Rule 11 for the preprocessing contract</h2><div class="box"><b>Fit every preprocessing transform on the SOURCE only.</b><br>Scalers, encoders, imputers, discretisers — all of them. Fitting on the target, or on source and target pooled, leaks the target distribution into the model and turns a cross-network evaluation into a partially-adapted one. Trees were scale-invariant so Phase 0 never had to state this; the moment a neural network enters it becomes load-bearing. Same class of silent error as Rule 3b.</div>
+<p style="margin-top:40px;color:var(--mut);font-size:12px;border-top:1px solid var(--line);padding-top:12px">Generated by <code>scripts/gate2_probe.py</code> and <code>scripts/samenet_check.py</code> from the frozen v1.0 aligned datasets. MLP (32,16) ReLU/Adam, max_iter 120, early stopping; proto one-hot, log1p on numerics, StandardScaler fit on source only, minority oversampled to parity. Seeds: sample 7, split 11, model 0/1/2. PASS = macro-F1 &gt; baseline + 0.02 AND ROC-AUC &gt; 0.55. 24 fits cover all 50 valid directions; run time 339 s.</p></div>

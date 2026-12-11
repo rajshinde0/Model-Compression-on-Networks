@@ -1,0 +1,103 @@
+{
+ "version": "v2.0-2026-08-23",
+ "features": [
+  "proto",
+  "duration",
+  "src_bytes",
+  "dst_bytes",
+  "src_pkts",
+  "dst_pkts"
+ ],
+ "seeds": {
+  "sample": 7,
+  "split": 11,
+  "model": [
+   0,
+   1,
+   2
+  ]
+ },
+ "ton_iot_note": "built from all 23 USNW shards, 1-in-12 systematic sample, read by header name; Kaggle derivative EXCLUDED per Rule 2",
+ "datasets": {
+  "TON_IoT": {
+   "full_rows": 1861600,
+   "full_benign_pct": 3.5494,
+   "source_pool_rows": 150000,
+   "source_pool_benign": 6078,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 8799,
+   "target_baseline": 0.491,
+   "source_sha256_16": "ef86f5ca404013cc"
+  },
+  "Bot-IoT": {
+   "full_rows": 3668522,
+   "full_benign_pct": 0.013,
+   "source_pool_rows": 150000,
+   "source_pool_benign": 101,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 35,
+   "target_baseline": 0.5,
+   "source_sha256_16": "860a8f7c63186080"
+  },
+  "IoT-23": {
+   "full_rows": 2426970,
+   "full_benign_pct": 11.7305,
+   "source_pool_rows": 120225,
+   "source_pool_benign": 34818,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 29228,
+   "target_baseline": 0.469,
+   "source_sha256_16": "d1b994d65798f229"
+  },
+  "UNSW-NB15": {
+   "full_rows": 257673,
+   "full_benign_pct": 36.0923,
+   "source_pool_rows": 124368,
+   "source_pool_benign": 68034,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 90223,
+   "target_baseline": 0.3899,
+   "source_sha256_16": "18b7cb78a01fdc4a"
+  },
+  "NF-ToN-IoT": {
+   "full_rows": 996500,
+   "full_benign_pct": 36.0312,
+   "source_pool_rows": 88846,
+   "source_pool_benign": 18616,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 89994,
+   "target_baseline": 0.3903,
+   "source_sha256_16": "9562d47d5c7b52f8"
+  },
+  "NF-BoT-IoT": {
+   "full_rows": 993777,
+   "full_benign_pct": 0.3584,
+   "source_pool_rows": 12806,
+   "source_pool_benign": 777,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 880,
+   "target_baseline": 0.4991,
+   "source_sha256_16": "fc0562fed97e15a5"
+  },
+  "NF-UNSW": {
+   "full_rows": 1195138,
+   "full_benign_pct": 96.0239,
+   "source_pool_rows": 49987,
+   "source_pool_benign": 32952,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 240021,
+   "target_baseline": 0.4898,
+   "source_sha256_16": "6d1ea8c0ccd1f7cb"
+  },
+  "NF-CIC2018": {
+   "full_rows": 944686,
+   "full_benign_pct": 88.0229,
+   "source_pool_rows": 117665,
+   "source_pool_benign": 86662,
+   "target_pool_rows": 250000,
+   "target_pool_benign": 220054,
+   "target_baseline": 0.4681,
+   "source_sha256_16": "44aaf85368244853"
+  }
+ }
+}

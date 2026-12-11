@@ -1,0 +1,58 @@
+========================================================================================================
+TASK B / D1 - RE-SAMPLE NF-BoT-IoT -> FREEZE v2.1 -> RE-RUN MATRIX -> VERIFY
+========================================================================================================
+WARNING: frozen/MANIFEST.json version is 'v2.1-2026-09-06', expected v2.0-2026-08-23. Proceeding, but double-check nothing already moved this.
+
+[stage 0] snapshotting pre-run hashes of files that must stay untouched ...
+  15 files hashed (7 sources + 8 targets)
+  backup already exists (source_NF-BoT-IoT.v2.0.bak.parquet), not overwriting
+  backup already exists (MANIFEST.v2.0.bak.json), not overwriting
+
+[stage 1] pass 1/2 - counting rows in NF-BoT-IoT-v2.csv ...
+  total_rows=37,763,497  benign=135,037 (0.3576%)  attack=37,628,460  [58s]
+
+[stage 2] pass 2/2 - streaming full columns, full-population incremental dedup ...
+  full-population distinct: 12,084 benign, 33,186 attack [111s]
+  saved deduped accumulators -> d1_intermediate_{benign,attack}_dedup.parquet
+
+[stage 4] full-population distinct rows: 12,084 benign, 33,186 attack
+
+CRITERION 1 (distinct benign >= 500, target >= 5000): PASS  (got 12,084)
+  WARNING: need 137,916 attack rows to reach cap but only 33,186 distinct attack rows survived dedup. Using all of them (pool will be under 150,000).
+
+[stage 5] final NF-BoT-IoT v2.1 source pool: 45,270 rows (12,084 benign / 33,186 attack, 26.69% benign)
+  wrote source_NF-BoT-IoT.parquet
+  wrote MANIFEST.json (v2.1-2026-09-06)
+
+[stage 7] verifying untouched files (criteria 2 & 3) ...
+CRITERION 2 (target_NF-BoT-IoT.parquet byte-identical to v2.0): PASS
+CRITERION 3 (other 7 source pools byte-identical to v2.0): PASS
+
+[stage 8] criterion 4 - re-running the 50-direction matrix ...
+  trained TON_IoT
+  trained Bot-IoT
+  trained IoT-23
+  trained UNSW-NB15
+  trained NF-ToN-IoT
+  trained NF-BoT-IoT
+  trained NF-UNSW
+  trained NF-CIC2018
+  matrix done  [701s]
+
+CRITERION 4 (44 non-NF-BoT-IoT-source directions reproduce results_baseline_check.json to 4dp): PASS  (0 flagged field(s))
+
+6 NF-BoT-IoT-as-source directions (allowed, expected to move):
+  NF-BoT-IoT -> NF-ToN-IoT   tree 0.5943/0.619  NN 0.5348/0.618  base 0.3903  verdict=BOTH
+  NF-BoT-IoT -> NF-CIC2018   tree 0.5047/0.781  NN 0.5198/0.809  base 0.4681  verdict=BOTH
+  NF-BoT-IoT -> IoT-23       tree 0.3773/0.640  NN 0.2342/0.454  base 0.4690  verdict=neither
+  NF-BoT-IoT -> UNSW-NB15    tree 0.3414/0.285  NN 0.3248/0.316  base 0.3899  verdict=neither
+  NF-BoT-IoT -> NF-UNSW      tree 0.2174/0.320  NN 0.3325/0.446  base 0.4898  verdict=neither
+  NF-BoT-IoT -> TON_IoT      tree 0.3308/0.753  NN 0.2662/0.540  base 0.4910  verdict=neither
+
+wrote results_d1_verification.json
+
+========================================================================================================
+ALL FOUR CRITERIA: PASS
+========================================================================================================
+
+total runtime 873s

@@ -1,0 +1,299 @@
+{
+ "test": "pi_acceptance",
+ "spec": "PI_SETUP.md \u00a76 checks 5 and 6",
+ "environment": {
+  "timestamp_utc": "2026-11-04T10:12:16+00:00",
+  "board_model": "Raspberry Pi 3 Model B Plus Rev 1.4",
+  "os_pretty_name": "Debian GNU/Linux 13 (trixie)",
+  "kernel": "6.18.50+rpt-rpi-v8",
+  "architecture": "aarch64",
+  "python": "3.13.5",
+  "boot_target": "multi-user.target",
+  "cpu_count": 4,
+  "mem_total_mib": 905,
+  "mem_available_mib": 715,
+  "governor": "ondemand",
+  "arm_clock_hz": "frequency(48)=1400146000",
+  "core_voltage": "volt=1.3150V"
+ },
+ "inference_runtime": {
+  "ai_edge_litert": "2.2.0"
+ },
+ "stress_minutes": 10.0,
+ "sample_every_s": 15.0,
+ "before": {
+  "temp_c": 43.5,
+  "throttled": "0x0"
+ },
+ "after": {
+  "temp_c": 65.5,
+  "throttled": "0x80008"
+ },
+ "samples": [
+  {
+   "elapsed_s": 0.0,
+   "temp_c": 44.0,
+   "throttled": "0x0",
+   "arm_clock_hz": "frequency(48)=1400000000"
+  },
+  {
+   "elapsed_s": 15.1,
+   "temp_c": 57.5,
+   "throttled": "0x0",
+   "arm_clock_hz": "frequency(48)=1400000000"
+  },
+  {
+   "elapsed_s": 30.1,
+   "temp_c": 59.6,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 45.1,
+   "temp_c": 60.1,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 60.2,
+   "temp_c": 60.1,
+   "throttled": "0x80000",
+   "arm_clock_hz": "frequency(48)=1400000000"
+  },
+  {
+   "elapsed_s": 75.2,
+   "temp_c": 60.1,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 90.3,
+   "temp_c": 60.7,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 105.3,
+   "temp_c": 61.2,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 120.3,
+   "temp_c": 61.2,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1199998000"
+  },
+  {
+   "elapsed_s": 135.4,
+   "temp_c": 61.2,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 150.4,
+   "temp_c": 62.3,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 165.4,
+   "temp_c": 62.3,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 180.5,
+   "temp_c": 62.8,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 195.5,
+   "temp_c": 63.4,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 210.0,
+   "temp_c": 62.8,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 225.1,
+   "temp_c": 62.8,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 240.1,
+   "temp_c": 62.8,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 255.2,
+   "temp_c": 63.4,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 270.2,
+   "temp_c": 62.8,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 285.2,
+   "temp_c": 62.8,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 300.3,
+   "temp_c": 63.4,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200002000"
+  },
+  {
+   "elapsed_s": 315.3,
+   "temp_c": 64.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1199998000"
+  },
+  {
+   "elapsed_s": 330.3,
+   "temp_c": 64.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 345.4,
+   "temp_c": 64.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 360.4,
+   "temp_c": 64.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 375.5,
+   "temp_c": 64.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 390.5,
+   "temp_c": 64.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 405.0,
+   "temp_c": 64.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 420.1,
+   "temp_c": 64.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 435.1,
+   "temp_c": 65.0,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 450.1,
+   "temp_c": 65.0,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1199998000"
+  },
+  {
+   "elapsed_s": 465.2,
+   "temp_c": 65.0,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 480.2,
+   "temp_c": 65.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 495.3,
+   "temp_c": 65.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 510.3,
+   "temp_c": 65.0,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 525.3,
+   "temp_c": 65.0,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 540.4,
+   "temp_c": 65.0,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 555.4,
+   "temp_c": 65.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 570.4,
+   "temp_c": 65.5,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1200000000"
+  },
+  {
+   "elapsed_s": 585.5,
+   "temp_c": 65.0,
+   "throttled": "0x80008",
+   "arm_clock_hz": "frequency(48)=1199998000"
+  }
+ ],
+ "check5_throttled_clean_under_load": {
+  "pass": false,
+  "all_throttled_values_seen": [
+   "0x0",
+   "0x80000",
+   "0x80008"
+  ],
+  "non_clean_count": 39,
+  "decoded_worst": [
+   "soft temperature limit active NOW",
+   "soft temperature limit has occurred since boot"
+  ]
+ },
+ "check6_thermal_under_load": {
+  "pass": false,
+  "temp_max_c": 65.5,
+  "temp_min_c": 44.0,
+  "temp_mean_c": 62.76,
+  "soft_throttle_bar_c": 60.0,
+  "hard_limit_c": 80.0,
+  "heatsink_fitted": "unknown"
+ },
+ "tflite_check": {
+  "skipped": "no --tflite given"
+ }
+}

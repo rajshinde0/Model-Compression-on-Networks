@@ -1,0 +1,30 @@
+{
+ "balanced_1to1": {
+  "f1": 0.7001,
+  "bal_acc": 0.7194,
+  "auc": 0.5178,
+  "base": 0.3333
+ },
+ "balanced_1to2": {
+  "f1": 0.6426,
+  "bal_acc": 0.7254,
+  "auc": 0.527,
+  "base": 0.4
+ },
+ "balanced_1to5": {
+  "f1": 0.5231,
+  "bal_acc": 0.7173,
+  "auc": 0.5129,
+  "base": 0.4545
+ },
+ "matched_natural": {
+  "f1": 0.2209,
+  "auc": 0.4457,
+  "base": 0.5
+ },
+ "matched_balanced": {
+  "f1": 0.5411,
+  "auc": 0.4543,
+  "base": 0.3333
+ }
+}

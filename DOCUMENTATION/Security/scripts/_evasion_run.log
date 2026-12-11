@@ -1,0 +1,847 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793872286.096410   14764 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793872290.082416   14764 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+354 variants (354 to do); grid [0.12, 0.45, 1.6, 5.6, 20.0, 69.0]
+  [1/354] decision_tree     ccp              0.4  default    same ->Bot-IoT     | evade  0.0%@0.12 -> 49.4%@69 | dF1 -0.579 | CAPACITY effect (ROC fell 
+  [1/354] decision_tree     ccp              0.4  default    cross->IoT-23      | evade  0.0%@0.12 ->  0.3%@69 | dF1 -0.005 | CALIBRATION effect (ROC fl
+  [1/354] decision_tree     ccp              0.4  default    cross->TON_IoT     | evade  5.6%@0.12 ->  1.2%@69 | dF1 +0.027 | ATTACK BACKFIRED (F1 rose 
+  [2/354] decision_tree     ccp              0.4  default    same ->Bot-IoT     | evade  0.1%@0.12 -> 76.9%@69 | dF1 -0.728 | CAPACITY effect (ROC fell 
+  [2/354] decision_tree     ccp              0.4  default    cross->IoT-23      | evade  0.0%@0.12 ->  0.3%@69 | dF1 -0.005 | CALIBRATION effect (ROC fl
+  [2/354] decision_tree     ccp              0.4  default    cross->TON_IoT     | evade  5.7%@0.12 ->  1.7%@69 | dF1 +0.011 | ATTACK BACKFIRED (F1 rose 
+  [3/354] decision_tree     ccp              0.4  default    same ->Bot-IoT     | evade  0.0%@0.12 -> 49.4%@69 | dF1 -0.579 | CAPACITY effect (ROC fell 
+  [3/354] decision_tree     ccp              0.4  default    cross->IoT-23      | evade  0.0%@0.12 ->  0.3%@69 | dF1 -0.005 | CALIBRATION effect (ROC fl
+  [3/354] decision_tree     ccp              0.4  default    cross->TON_IoT     | evade  2.8%@0.12 ->  1.1%@69 | dF1 +0.019 | ATTACK BACKFIRED (F1 rose 
+  [4/354] decision_tree     ccp              0.4  default    same ->NF-BoT-IoT  | evade  7.5%@0.12 -> 44.7%@69 | dF1 -0.306 | CAPACITY effect (ROC fell 
+  [4/354] decision_tree     ccp              0.4  default    cross->NF-ToN-IoT  | evade  3.0%@0.12 -> 22.9%@69 | dF1 -0.050 | INVESTIGATE — ROC rose whi
+  [5/354] decision_tree     ccp              0.4  default    same ->NF-BoT-IoT  | evade  7.5%@0.12 -> 58.1%@69 | dF1 -0.396 | CAPACITY effect (ROC fell 
+  [5/354] decision_tree     ccp              0.4  default    cross->NF-ToN-IoT  | evade  2.9%@0.12 -> 75.2%@69 | dF1 -0.224 | CALIBRATION effect (ROC fl
+  [6/354] decision_tree     ccp              0.4  default    same ->NF-BoT-IoT  | evade  7.4%@0.12 -> 58.2%@69 | dF1 -0.396 | CAPACITY effect (ROC fell 
+  [6/354] decision_tree     ccp              0.4  default    cross->NF-ToN-IoT  | evade  2.9%@0.12 -> 75.3%@69 | dF1 -0.225 | CALIBRATION effect (ROC fl
+  [7/354] decision_tree     ccp              0.4  default    same ->NF-ToN-IoT  | evade 37.7%@0.12 -> 67.1%@69 | dF1 -0.411 | CAPACITY effect (ROC fell 
+  [7/354] decision_tree     ccp              0.4  default    cross->NF-CIC2018  | evade 26.9%@0.12 -> 87.6%@69 | dF1 -0.113 | CAPACITY effect (ROC fell 
+  [8/354] decision_tree     ccp              0.4  default    same ->NF-ToN-IoT  | evade 37.7%@0.12 -> 67.1%@69 | dF1 -0.411 | CAPACITY effect (ROC fell 
+  [8/354] decision_tree     ccp              0.4  default    cross->NF-CIC2018  | evade 26.9%@0.12 -> 87.6%@69 | dF1 -0.113 | CAPACITY effect (ROC fell 
+  [9/354] decision_tree     ccp              0.4  default    same ->NF-ToN-IoT  | evade 37.7%@0.12 -> 67.1%@69 | dF1 -0.411 | CAPACITY effect (ROC fell 
+  [9/354] decision_tree     ccp              0.4  default    cross->NF-CIC2018  | evade 26.9%@0.12 -> 87.6%@69 | dF1 -0.113 | CAPACITY effect (ROC fell 
+  [10/354] decision_tree     ccp              0.6  default    same ->Bot-IoT     | evade  1.6%@0.12 -> 100.0%@69 | dF1 -0.844 | CAPACITY effect (ROC fell 
+  [10/354] decision_tree     ccp              0.6  default    cross->IoT-23      | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.692 | CAPACITY effect (ROC fell 
+  [10/354] decision_tree     ccp              0.6  default    cross->TON_IoT     | evade  5.7%@0.12 -> 100.0%@69 | dF1 -0.625 | CAPACITY effect (ROC fell 
+  [11/354] decision_tree     ccp              0.6  default    same ->Bot-IoT     | evade  1.6%@0.12 -> 100.0%@69 | dF1 -0.844 | CAPACITY effect (ROC fell 
+  [11/354] decision_tree     ccp              0.6  default    cross->IoT-23      | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.692 | CAPACITY effect (ROC fell 
+  [11/354] decision_tree     ccp              0.6  default    cross->TON_IoT     | evade  5.7%@0.12 -> 100.0%@69 | dF1 -0.625 | CAPACITY effect (ROC fell 
+  [12/354] decision_tree     ccp              0.6  default    same ->Bot-IoT     | evade  1.6%@0.12 -> 100.0%@69 | dF1 -0.844 | CAPACITY effect (ROC fell 
+  [12/354] decision_tree     ccp              0.6  default    cross->IoT-23      | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.685 | CAPACITY effect (ROC fell 
+  [12/354] decision_tree     ccp              0.6  default    cross->TON_IoT     | evade  2.9%@0.12 -> 100.0%@69 | dF1 -0.578 | CAPACITY effect (ROC fell 
+  [13/354] decision_tree     ccp              0.6  default    same ->NF-BoT-IoT  | evade  5.0%@0.12 -> 57.7%@69 | dF1 -0.390 | CAPACITY effect (ROC fell 
+  [13/354] decision_tree     ccp              0.6  default    cross->NF-ToN-IoT  | evade  2.9%@0.12 -> 70.7%@69 | dF1 +0.176 | ATTACK BACKFIRED (F1 rose 
+  [14/354] decision_tree     ccp              0.6  default    same ->NF-BoT-IoT  | evade  5.0%@0.12 -> 57.7%@69 | dF1 -0.389 | CAPACITY effect (ROC fell 
+  [14/354] decision_tree     ccp              0.6  default    cross->NF-ToN-IoT  | evade  2.9%@0.12 -> 70.7%@69 | dF1 +0.177 | ATTACK BACKFIRED (F1 rose 
+  [15/354] decision_tree     ccp              0.6  default    same ->NF-BoT-IoT  | evade  5.0%@0.12 -> 57.7%@69 | dF1 -0.389 | CAPACITY effect (ROC fell 
+  [15/354] decision_tree     ccp              0.6  default    cross->NF-ToN-IoT  | evade  2.9%@0.12 -> 70.7%@69 | dF1 +0.177 | ATTACK BACKFIRED (F1 rose 
+  [16/354] decision_tree     ccp              0.6  default    same ->NF-ToN-IoT  | evade 43.6%@0.12 -> 85.4%@69 | dF1 -0.548 | CAPACITY effect (ROC fell 
+  [16/354] decision_tree     ccp              0.6  default    cross->NF-CIC2018  | evade 26.9%@0.12 -> 89.8%@69 | dF1 -0.119 | CAPACITY effect (ROC fell 
+  [17/354] decision_tree     ccp              0.6  default    same ->NF-ToN-IoT  | evade 43.6%@0.12 -> 85.4%@69 | dF1 -0.548 | CAPACITY effect (ROC fell 
+  [17/354] decision_tree     ccp              0.6  default    cross->NF-CIC2018  | evade 26.9%@0.12 -> 89.8%@69 | dF1 -0.119 | CAPACITY effect (ROC fell 
+  [18/354] decision_tree     ccp              0.6  default    same ->NF-ToN-IoT  | evade 43.6%@0.12 -> 66.9%@69 | dF1 -0.408 | CAPACITY effect (ROC fell 
+  [18/354] decision_tree     ccp              0.6  default    cross->NF-CIC2018  | evade 26.9%@0.12 -> 87.6%@69 | dF1 -0.113 | CAPACITY effect (ROC fell 
+  [19/354] decision_tree     ccp              0.8  default    same ->Bot-IoT     | evade  1.6%@0.12 -> 100.0%@69 | dF1 -0.755 | CAPACITY effect (ROC fell 
+  [19/354] decision_tree     ccp              0.8  default    cross->IoT-23      | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.705 | CAPACITY effect (ROC fell 
+  [19/354] decision_tree     ccp              0.8  default    cross->TON_IoT     | evade  0.8%@0.12 -> 100.0%@69 | dF1 -0.577 | CAPACITY effect (ROC fell 
+  [20/354] decision_tree     ccp              0.8  default    same ->Bot-IoT     | evade  1.6%@0.12 -> 100.0%@69 | dF1 -0.755 | CAPACITY effect (ROC fell 
+  [20/354] decision_tree     ccp              0.8  default    cross->IoT-23      | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.705 | CAPACITY effect (ROC fell 
+  [20/354] decision_tree     ccp              0.8  default    cross->TON_IoT     | evade  0.8%@0.12 -> 100.0%@69 | dF1 -0.577 | CAPACITY effect (ROC fell 
+  [21/354] decision_tree     ccp              0.8  default    same ->Bot-IoT     | evade  1.6%@0.12 -> 100.0%@69 | dF1 -0.755 | CAPACITY effect (ROC fell 
+  [21/354] decision_tree     ccp              0.8  default    cross->IoT-23      | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.705 | CAPACITY effect (ROC fell 
+  [21/354] decision_tree     ccp              0.8  default    cross->TON_IoT     | evade  0.8%@0.12 -> 100.0%@69 | dF1 -0.577 | CAPACITY effect (ROC fell 
+  [22/354] decision_tree     ccp              0.8  default    same ->NF-BoT-IoT  | evade  6.3%@0.12 -> 48.8%@69 | dF1 -0.328 | CAPACITY effect (ROC fell 
+  [22/354] decision_tree     ccp              0.8  default    cross->NF-ToN-IoT  | evade  0.8%@0.12 -> 13.0%@69 | dF1 +0.319 | ATTACK BACKFIRED (F1 rose WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+I0000 00:00:1793872549.915490   14764 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\optimizers\__init__.py:317: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+  [23/354] decision_tree     ccp              0.8  default    same ->NF-BoT-IoT  | evade  6.3%@0.12 -> 48.8%@69 | dF1 -0.328 | CAPACITY effect (ROC fell 
+  [23/354] decision_tree     ccp              0.8  default    cross->NF-ToN-IoT  | evade  0.8%@0.12 -> 13.0%@69 | dF1 +0.319 | ATTACK BACKFIRED (F1 rose 
+  [24/354] decision_tree     ccp              0.8  default    same ->NF-BoT-IoT  | evade  6.3%@0.12 -> 48.8%@69 | dF1 -0.328 | CAPACITY effect (ROC fell 
+  [24/354] decision_tree     ccp              0.8  default    cross->NF-ToN-IoT  | evade  0.8%@0.12 -> 13.0%@69 | dF1 +0.319 | ATTACK BACKFIRED (F1 rose 
+  [25/354] decision_tree     ccp              0.8  default    same ->NF-ToN-IoT  | evade 37.7%@0.12 -> 100.0%@69 | dF1 -0.672 | CAPACITY effect (ROC fell 
+  [25/354] decision_tree     ccp              0.8  default    cross->NF-CIC2018  | evade 42.6%@0.12 -> 100.0%@69 | dF1 -0.091 | CAPACITY effect (ROC fell 
+  [26/354] decision_tree     ccp              0.8  default    same ->NF-ToN-IoT  | evade 37.7%@0.12 -> 100.0%@69 | dF1 -0.672 | CAPACITY effect (ROC fell 
+  [26/354] decision_tree     ccp              0.8  default    cross->NF-CIC2018  | evade 42.6%@0.12 -> 100.0%@69 | dF1 -0.091 | CAPACITY effect (ROC fell 
+  [27/354] decision_tree     ccp              0.8  default    same ->NF-ToN-IoT  | evade 37.7%@0.12 -> 100.0%@69 | dF1 -0.672 | CAPACITY effect (ROC fell 
+  [27/354] decision_tree     ccp              0.8  default    cross->NF-CIC2018  | evade 42.6%@0.12 -> 100.0%@69 | dF1 -0.091 | CAPACITY effect (ROC fell 
+  [28/354] decision_tree     fp32             None default    same ->Bot-IoT     | evade  0.0%@0.12 ->  0.0%@69 | dF1 -0.035 | CALIBRATION effect (ROC fl
+  [28/354] decision_tree     fp32             None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.3%@69 | dF1 -0.004 | CALIBRATION effect (ROC fl
+  [28/354] decision_tree     fp32             None default    cross->TON_IoT     | evade  5.6%@0.12 ->  0.6%@69 | dF1 +0.048 | ATTACK BACKFIRED (F1 rose 
+  [29/354] decision_tree     fp32             None default    same ->Bot-IoT     | evade  0.1%@0.12 -> 27.5%@69 | dF1 -0.512 | CAPACITY effect (ROC fell 
+  [29/354] decision_tree     fp32             None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.3%@69 | dF1 -0.004 | CALIBRATION effect (ROC fl
+  [29/354] decision_tree     fp32             None default    cross->TON_IoT     | evade  5.7%@0.12 ->  1.1%@69 | dF1 +0.026 | ATTACK BACKFIRED (F1 rose 
+  [30/354] decision_tree     fp32             None default    same ->Bot-IoT     | evade  0.0%@0.12 ->  0.0%@69 | dF1 -0.035 | CALIBRATION effect (ROC fl
+  [30/354] decision_tree     fp32             None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.3%@69 | dF1 -0.004 | CALIBRATION effect (ROC fl
+  [30/354] decision_tree     fp32             None default    cross->TON_IoT     | evade  2.8%@0.12 ->  0.6%@69 | dF1 +0.035 | ATTACK BACKFIRED (F1 rose 
+  [31/354] decision_tree     fp32             None default    same ->NF-BoT-IoT  | evade  7.4%@0.12 -> 43.9%@69 | dF1 -0.300 | CAPACITY effect (ROC fell 
+  [31/354] decision_tree     fp32             None default    cross->NF-ToN-IoT  | evade  2.7%@0.12 -> 27.3%@69 | dF1 -0.064 | CAPACITY effect (ROC fell 
+  [32/354] decision_tree     fp32             None default    same ->NF-BoT-IoT  | evade  7.3%@0.12 -> 57.3%@69 | dF1 -0.390 | CAPACITY effect (ROC fell 
+  [32/354] decision_tree     fp32             None default    cross->NF-ToN-IoT  | evade  2.7%@0.12 -> 74.8%@69 | dF1 -0.231 | CAPACITY effect (ROC fell 
+  [33/354] decision_tree     fp32             None default    same ->NF-BoT-IoT  | evade  7.3%@0.12 -> 57.3%@69 | dF1 -0.390 | CAPACITY effect (ROC fell 
+  [33/354] decision_tree     fp32             None default    cross->NF-ToN-IoT  | evade  2.7%@0.12 -> 74.8%@69 | dF1 -0.231 | CAPACITY effect (ROC fell 
+  [34/354] decision_tree     fp32             None default    same ->NF-ToN-IoT  | evade 36.8%@0.12 -> 44.8%@69 | dF1 -0.272 | CAPACITY effect (ROC fell 
+  [34/354] decision_tree     fp32             None default    cross->NF-CIC2018  | evade 27.3%@0.12 -> 77.3%@69 | dF1 -0.035 | CAPACITY effect (ROC fell 
+  [35/354] decision_tree     fp32             None default    same ->NF-ToN-IoT  | evade 36.8%@0.12 -> 44.8%@69 | dF1 -0.272 | CAPACITY effect (ROC fell 
+  [35/354] decision_tree     fp32             None default    cross->NF-CIC2018  | evade 27.3%@0.12 -> 77.3%@69 | dF1 -0.035 | CAPACITY effect (ROC fell 
+  [36/354] decision_tree     fp32             None default    same ->NF-ToN-IoT  | evade 36.9%@0.12 -> 44.8%@69 | dF1 -0.272 | CAPACITY effect (ROC fell 
+  [36/354] decision_tree     fp32             None default    cross->NF-CIC2018  | evade 27.4%@0.12 -> 77.3%@69 | dF1 -0.035 | CAPACITY effect (ROC fell 
+  [37/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.774 | CAPACITY effect (ROC fell 
+  [37/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.1%@69 | dF1 -0.049 | CAPACITY effect (ROC fell 
+  [37/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  1.2%@0.12 -> 72.6%@69 | dF1 -0.330 | CAPACITY effect (ROC fell 
+  [38/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [38/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.6%@69 | dF1 -0.003 | CAPACITY effect (ROC fell 
+  [38/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  0.3%@0.12 -> 72.3%@69 | dF1 -0.335 | CAPACITY effect (ROC fell 
+  [39/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.735 | CAPACITY effect (ROC fell 
+  [39/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 93.1%@69 | dF1 -0.451 | CAPACITY effect (ROC fell 
+  [39/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  0.4%@0.12 -> 99.6%@69 | dF1 -0.530 | CAPACITY effect (ROC fell 
+  [40/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [40/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 97.4%@69 | dF1 -0.486 | CAPACITY effect (ROC fell 
+  [40/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  0.7%@0.12 -> 99.6%@69 | dF1 -0.525 | CAPACITY effect (ROC fell 
+  [41/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.1%@0.12 -> 99.8%@69 | dF1 -0.697 | CAPACITY effect (ROC fell 
+  [41/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.1%@0.12 -> 97.3%@69 | dF1 -0.486 | CAPACITY effect (ROC fell 
+  [41/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  1.6%@0.12 -> 99.6%@69 | dF1 -0.521 | CAPACITY effect (ROC fell 
+  [42/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.709 | CAPACITY effect (ROC fell 
+  [42/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.2%@0.12 -> 99.1%@69 | dF1 -0.501 | CAPACITY effect (ROC fell 
+  [42/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  1.4%@0.12 -> 99.6%@69 | dF1 -0.524 | CAPACITY effect (ROC fell 
+  [43/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.753 | CAPACITY effect (ROC fell 
+  [43/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.698 | CAPACITY effect (ROC fell 
+  [43/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  1.4%@0.12 -> 100.0%@69 | dF1 -0.586 | CAPACITY effect (ROC fell 
+  [44/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [44/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 99.1%@69 | dF1 -0.501 | CAPACITY effect (ROC fell 
+  [44/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  0.1%@0.12 -> 99.6%@69 | dF1 -0.525 | CAPACITY effect (ROC fell 
+  [45/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [45/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.4%@69 | dF1 -0.002 | CAPACITY effect (ROC fell 
+  [45/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  0.5%@0.12 -> 27.8%@69 | dF1 -0.130 | CAPACITY effect (ROC fell 
+  [46/354] keras_mlp         fp32_tflite      None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [46/354] keras_mlp         fp32_tflite      None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.0%@69 | dF1 -0.048 | CAPACITY effect (ROC fell 
+  [46/354] keras_mlp         fp32_tflite      None 128,64,32  cross->TON_IoT     | evade  0.2%@0.12 -> 72.3%@69 | dF1 -0.337 | CAPACITY effect (ROC fell 
+  [47/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.5%@69 | dF1 -0.162 | CAPACITY effect (ROC fell 
+  [47/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.070 | ATTACK BACKFIRED (F1 rose 
+  [48/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.8%@69 | dF1 -0.164 | CAPACITY effect (ROC fell 
+  [48/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 38.4%@69 | dF1 -0.060 | CAPACITY effect (ROC fell 
+  [49/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 30.2%@69 | dF1 -0.211 | CAPACITY effect (ROC fell 
+  [49/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.3%@0.12 -> 45.8%@69 | dF1 -0.117 | CAPACITY effect (ROC fell 
+  [50/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 24.2%@69 | dF1 -0.166 | CAPACITY effect (ROC fell 
+  [50/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 31.5%@69 | dF1 -0.034 | INVESTIGATE — ROC rose whi
+  [51/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.9%@69 | dF1 -0.163 | CAPACITY effect (ROC fell 
+  [51/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 34.3%@69 | dF1 -0.080 | CAPACITY effect (ROC fell 
+  [52/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 16.3%@69 | dF1 -0.110 | CAPACITY effect (ROC fell 
+  [52/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 38.2%@69 | dF1 -0.060 | CAPACITY effect (ROC fell 
+  [53/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.2%@0.12 -> 82.9%@69 | dF1 -0.597 | CAPACITY effect (ROC fell 
+  [53/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.4%@0.12 -> 58.4%@69 | dF1 -0.184 | CAPACITY effect (ROC fell 
+  [54/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 11.8%@69 | dF1 -0.076 | CAPACITY effect (ROC fell 
+  [54/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 38.3%@69 | dF1 -0.059 | CAPACITY effect (ROC fell 
+  [55/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 28.8%@69 | dF1 -0.200 | CAPACITY effect (ROC fell 
+  [55/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 36.3%@69 | dF1 -0.085 | CAPACITY effect (ROC fell 
+  [56/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.8%@69 | dF1 -0.163 | CAPACITY effect (ROC fell 
+  [56/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.2%@69 | dF1 +0.073 | ATTACK BACKFIRED (F1 rose 
+  [57/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  2.7%@0.12 -> 30.9%@69 | dF1 -0.198 | CAPACITY effect (ROC fell 
+  [57/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade 15.3%@0.12 ->  1.6%@69 | dF1 +0.024 | ATTACK BACKFIRED (F1 rose 
+  [58/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  3.7%@0.12 -> 74.1%@69 | dF1 -0.482 | CAPACITY effect (ROC fell 
+  [58/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade  1.8%@0.12 -> 88.0%@69 | dF1 -0.190 | CAPACITY effect (ROC fell 
+  [59/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  3.5%@0.12 -> 53.9%@69 | dF1 -0.343 | CAPACITY effect (ROC fell 
+  [59/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade 12.8%@0.12 -> 73.5%@69 | dF1 -0.136 | CAPACITY effect (ROC fell 
+  [60/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  1.9%@0.12 -> 63.7%@69 | dF1 -0.421 | CAPACITY effect (ROC fell 
+  [60/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade  1.5%@0.12 -> 86.8%@69 | dF1 -0.176 | CAPACITY effect (ROC fell 
+  [61/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  2.4%@0.12 -> 25.1%@69 | dF1 -0.149 | CAPACITY effect (ROC fell 
+  [61/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade  7.3%@0.12 ->  0.0%@69 | dF1 +0.023 | ATTACK BACKFIRED (F1 rose 
+  [62/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  4.0%@0.12 -> 74.0%@69 | dF1 -0.483 | CAPACITY effect (ROC fell 
+  [62/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade  4.7%@0.12 -> 88.1%@69 | dF1 -0.223 | CAPACITY effect (ROC fell 
+  [63/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  4.3%@0.12 -> 71.6%@69 | dF1 -0.458 | CAPACITY effect (ROC fell 
+  [63/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade  6.2%@0.12 -> 87.9%@69 | dF1 -0.182 | CAPACITY effect (ROC fell 
+  [64/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  3.6%@0.12 -> 11.4%@69 | dF1 -0.040 | CAPACITY effect (ROC fell 
+  [64/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade  1.1%@0.12 ->  0.0%@69 | dF1 +0.062 | ATTACK BACKFIRED (F1 rose 
+  [65/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  2.1%@0.12 -> 81.8%@69 | dF1 -0.549 | CAPACITY effect (ROC fell 
+  [65/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade  8.0%@0.12 -> 91.3%@69 | dF1 -0.195 | CAPACITY effect (ROC fell 
+  [66/354] keras_mlp         fp32_tflite      None 128,64,32  same ->NF-ToN-IoT  | evade  3.2%@0.12 -> 67.0%@69 | dF1 -0.431 | CAPACITY effect (ROC fell 
+  [66/354] keras_mlp         fp32_tflite      None 128,64,32  cross->NF-CIC2018  | evade 13.5%@0.12 -> 85.4%@69 | dF1 -0.139 | CAPACITY effect (ROC fell 
+  [67/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.709 | CAPACITY effect (ROC fell 
+  [67/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.2%@0.12 ->  0.7%@69 | dF1 -0.004 | CAPACITY effect (ROC fell 
+  [67/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.8%@0.12 -> 34.8%@69 | dF1 -0.161 | CAPACITY effect (ROC fell 
+  [68/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 98.3%@69 | dF1 -0.714 | CAPACITY effect (ROC fell 
+  [68/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.2%@69 | dF1 -0.003 | CAPACITY effect (ROC fell 
+  [68/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.2%@0.12 -> 31.2%@69 | dF1 -0.162 | CAPACITY effect (ROC fell 
+  [69/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 73.2%@69 | dF1 -0.565 | CAPACITY effect (ROC fell 
+  [69/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.4%@69 | dF1 -0.006 | INVESTIGATE — ROC rose whi
+  [69/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.8%@0.12 -> 18.4%@69 | dF1 -0.112 | INVESTIGATE — ROC rose whi
+  [70/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [70/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.3%@69 | dF1 -0.129 | CAPACITY effect (ROC fell 
+  [70/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.1%@0.12 -> 29.0%@69 | dF1 -0.148 | CAPACITY effect (ROC fell 
+  [71/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.746 | CAPACITY effect (ROC fell 
+  [71/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.007 | CAPACITY effect (ROC fell 
+  [71/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.4%@0.12 -> 33.6%@69 | dF1 -0.186 | CAPACITY effect (ROC fell 
+  [72/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [72/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.1%@69 | dF1 -0.128 | CAPACITY effect (ROC fell 
+  [72/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.2%@0.12 -> 34.4%@69 | dF1 -0.181 | CAPACITY effect (ROC fell 
+  [73/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [73/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.4%@69 | dF1 -0.003 | CAPACITY effect (ROC fell 
+  [73/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.3%@0.12 -> 32.7%@69 | dF1 -0.140 | CAPACITY effect (ROC fell 
+  [74/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.701 | CAPACITY effect (ROC fell 
+  [74/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.6%@69 | dF1 -0.010 | CAPACITY effect (ROC fell 
+  [74/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.6%@0.12 -> 71.8%@69 | dF1 -0.348 | CAPACITY effect (ROC fell 
+  [75/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 98.6%@69 | dF1 -0.717 | CAPACITY effect (ROC fell 
+  [75/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.1%@0.12 ->  0.3%@69 | dF1 -0.004 | INVESTIGATE — ROC rose whi
+  [75/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.2%@0.12 -> 23.6%@69 | dF1 -0.122 | INVESTIGATE — ROC rose whi
+  [76/354] keras_mlp         prune            0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [76/354] keras_mlp         prune            0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.4%@69 | dF1 -0.130 | CAPACITY effect (ROC fell 
+  [76/354] keras_mlp         prune            0.8  128,64,32  cross->TON_IoT     | evade  0.1%@0.12 -> 73.0%@69 | dF1 -0.383 | CAPACITY effect (ROC fell 
+  [77/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 38.8%@69 | dF1 -0.263 | CAPACITY effect (ROC fell 
+  [77/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  1.1%@0.12 -> 40.7%@69 | dF1 -0.064 | CAPACITY effect (ROC fell 
+  [78/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 25.5%@69 | dF1 -0.178 | CAPACITY effect (ROC fell 
+  [78/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 43.8%@69 | dF1 -0.117 | CAPACITY effect (ROC fell 
+  [79/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 78.1%@69 | dF1 -0.543 | CAPACITY effect (ROC fell 
+  [79/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 75.5%@69 | dF1 -0.246 | CAPACITY effect (ROC fell 
+  [80/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 28.1%@69 | dF1 -0.191 | CAPACITY effect (ROC fell 
+  [80/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.8%@0.12 -> 44.4%@69 | dF1 -0.080 | CAPACITY effect (ROC fell 
+  [81/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 26.8%@69 | dF1 -0.187 | CAPACITY effect (ROC fell 
+  [81/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 45.9%@69 | dF1 -0.057 | CAPACITY effect (ROC fell 
+  [82/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 46.0%@69 | dF1 -0.312 | CAPACITY effect (ROC fell 
+  [82/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.3%@0.12 -> 43.4%@69 | dF1 -0.072 | CALIBRATION effect (ROC fl
+  [83/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 65.7%@69 | dF1 -0.450 | CAPACITY effect (ROC fell 
+  [83/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.3%@0.12 -> 79.9%@69 | dF1 -0.275 | CAPACITY effect (ROC fell 
+  [84/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 47.1%@69 | dF1 -0.321 | CAPACITY effect (ROC fell 
+  [84/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 54.0%@69 | dF1 -0.162 | CAPACITY effect (ROC fell 
+  [85/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.2%@0.12 -> 80.6%@69 | dF1 -0.563 | CAPACITY effect (ROC fell 
+  [85/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.7%@0.12 -> 86.4%@69 | dF1 -0.292 | CAPACITY effect (ROC fell 
+  [86/354] keras_mlp         prune            0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 96.5%@69 | dF1 -0.707 | CAPACITY effect (ROC fell 
+  [86/354] keras_mlp         prune            0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.3%@0.12 -> 100.0%@69 | dF1 -0.346 | CAPACITY effect (ROC fell 
+  [87/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.3%@0.12 -> 12.2%@69 | dF1 -0.039 | CAPACITY effect (ROC fell 
+  [87/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade  7.3%@0.12 ->  0.5%@69 | dF1 +0.024 | ATTACK BACKFIRED (F1 rose 
+  [88/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.3%@0.12 -> 71.6%@69 | dF1 -0.462 | CAPACITY effect (ROC fell 
+  [88/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade  8.0%@0.12 -> 85.6%@69 | dF1 -0.172 | CAPACITY effect (ROC fell 
+  [89/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  5.0%@0.12 -> 98.2%@69 | dF1 -0.680 | CAPACITY effect (ROC fell 
+  [89/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade  4.4%@0.12 -> 99.9%@69 | dF1 -0.257 | CAPACITY effect (ROC fell 
+  [90/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.9%@0.12 -> 71.5%@69 | dF1 -0.430 | CAPACITY effect (ROC fell 
+  [90/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade 19.9%@0.12 -> 88.7%@69 | dF1 -0.196 | CAPACITY effect (ROC fell 
+  [91/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  3.9%@0.12 -> 77.5%@69 | dF1 -0.478 | CAPACITY effect (ROC fell 
+  [91/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade  0.7%@0.12 -> 90.1%@69 | dF1 -0.210 | CAPACITY effect (ROC fell 
+  [92/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.7%@0.12 -> 69.2%@69 | dF1 -0.414 | CAPACITY effect (ROC fell 
+  [92/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade 13.2%@0.12 -> 74.4%@69 | dF1 -0.166 | CAPACITY effect (ROC fell 
+  [93/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  5.6%@0.12 -> 100.0%@69 | dF1 -0.697 | CAPACITY effect (ROC fell 
+  [93/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade  2.0%@0.12 -> 100.0%@69 | dF1 -0.237 | CAPACITY effect (ROC fell 
+  [94/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.6%@0.12 -> 98.3%@69 | dF1 -0.693 | CAPACITY effect (ROC fell 
+  [94/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade 17.1%@0.12 -> 100.0%@69 | dF1 -0.257 | CAPACITY effect (ROC fell 
+  [95/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  5.6%@0.12 -> 98.7%@69 | dF1 -0.691 | CAPACITY effect (ROC fell 
+  [95/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade 22.3%@0.12 -> 100.0%@69 | dF1 -0.286 | CAPACITY effect (ROC fell 
+  [96/354] keras_mlp         prune            0.8  128,64,32  same ->NF-ToN-IoT  | evade  6.4%@0.12 -> 69.8%@69 | dF1 -0.415 | CAPACITY effect (ROC fell 
+  [96/354] keras_mlp         prune            0.8  128,64,32  cross->NF-CIC2018  | evade 12.0%@0.12 ->  8.7%@69 | dF1 -0.002 | CAPACITY effect (ROC fell 
+  [97/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.709 | CAPACITY effect (ROC fell 
+  [97/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.1%@0.12 ->  0.8%@69 | dF1 -0.012 | CAPACITY effect (ROC fell 
+  [97/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  0.7%@0.12 -> 35.9%@69 | dF1 -0.196 | CAPACITY effect (ROC fell 
+  [98/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 92.0%@69 | dF1 -0.657 | CAPACITY effect (ROC fell 
+  [98/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.3%@69 | dF1 -0.004 | CALIBRATION effect (ROC fl
+  [98/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  0.2%@0.12 -> 31.4%@69 | dF1 -0.164 | CAPACITY effect (ROC fell 
+  [99/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 67.2%@69 | dF1 -0.522 | CAPACITY effect (ROC fell 
+  [99/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.4%@69 | dF1 -0.006 | CALIBRATION effect (ROC fl
+  [99/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  1.0%@0.12 -> 18.6%@69 | dF1 -0.123 | CAPACITY effect (ROC fell 
+  [100/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.769 | CAPACITY effect (ROC fell 
+  [100/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 21.8%@69 | dF1 -0.202 | CAPACITY effect (ROC fell 
+  [100/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  0.1%@0.12 -> 32.4%@69 | dF1 -0.165 | CAPACITY effect (ROC fell 
+  [101/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.769 | CAPACITY effect (ROC fell 
+  [101/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.007 | CAPACITY effect (ROC fell 
+  [101/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  0.2%@0.12 -> 33.6%@69 | dF1 -0.187 | CAPACITY effect (ROC fell 
+  [102/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [102/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.1%@69 | dF1 -0.127 | CAPACITY effect (ROC fell 
+  [102/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  0.1%@0.12 -> 34.6%@69 | dF1 -0.183 | CAPACITY effect (ROC fell 
+  [103/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [103/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.4%@69 | dF1 -0.007 | CAPACITY effect (ROC fell 
+  [103/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  0.4%@0.12 -> 31.8%@69 | dF1 -0.162 | CAPACITY effect (ROC fell 
+  [104/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.710 | CAPACITY effect (ROC fell 
+  [104/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.6%@69 | dF1 -0.010 | CAPACITY effect (ROC fell 
+  [104/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  0.5%@0.12 -> 64.9%@69 | dF1 -0.313 | CAPACITY effect (ROC fell 
+  [105/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 98.6%@69 | dF1 -0.723 | CAPACITY effect (ROC fell 
+  [105/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.1%@0.12 ->  0.3%@69 | dF1 -0.005 | CALIBRATION effect (ROC fl
+  [105/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  1.0%@0.12 -> 17.9%@69 | dF1 -0.117 | CAPACITY effect (ROC fell 
+  [106/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [106/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.4%@69 | dF1 -0.130 | CAPACITY effect (ROC fell 
+  [106/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->TON_IoT     | evade  0.1%@0.12 -> 73.1%@69 | dF1 -0.384 | CAPACITY effect (ROC fell 
+  [107/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 38.6%@69 | dF1 -0.264 | CAPACITY effect (ROC fell 
+  [107/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  1.8%@0.12 -> 40.2%@69 | dF1 -0.057 | CAPACITY effect (ROC fell 
+  [108/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 25.2%@69 | dF1 -0.176 | CAPACITY effect (ROC fell 
+  [108/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 43.7%@69 | dF1 -0.116 | CAPACITY effect (ROC fell 
+  [109/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 75.5%@69 | dF1 -0.524 | CAPACITY effect (ROC fell 
+  [109/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 75.5%@69 | dF1 -0.243 | CAPACITY effect (ROC fell 
+  [110/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 25.7%@69 | dF1 -0.175 | CAPACITY effect (ROC fell 
+  [110/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  9.9%@0.12 -> 49.4%@69 | dF1 -0.109 | CAPACITY effect (ROC fell 
+  [111/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 26.3%@69 | dF1 -0.183 | CAPACITY effect (ROC fell 
+  [111/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 45.3%@69 | dF1 -0.053 | CAPACITY effect (ROC fell 
+  [112/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 46.2%@69 | dF1 -0.317 | CAPACITY effect (ROC fell 
+  [112/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.5%@0.12 -> 41.6%@69 | dF1 -0.085 | CAPACITY effect (ROC fell 
+  [113/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 70.4%@69 | dF1 -0.485 | CAPACITY effect (ROC fell 
+  [113/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.4%@0.12 -> 80.2%@69 | dF1 -0.277 | CAPACITY effect (ROC fell 
+  [114/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 46.9%@69 | dF1 -0.321 | CAPACITY effect (ROC fell 
+  [114/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 54.1%@69 | dF1 -0.162 | CAPACITY effect (ROC fell 
+  [115/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 74.4%@69 | dF1 -0.515 | CAPACITY effect (ROC fell 
+  [115/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.5%@0.12 -> 80.5%@69 | dF1 -0.269 | CAPACITY effect (ROC fell 
+  [116/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 96.5%@69 | dF1 -0.707 | CAPACITY effect (ROC fell 
+  [116/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-ToN-IoT  | evade  0.9%@0.12 -> 100.0%@69 | dF1 -0.369 | CAPACITY effect (ROC fell 
+  [117/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.5%@0.12 -> 13.0%@69 | dF1 -0.047 | CAPACITY effect (ROC fell 
+  [117/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade  7.8%@0.12 ->  0.5%@69 | dF1 +0.020 | ATTACK BACKFIRED (F1 rose 
+  [118/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.2%@0.12 -> 69.9%@69 | dF1 -0.450 | CAPACITY effect (ROC fell 
+  [118/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade  6.9%@0.12 -> 85.2%@69 | dF1 -0.170 | CAPACITY effect (ROC fell 
+  [119/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  5.6%@0.12 -> 98.2%@69 | dF1 -0.675 | CAPACITY effect (ROC fell 
+  [119/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade  5.8%@0.12 -> 100.0%@69 | dF1 -0.257 | CAPACITY effect (ROC fell 
+  [120/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  6.3%@0.12 -> 72.7%@69 | dF1 -0.422 | CAPACITY effect (ROC fell 
+  [120/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade 19.2%@0.12 -> 89.5%@69 | dF1 -0.205 | CAPACITY effect (ROC fell 
+  [121/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  3.7%@0.12 -> 76.9%@69 | dF1 -0.473 | CAPACITY effect (ROC fell 
+  [121/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade  0.6%@0.12 -> 90.1%@69 | dF1 -0.195 | CAPACITY effect (ROC fell 
+  [122/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.6%@0.12 -> 66.8%@69 | dF1 -0.398 | CAPACITY effect (ROC fell 
+  [122/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade 13.3%@0.12 -> 74.7%@69 | dF1 -0.164 | CAPACITY effect (ROC fell 
+  [123/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  5.3%@0.12 -> 100.0%@69 | dF1 -0.696 | CAPACITY effect (ROC fell 
+  [123/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade  2.9%@0.12 -> 100.0%@69 | dF1 -0.238 | CAPACITY effect (ROC fell 
+  [124/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  4.8%@0.12 -> 98.1%@69 | dF1 -0.684 | CAPACITY effect (ROC fell 
+  [124/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade 28.2%@0.12 -> 100.0%@69 | dF1 -0.264 | CAPACITY effect (ROC fell 
+  [125/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  5.3%@0.12 -> 98.0%@69 | dF1 -0.674 | CAPACITY effect (ROC fell 
+  [125/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade 22.4%@0.12 -> 100.0%@69 | dF1 -0.283 | CAPACITY effect (ROC fell 
+  [126/354] keras_mlp         prune_then_int8  0.8  128,64,32  same ->NF-ToN-IoT  | evade  5.6%@0.12 -> 69.0%@69 | dF1 -0.411 | CAPACITY effect (ROC fell 
+  [126/354] keras_mlp         prune_then_int8  0.8  128,64,32  cross->NF-CIC2018  | evade 12.0%@0.12 ->  9.6%@69 | dF1 -0.006 | CAPACITY effect (ROC fell 
+  [127/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [127/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.1%@69 | dF1 -0.128 | CAPACITY effect (ROC fell 
+  [127/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  1.0%@0.12 -> 72.7%@69 | dF1 -0.380 | CAPACITY effect (ROC fell 
+  [128/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [128/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.008 | CAPACITY effect (ROC fell 
+  [128/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.2%@0.12 -> 72.3%@69 | dF1 -0.366 | CAPACITY effect (ROC fell 
+  [129/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [129/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 93.0%@69 | dF1 -0.635 | CAPACITY effect (ROC fell 
+  [129/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.3%@0.12 -> 99.6%@69 | dF1 -0.583 | CAPACITY effect (ROC fell 
+  [130/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [130/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 97.4%@69 | dF1 -0.673 | CAPACITY effect (ROC fell 
+  [130/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.6%@0.12 -> 99.6%@69 | dF1 -0.579 | CAPACITY effect (ROC fell 
+  [131/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.705 | CAPACITY effect (ROC fell 
+  [131/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.2%@0.12 -> 97.4%@69 | dF1 -0.671 | CAPACITY effect (ROC fell 
+  [131/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.6%@0.12 -> 99.6%@69 | dF1 -0.571 | CAPACITY effect (ROC fell 
+  [132/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.714 | CAPACITY effect (ROC fell 
+  [132/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.1%@0.12 -> 99.2%@69 | dF1 -0.689 | CAPACITY effect (ROC fell 
+  [132/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.9%@0.12 -> 99.7%@69 | dF1 -0.574 | CAPACITY effect (ROC fell 
+  [133/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [133/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.698 | CAPACITY effect (ROC fell 
+  [133/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.9%@0.12 -> 100.0%@69 | dF1 -0.587 | CAPACITY effect (ROC fell 
+  [134/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [134/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 99.2%@69 | dF1 -0.689 | CAPACITY effect (ROC fell 
+  [134/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.1%@0.12 -> 99.7%@69 | dF1 -0.580 | CAPACITY effect (ROC fell 
+  [135/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [135/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.4%@69 | dF1 -0.007 | CALIBRATION effect (ROC fl
+  [135/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.8%@0.12 -> 27.7%@69 | dF1 -0.157 | CAPACITY effect (ROC fell 
+  [136/354] keras_mlp         ptq_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [136/354] keras_mlp         ptq_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 -> 11.0%@69 | dF1 -0.126 | CAPACITY effect (ROC fell 
+  [136/354] keras_mlp         ptq_int8         None 128,64,32  cross->TON_IoT     | evade  0.2%@0.12 -> 72.4%@69 | dF1 -0.369 | CAPACITY effect (ROC fell 
+  [137/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.5%@69 | dF1 -0.162 | CAPACITY effect (ROC fell 
+  [137/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.070 | ATTACK BACKFIRED (F1 rose 
+  [138/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.8%@69 | dF1 -0.165 | CAPACITY effect (ROC fell 
+  [138/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 38.6%@69 | dF1 -0.059 | CAPACITY effect (ROC fell 
+  [139/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 29.2%@69 | dF1 -0.205 | CAPACITY effect (ROC fell 
+  [139/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 43.0%@69 | dF1 -0.108 | CAPACITY effect (ROC fell 
+  [140/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 24.1%@69 | dF1 -0.165 | CAPACITY effect (ROC fell 
+  [140/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 24.9%@69 | dF1 -0.011 | INVESTIGATE — ROC rose whi
+  [141/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.8%@69 | dF1 -0.164 | CAPACITY effect (ROC fell 
+  [141/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 34.2%@69 | dF1 -0.081 | CAPACITY effect (ROC fell 
+  [142/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 16.3%@69 | dF1 -0.110 | CAPACITY effect (ROC fell 
+  [142/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 38.2%@69 | dF1 -0.059 | CAPACITY effect (ROC fell 
+  [143/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 82.8%@69 | dF1 -0.597 | CAPACITY effect (ROC fell 
+  [143/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 58.3%@69 | dF1 -0.184 | CAPACITY effect (ROC fell 
+  [144/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 11.8%@69 | dF1 -0.076 | CAPACITY effect (ROC fell 
+  [144/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 38.3%@69 | dF1 -0.059 | CAPACITY effect (ROC fell 
+  [145/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 29.7%@69 | dF1 -0.206 | CAPACITY effect (ROC fell 
+  [145/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 36.2%@69 | dF1 -0.085 | CAPACITY effect (ROC fell 
+  [146/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.8%@69 | dF1 -0.163 | CAPACITY effect (ROC fell 
+  [146/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.3%@69 | dF1 +0.073 | ATTACK BACKFIRED (F1 rose 
+  [147/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  2.3%@0.12 -> 31.0%@69 | dF1 -0.200 | CAPACITY effect (ROC fell 
+  [147/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  2.3%@0.12 ->  5.0%@69 | dF1 +0.017 | ATTACK BACKFIRED (F1 rose 
+  [148/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  3.1%@0.12 -> 73.6%@69 | dF1 -0.477 | CAPACITY effect (ROC fell 
+  [148/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  3.9%@0.12 -> 88.2%@69 | dF1 -0.194 | CAPACITY effect (ROC fell 
+  [149/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  2.7%@0.12 -> 53.9%@69 | dF1 -0.344 | CAPACITY effect (ROC fell 
+  [149/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  5.9%@0.12 -> 74.2%@69 | dF1 -0.139 | CAPACITY effect (ROC fell 
+  [150/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  1.8%@0.12 -> 61.1%@69 | dF1 -0.405 | CAPACITY effect (ROC fell 
+  [150/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  0.8%@0.12 -> 87.6%@69 | dF1 -0.178 | CAPACITY effect (ROC fell 
+  [151/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  2.0%@0.12 -> 22.4%@69 | dF1 -0.136 | CAPACITY effect (ROC fell 
+  [151/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  5.5%@0.12 ->  0.0%@69 | dF1 +0.018 | ATTACK BACKFIRED (F1 rose 
+  [152/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  4.1%@0.12 -> 73.5%@69 | dF1 -0.480 | CAPACITY effect (ROC fell 
+  [152/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  5.1%@0.12 -> 88.1%@69 | dF1 -0.205 | CAPACITY effect (ROC fell 
+  [153/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  4.4%@0.12 -> 71.4%@69 | dF1 -0.458 | CAPACITY effect (ROC fell 
+  [153/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  6.8%@0.12 -> 74.3%@69 | dF1 -0.150 | CAPACITY effect (ROC fell 
+  [154/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  3.4%@0.12 -> 10.8%@69 | dF1 -0.038 | CAPACITY effect (ROC fell 
+  [154/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  0.9%@0.12 ->  0.0%@69 | dF1 +0.059 | ATTACK BACKFIRED (F1 rose 
+  [155/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  1.9%@0.12 -> 81.9%@69 | dF1 -0.551 | CAPACITY effect (ROC fell 
+  [155/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  8.7%@0.12 -> 89.9%@69 | dF1 -0.187 | CAPACITY effect (ROC fell 
+  [156/354] keras_mlp         ptq_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  2.9%@0.12 -> 67.6%@69 | dF1 -0.437 | CAPACITY effect (ROC fell 
+  [156/354] keras_mlp         ptq_int8         None 128,64,32  cross->NF-CIC2018  | evade  5.3%@0.12 -> 85.5%@69 | dF1 -0.143 | CAPACITY effect (ROC fell 
+  [157/354] keras_mlp         qat_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 65.7%@69 | dF1 -0.513 | CAPACITY effect (ROC fell 
+  [157/354] keras_mlp         qat_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.4%@69 | dF1 -0.006 | CALIBRATION effect (ROC fl
+  [157/354] keras_mlp         qat_int8         None 128,64,32  cross->TON_IoT     | evade  0.1%@0.12 -> 19.1%@69 | dF1 -0.126 | CAPACITY effect (ROC fell 
+  [158/354] keras_mlp         qat_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 98.6%@69 | dF1 -0.756 | CAPACITY effect (ROC fell 
+  [158/354] keras_mlp         qat_int8         None 128,64,32  cross->IoT-23      | evade  0.0%@0.12 ->  0.4%@69 | dF1 -0.007 | CALIBRATION effect (ROC fl
+  [158/354] keras_mlp         qat_int8         None 128,64,32  cross->TON_IoT     | evade  0.4%@0.12 -> 30.6%@69 | dF1 -0.154 | CAPACITY effect (ROC fell 
+  [159/354] keras_mlp         qat_int8         None 128,64,32  same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793882936.168692   19624 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793882951.860474   19624 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+I0000 00:00:1793882975.873114   19624 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\optimizers\__init__.py:317: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+resuming: 9521 records, 173 variants complete
+354 variants (181 to do); grid [0.12, 0.45, 1.6, 5.6, 20.0, 69.0]
+  [174/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 28.3%@69 | dF1 -0.193 | CAPACITY effect (ROC fell 
+  [174/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 43.4%@69 | dF1 -0.112 | CAPACITY effect (ROC fell 
+  [175/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 47.4%@69 | dF1 -0.321 | CAPACITY effect (ROC fell 
+  [175/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.5%@0.12 -> 50.1%@69 | dF1 -0.135 | CAPACITY effect (ROC fell 
+  [176/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 44.4%@69 | dF1 -0.293 | CAPACITY effect (ROC fell 
+  [176/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 42.0%@69 | dF1 -0.046 | CAPACITY effect (ROC fell 
+Traceback (most recent call last):
+  File "G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\DOCUMENTATION\Security\scripts\evasion_driver.py", line 386, in <module>
+    main()
+  File "G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\DOCUMENTATION\Security\scripts\evasion_driver.py", line 379, in main
+    flush()
+  File "G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\DOCUMENTATION\Security\scripts\evasion_driver.py", line 351, in flush
+    tmp.replace(outp)
+  File "C:\Users\HP\AppData\Local\Python\pythoncore-3.12-64\Lib\pathlib.py", line 1376, in replace
+    os.replace(self, target)
+PermissionError: [WinError 5] Access is denied: 'G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Security\\scripts\\results_evasion_records.tmp' -> 'G:\\Rajwardhan Shinde\\VIT\\TY\\Sem 5\\EDI\\DOCUMENTATION\\Security\\scripts\\results_evasion_records.json'
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793883060.847906   23216 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793883065.232961   23216 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+I0000 00:00:1793883073.829373   23216 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\optimizers\__init__.py:317: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+resuming: 9656 records, 176 variants complete
+354 variants (178 to do); grid [0.12, 0.45, 1.6, 5.6, 20.0, 69.0]
+  [177/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  5.5%@0.12 -> 66.3%@69 | dF1 -0.394 | CAPACITY effect (ROC fell 
+  [177/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade  1.2%@0.12 -> 79.3%@69 | dF1 -0.136 | CAPACITY effect (ROC fell 
+  [178/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  3.6%@0.12 -> 69.0%@69 | dF1 -0.447 | CAPACITY effect (ROC fell 
+  [178/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 16.4%@0.12 -> 73.2%@69 | dF1 -0.151 | CAPACITY effect (ROC fell 
+  [179/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  6.5%@0.12 -> 64.1%@69 | dF1 -0.377 | CAPACITY effect (ROC fell 
+  [179/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 12.0%@0.12 -> 85.7%@69 | dF1 -0.131 | CAPACITY effect (ROC fell 
+  [180/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  5.1%@0.12 -> 82.5%@69 | dF1 -0.535 | CAPACITY effect (ROC fell 
+  [180/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 25.9%@0.12 -> 88.9%@69 | dF1 -0.254 | CAPACITY effect (ROC fell 
+  [181/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  5.9%@0.12 -> 84.6%@69 | dF1 -0.545 | CAPACITY effect (ROC fell 
+  [181/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 24.7%@0.12 -> 88.3%@69 | dF1 -0.262 | CAPACITY effect (ROC fell 
+  [182/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  4.3%@0.12 -> 51.8%@69 | dF1 -0.303 | CAPACITY effect (ROC fell 
+  [182/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 10.7%@0.12 ->  6.0%@69 | dF1 +0.005 | ATTACK BACKFIRED (F1 rose 
+  [183/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  6.2%@0.12 -> 35.7%@69 | dF1 -0.203 | CAPACITY effect (ROC fell 
+  [183/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 12.1%@0.12 ->  4.7%@69 | dF1 +0.012 | ATTACK BACKFIRED (F1 rose 
+  [184/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  5.4%@0.12 -> 13.1%@69 | dF1 -0.025 | CAPACITY effect (ROC fell 
+  [184/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 24.9%@0.12 ->  0.0%@69 | dF1 +0.061 | ATTACK BACKFIRED (F1 rose 
+  [185/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  5.3%@0.12 -> 99.0%@69 | dF1 -0.691 | CAPACITY effect (ROC fell 
+  [185/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 17.2%@0.12 -> 98.0%@69 | dF1 -0.290 | CAPACITY effect (ROC fell 
+  [186/354] keras_mlp         qat_int8         None 128,64,32  same ->NF-ToN-IoT  | evade  4.9%@0.12 -> 62.9%@69 | dF1 -0.368 | CAPACITY effect (ROC fell 
+  [186/354] keras_mlp         qat_int8         None 128,64,32  cross->NF-CIC2018  | evade 24.7%@0.12 -> 88.0%@69 | dF1 -0.205 | CAPACITY effect (ROC fell 
+  [187/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.759 | CAPACITY effect (ROC fell 
+  [187/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.003 | CAPACITY effect (ROC fell 
+  [187/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.2%@0.12 -> 71.8%@69 | dF1 -0.340 | CAPACITY effect (ROC fell 
+  [188/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [188/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.003 | CAPACITY effect (ROC fell 
+  [188/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 72.7%@69 | dF1 -0.331 | CAPACITY effect (ROC fell 
+  [189/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [189/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 11.5%@69 | dF1 -0.051 | CAPACITY effect (ROC fell 
+  [189/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  1.3%@0.12 -> 72.7%@69 | dF1 -0.347 | CAPACITY effect (ROC fell 
+  [190/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.753 | CAPACITY effect (ROC fell 
+  [190/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.1%@0.12 ->  0.5%@69 | dF1 -0.003 | CAPACITY effect (ROC fell 
+  [190/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.8%@0.12 -> 36.0%@69 | dF1 -0.170 | CAPACITY effect (ROC fell 
+  [191/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.753 | CAPACITY effect (ROC fell 
+  [191/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.1%@0.12 -> 11.3%@69 | dF1 -0.129 | CAPACITY effect (ROC fell 
+  [191/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 72.6%@69 | dF1 -0.369 | CAPACITY effect (ROC fell 
+  [192/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.734 | CAPACITY effect (ROC fell 
+  [192/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.1%@0.12 -> 97.3%@69 | dF1 -0.486 | CAPACITY effect (ROC fell 
+  [192/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.4%@0.12 -> 99.6%@69 | dF1 -0.518 | CAPACITY effect (ROC fell 
+  [193/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [193/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 97.3%@69 | dF1 -0.485 | CAPACITY effect (ROC fell 
+  [193/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 99.5%@69 | dF1 -0.529 | CAPACITY effect (ROC fell 
+  [194/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.774 | CAPACITY effect (ROC fell 
+  [194/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 97.3%@69 | dF1 -0.486 | CAPACITY effect (ROC fell 
+  [194/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.2%@0.12 -> 99.6%@69 | dF1 -0.532 | CAPACITY effect (ROC fell 
+  [195/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.753 | CAPACITY effect (ROC fell 
+  [195/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.003 | CAPACITY effect (ROC fell 
+  [195/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.6%@0.12 -> 72.6%@69 | dF1 -0.325 | CAPACITY effect (ROC fell 
+  [196/354] keras_mlp         fp32_tflite      None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.759 | CAPACITY effect (ROC fell 
+  [196/354] keras_mlp         fp32_tflite      None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 11.4%@69 | dF1 -0.050 | CAPACITY effect (ROC fell 
+  [196/354] keras_mlp         fp32_tflite      None 32,16      cross->TON_IoT     | evade  0.6%@0.12 -> 73.3%@69 | dF1 -0.347 | CAPACITY effect (ROC fell 
+  [197/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 38.3%@69 | dF1 -0.260 | CAPACITY effect (ROC fell 
+  [197/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 37.7%@69 | dF1 -0.058 | CAPACITY effect (ROC fell 
+  [198/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.5%@69 | dF1 -0.160 | CAPACITY effect (ROC fell 
+  [198/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.1%@69 | dF1 +0.073 | ATTACK BACKFIRED (F1 rose 
+  [199/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 25.7%@69 | dF1 -0.177 | CAPACITY effect (ROC fell 
+  [199/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 31.8%@69 | dF1 -0.033 | INVESTIGATE — ROC rose whi
+  [200/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 37.2%@69 | dF1 -0.252 | CAPACITY effect (ROC fell 
+  [200/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade 37.3%@0.12 ->  0.4%@69 | dF1 +0.076 | ATTACK BACKFIRED (F1 rose 
+  [201/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 59.2%@69 | dF1 -0.408 | CAPACITY effect (ROC fell 
+  [201/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 21.8%@69 | dF1 +0.010 | ATTACK BACKFIRED (F1 rose 
+  [202/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.5%@69 | dF1 -0.161 | CAPACITY effect (ROC fell 
+  [202/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade 17.2%@0.12 ->  0.0%@69 | dF1 +0.165 | ATTACK BACKFIRED (F1 rose 
+  [203/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 11.8%@69 | dF1 -0.074 | CAPACITY effect (ROC fell 
+  [203/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 37.5%@69 | dF1 -0.055 | INVESTIGATE — ROC rose whi
+  [204/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.9%@69 | dF1 -0.163 | CAPACITY effect (ROC fell 
+  [204/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.3%@69 | dF1 +0.072 | ATTACK BACKFIRED (F1 rose 
+  [205/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.9%@69 | dF1 -0.163 | CAPACITY effect (ROC fell 
+  [205/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 31.7%@69 | dF1 -0.033 | INVESTIGATE — ROC rose whi
+  [206/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.8%@69 | dF1 -0.163 | CAPACITY effect (ROC fell 
+  [206/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 37.2%@69 | dF1 -0.060 | CALIBRATION effect (ROC fl
+  [207/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.4%@0.12 -> 98.0%@69 | dF1 -0.675 | CAPACITY effect (ROC fell 
+  [207/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  2.4%@0.12 -> 98.9%@69 | dF1 -0.213 | CAPACITY effect (ROC fell 
+  [208/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.4%@0.12 -> 98.1%@69 | dF1 -0.657 | CAPACITY effect (ROC fell 
+  [208/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  5.0%@0.12 -> 98.7%@69 | dF1 -0.222 | CAPACITY effect (ROC fell 
+  [209/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.5%@0.12 -> 95.7%@69 | dF1 -0.646 | CAPACITY effect (ROC fell 
+  [209/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade 10.1%@0.12 -> 98.4%@69 | dF1 -0.196 | CAPACITY effect (ROC fell 
+  [210/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  4.0%@0.12 -> 78.9%@69 | dF1 -0.491 | CAPACITY effect (ROC fell 
+  [210/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  3.2%@0.12 -> 98.0%@69 | dF1 -0.185 | CAPACITY effect (ROC fell 
+  [211/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.4%@0.12 -> 94.7%@69 | dF1 -0.631 | CAPACITY effect (ROC fell 
+  [211/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  1.2%@0.12 -> 100.0%@69 | dF1 -0.259 | CAPACITY effect (ROC fell 
+  [212/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.3%@0.12 -> 58.0%@69 | dF1 -0.345 | CAPACITY effect (ROC fell 
+  [212/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  8.4%@0.12 -> 78.4%@69 | dF1 -0.146 | CAPACITY effect (ROC fell 
+  [213/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.6%@0.12 -> 99.8%@69 | dF1 -0.689 | CAPACITY effect (ROC fell 
+  [213/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  4.2%@0.12 -> 98.9%@69 | dF1 -0.221 | CAPACITY effect (ROC fell 
+  [214/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.9%@0.12 -> 75.2%@69 | dF1 -0.484 | CAPACITY effect (ROC fell 
+  [214/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  6.4%@0.12 -> 90.2%@69 | dF1 -0.177 | CAPACITY effect (ROC fell 
+  [215/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.3%@0.12 -> 96.1%@69 | dF1 -0.644 | CAPACITY effect (ROC fell 
+  [215/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  0.2%@0.12 -> 99.8%@69 | dF1 -0.209 | CAPACITY effect (ROC fell 
+  [216/354] keras_mlp         fp32_tflite      None 32,16      same ->NF-ToN-IoT  | evade  3.3%@0.12 -> 56.3%@69 | dF1 -0.334 | CAPACITY effect (ROC fell 
+  [216/354] keras_mlp         fp32_tflite      None 32,16      cross->NF-CIC2018  | evade  5.7%@0.12 -> 77.2%@69 | dF1 -0.175 | CAPACITY effect (ROC fell 
+  [217/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 33.6%@69 | dF1 -0.135 | CAPACITY effect (ROC fell 
+  [217/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  2.6%@69 | dF1 +0.888 | ATTACK BACKFIRED (F1 rose 
+  [217/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.0%@0.12 ->  0.1%@69 | dF1 +0.532 | ATTACK BACKFIRED (F1 rose 
+  [218/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.726 | CAPACITY effect (ROC fell 
+  [218/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.1%@69 | dF1 -0.002 | CAPACITY effect (ROC fell 
+  [218/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.2%@0.12 -> 30.7%@69 | dF1 -0.179 | CAPACITY effect (ROC fell 
+  [219/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.1%@0.12 -> 100.0%@69 | dF1 -0.633 | CAPACITY effect (ROC fell 
+  [219/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.1%@0.12 ->  1.0%@69 | dF1 -0.016 | CAPACITY effect (ROC fell 
+  [219/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.2%@0.12 -> 35.3%@69 | dF1 -0.200 | CAPACITY effect (ROC fell 
+  [220/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 26.0%@69 | dF1 -0.192 | CAPACITY effect (ROC fell 
+  [220/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.1%@69 | dF1 -0.001 | CAPACITY effect (ROC fell 
+  [220/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.1%@0.12 ->  5.1%@69 | dF1 -0.040 | CAPACITY effect (ROC fell 
+  [221/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.1%@0.12 -> 99.8%@69 | dF1 -0.714 | CAPACITY effect (ROC fell 
+  [221/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  6.7%@69 | dF1 -0.031 | CAPACITY effect (ROC fell 
+  [221/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  1.6%@0.12 -> 25.9%@69 | dF1 -0.051 | CAPACITY effect (ROC fell 
+  [222/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 96.9%@69 | dF1 -0.601 | CAPACITY effect (ROC fell 
+  [222/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 -> 11.1%@69 | dF1 -0.127 | CAPACITY effect (ROC fell 
+  [222/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.3%@0.12 -> 34.2%@69 | dF1 -0.163 | CAPACITY effect (ROC fell 
+  [223/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.724 | CAPACITY effect (ROC fell 
+  [223/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 -> 72.0%@69 | dF1 -0.480 | CAPACITY effect (ROC fell 
+  [223/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.6%@0.12 -> 99.6%@69 | dF1 -0.580 | CAPACITY effect (ROC fell 
+  [224/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.724 | CAPACITY effect (ROC fell 
+  [224/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.1%@0.12 ->  0.4%@69 | dF1 -0.002 | CAPACITY effect (ROC fell 
+  [224/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.5%@0.12 -> 34.4%@69 | dF1 -0.144 | CAPACITY effect (ROC fell 
+  [225/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 76.8%@69 | dF1 -0.510 | CAPACITY effect (ROC fell 
+  [225/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.1%@69 | dF1 -0.002 | INVESTIGATE — ROC rose whi
+  [225/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.4%@0.12 -> 15.4%@69 | dF1 -0.081 | CAPACITY effect (ROC fell 
+  [226/354] keras_mlp         prune            0.8  32,16      same ->Bot-IoT     | evade  0.1%@0.12 -> 100.0%@69 | dF1 -0.629 | CAPACITY effect (ROC fell 
+  [226/354] keras_mlp         prune            0.8  32,16      cross->IoT-23      | evade  0.1%@0.12 -> 100.0%@69 | dF1 -0.701 | CAPACITY effect (ROC fell 
+  [226/354] keras_mlp         prune            0.8  32,16      cross->TON_IoT     | evade  0.3%@0.12 -> 100.0%@69 | dF1 -0.589 | CAPACITY effect (ROC fell 
+  [227/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 11.9%@69 | dF1 -0.075 | CAPACITY effect (ROC fell 
+  [227/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.077 | ATTACK BACKFIRED (F1 rose 
+  [228/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 28.6%@69 | dF1 -0.196 | CAPACITY effect (ROC fell 
+  [228/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.9%@69 | dF1 +0.178 | ATTACK BACKFIRED (F1 rose 
+  [229/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 66.0%@69 | dF1 -0.419 | CAPACITY effect (ROC fell 
+  [229/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.3%@0.12 -> 12.8%@69 | dF1 +0.055 | ATTACK BACKFIRED (F1 rose 
+  [230/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 26.4%@69 | dF1 -0.170 | CAPACITY effect (ROC fell 
+  [230/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  2.0%@69 | dF1 +0.075 | ATTACK BACKFIRED (F1 rose 
+  [231/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 98.2%@69 | dF1 -0.736 | CAPACITY effect (ROC fell 
+  [231/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 92.7%@69 | dF1 -0.370 | CAPACITY effect (ROC fell 
+  [232/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 74.8%@69 | dF1 -0.512 | CAPACITY effect (ROC fell 
+  [232/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.4%@0.12 -> 73.6%@69 | dF1 -0.243 | CAPACITY effect (ROC fell 
+  [233/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 86.7%@69 | dF1 -0.624 | CAPACITY effect (ROC fell 
+  [233/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 27.4%@69 | dF1 +0.036 | ATTACK BACKFIRED (F1 rose 
+  [234/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 24.0%@69 | dF1 -0.161 | CAPACITY effect (ROC fell 
+  [234/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.5%@0.12 -> 38.4%@69 | dF1 +0.023 | ATTACK BACKFIRED (F1 rose 
+  [235/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 25.8%@69 | dF1 -0.165 | CAPACITY effect (ROC fell 
+  [235/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 46.3%@69 | dF1 -0.058 | CAPACITY effect (ROC fell 
+  [236/354] keras_mlp         prune            0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 80.9%@69 | dF1 -0.569 | CAPACITY effect (ROC fell 
+  [236/354] keras_mlp         prune            0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 17.7%@69 | dF1 -0.002 | INVESTIGATE — ROC rose whi
+  [237/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  3.7%@0.12 -> 100.0%@69 | dF1 -0.646 | CAPACITY effect (ROC fell 
+  [237/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  9.3%@0.12 -> 100.0%@69 | dF1 -0.254 | CAPACITY effect (ROC fell 
+  [238/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  3.2%@0.12 -> 99.8%@69 | dF1 -0.677 | CAPACITY effect (ROC fell 
+  [238/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.261 | CAPACITY effect (ROC fell 
+  [239/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  5.7%@0.12 -> 100.0%@69 | dF1 -0.650 | CAPACITY effect (ROC fell 
+  [239/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  7.2%@0.12 -> 100.0%@69 | dF1 -0.199 | CAPACITY effect (ROC fell 
+  [240/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  6.8%@0.12 -> 92.9%@69 | dF1 -0.552 | CAPACITY effect (ROC fell 
+  [240/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  0.2%@0.12 -> 98.0%@69 | dF1 -0.145 | CAPACITY effect (ROC fell 
+  [241/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade 10.7%@0.12 -> 99.8%@69 | dF1 -0.665 | CAPACITY effect (ROC fell 
+  [241/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  2.2%@0.12 -> 100.0%@69 | dF1 -0.261 | CAPACITY effect (ROC fell 
+  [242/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  4.5%@0.12 -> 100.0%@69 | dF1 -0.653 | CAPACITY effect (ROC fell 
+  [242/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  5.5%@0.12 -> 100.0%@69 | dF1 -0.226 | CAPACITY effect (ROC fell 
+  [243/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  0.8%@0.12 -> 99.9%@69 | dF1 -0.630 | CAPACITY effect (ROC fell 
+  [243/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  0.5%@0.12 -> 100.0%@69 | dF1 -0.173 | CAPACITY effect (ROC fell 
+  [244/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  3.3%@0.12 -> 100.0%@69 | dF1 -0.656 | CAPACITY effect (ROC fell 
+  [244/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  7.9%@0.12 -> 100.0%@69 | dF1 -0.215 | CAPACITY effect (ROC fell 
+  [245/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  3.0%@0.12 -> 69.1%@69 | dF1 -0.351 | CAPACITY effect (ROC fell 
+  [245/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  3.8%@0.12 -> 93.0%@69 | dF1 -0.135 | CAPACITY effect (ROC fell 
+  [246/354] keras_mlp         prune            0.8  32,16      same ->NF-ToN-IoT  | evade  1.1%@0.12 -> 41.4%@69 | dF1 -0.203 | CAPACITY effect (ROC fell 
+  [246/354] keras_mlp         prune            0.8  32,16      cross->NF-CIC2018  | evade  0.0%@0.12 -> 25.8%@69 | dF1 -0.021 | CALIBRATION effect (ROC fl
+  [247/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 33.6%@69 | dF1 -0.135 | CAPACITY effect (ROC fell 
+  [247/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  1.9%@69 | dF1 +0.884 | ATTACK BACKFIRED (F1 rose 
+  [247/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  0.0%@0.12 ->  0.1%@69 | dF1 +0.509 | ATTACK BACKFIRED (F1 rose 
+  [248/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 100.0%@69 | dF1 -0.731 | CAPACITY effect (ROC fell 
+  [248/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.1%@69 | dF1 -0.002 | CAPACITY effect (ROC fell 
+  [248/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 30.7%@69 | dF1 -0.180 | CAPACITY effect (ROC fell 
+  [249/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.1%@0.12 -> 100.0%@69 | dF1 -0.633 | CAPACITY effect (ROC fell 
+  [249/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.1%@0.12 ->  0.8%@69 | dF1 -0.013 | CAPACITY effect (ROC fell 
+  [249/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  0.2%@0.12 -> 35.2%@69 | dF1 -0.200 | CAPACITY effect (ROC fell 
+  [250/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 23.2%@69 | dF1 -0.183 | CAPACITY effect (ROC fell 
+  [250/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.1%@69 | dF1 -0.001 | CAPACITY effect (ROC fell 
+  [250/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  0.1%@0.12 ->  2.8%@69 | dF1 -0.023 | CAPACITY effect (ROC fell 
+  [251/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.1%@0.12 -> 99.8%@69 | dF1 -0.723 | CAPACITY effect (ROC fell 
+  [251/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.1%@0.12 -> 11.1%@69 | dF1 -0.125 | CAPACITY effect (ROC fell 
+  [251/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  1.1%@0.12 -> 34.0%@69 | dF1 -0.190 | CAPACITY effect (ROC fell 
+  [252/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 93.5%@69 | dF1 -0.571 | CAPACITY effect (ROC fell 
+  [252/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 -> 11.1%@69 | dF1 -0.127 | CAPACITY effect (ROC fell 
+  [252/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  0.6%@0.12 -> 35.0%@69 | dF1 -0.177 | CAPACITY effect (ROC fell 
+  [253/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.729 | CAPACITY effect (ROC fell 
+  [253/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 -> 72.0%@69 | dF1 -0.480 | CAPACITY effect (ROC fell 
+  [253/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  0.7%@0.12 -> 99.6%@69 | dF1 -0.581 | CAPACITY effect (ROC fell 
+  [254/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 97.6%@69 | dF1 -0.707 | CAPACITY effect (ROC fell 
+  [254/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.1%@0.12 ->  0.4%@69 | dF1 -0.006 | CAPACITY effect (ROC fell 
+  [254/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  0.3%@0.12 -> 33.2%@69 | dF1 -0.166 | CAPACITY effect (ROC fell 
+  [255/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 72.7%@69 | dF1 -0.472 | CAPACITY effect (ROC fell 
+  [255/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.2%@69 | dF1 -0.002 | INVESTIGATE — ROC rose whi
+  [255/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  0.3%@0.12 -> 15.1%@69 | dF1 -0.087 | CAPACITY effect (ROC fell 
+  [256/354] keras_mlp         prune_then_int8  0.8  32,16      same ->Bot-IoT     | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.629 | CAPACITY effect (ROC fell 
+  [256/354] keras_mlp         prune_then_int8  0.8  32,16      cross->IoT-23      | evade  0.1%@0.12 -> 100.0%@69 | dF1 -0.701 | CAPACITY effect (ROC fell 
+  [256/354] keras_mlp         prune_then_int8  0.8  32,16      cross->TON_IoT     | evade  1.2%@0.12 -> 100.0%@69 | dF1 -0.589 | CAPACITY effect (ROC fell 
+  [257/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 11.8%@69 | dF1 -0.076 | CAPACITY effect (ROC fell 
+  [257/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.077 | ATTACK BACKFIRED (F1 rose 
+  [258/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 28.6%@69 | dF1 -0.197 | CAPACITY effect (ROC fell 
+  [258/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.9%@69 | dF1 +0.177 | ATTACK BACKFIRED (F1 rose 
+  [259/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 61.4%@69 | dF1 -0.387 | CAPACITY effect (ROC fell 
+  [259/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.4%@0.12 -> 12.5%@69 | dF1 +0.058 | ATTACK BACKFIRED (F1 rose 
+  [260/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 26.4%@69 | dF1 -0.170 | CAPACITY effect (ROC fell 
+  [260/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.1%@0.12 ->  1.3%@69 | dF1 +0.079 | ATTACK BACKFIRED (F1 rose 
+  [261/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.2%@0.12 -> 97.8%@69 | dF1 -0.733 | CAPACITY effect (ROC fell 
+  [261/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 92.9%@69 | dF1 -0.366 | CAPACITY effect (ROC fell 
+  [262/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 73.7%@69 | dF1 -0.503 | CAPACITY effect (ROC fell 
+  [262/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 73.8%@69 | dF1 -0.239 | CAPACITY effect (ROC fell 
+  [263/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 86.4%@69 | dF1 -0.621 | CAPACITY effect (ROC fell 
+  [263/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 27.2%@69 | dF1 +0.010 | ATTACK BACKFIRED (F1 rose 
+  [264/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 25.2%@69 | dF1 -0.171 | CAPACITY effect (ROC fell 
+  [264/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.7%@0.12 -> 38.3%@69 | dF1 +0.022 | ATTACK BACKFIRED (F1 rose 
+  [265/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.1%@0.12 -> 27.5%@69 | dF1 -0.177 | CAPACITY effect (ROC fell 
+  [265/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 45.9%@69 | dF1 -0.055 | CAPACITY effect (ROC fell 
+  [266/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 79.2%@69 | dF1 -0.556 | CAPACITY effect (ROC fell 
+  [266/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 14.1%@69 | dF1 +0.013 | ATTACK BACKFIRED (F1 rose 
+  [267/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  3.8%@0.12 -> 100.0%@69 | dF1 -0.649 | CAPACITY effect (ROC fell 
+  [267/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  8.5%@0.12 -> 100.0%@69 | dF1 -0.226 | CAPACITY effect (ROC fell 
+  [268/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  3.1%@0.12 -> 99.0%@69 | dF1 -0.671 | CAPACITY effect (ROC fell 
+  [268/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.256 | CAPACITY effect (ROC fell 
+  [269/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  5.7%@0.12 -> 100.0%@69 | dF1 -0.655 | CAPACITY effect (ROC fell 
+  [269/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  9.0%@0.12 -> 100.0%@69 | dF1 -0.197 | CAPACITY effect (ROC fell 
+  [270/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  6.0%@0.12 -> 92.8%@69 | dF1 -0.553 | CAPACITY effect (ROC fell 
+  [270/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  0.2%@0.12 -> 99.8%@69 | dF1 -0.177 | CAPACITY effect (ROC fell 
+  [271/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  5.7%@0.12 -> 99.8%@69 | dF1 -0.678 | CAPACITY effect (ROC fell 
+  [271/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  2.5%@0.12 -> 99.9%@69 | dF1 -0.249 | CAPACITY effect (ROC fell 
+  [272/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  3.6%@0.12 -> 100.0%@69 | dF1 -0.668 | CAPACITY effect (ROC fell 
+  [272/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  6.5%@0.12 -> 100.0%@69 | dF1 -0.191 | CAPACITY effect (ROC fell 
+  [273/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  1.2%@0.12 -> 99.7%@69 | dF1 -0.633 | CAPACITY effect (ROC fell 
+  [273/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  0.4%@0.12 -> 100.0%@69 | dF1 -0.172 | CAPACITY effect (ROC fell 
+  [274/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  3.5%@0.12 -> 100.0%@69 | dF1 -0.661 | CAPACITY effect (ROC fell 
+  [274/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  9.8%@0.12 -> 100.0%@69 | dF1 -0.216 | CAPACITY effect (ROC fell 
+  [275/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  3.3%@0.12 -> 69.1%@69 | dF1 -0.352 | CAPACITY effect (ROC fell 
+  [275/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  4.0%@0.12 -> 93.0%@69 | dF1 -0.136 | CAPACITY effect (ROC fell 
+  [276/354] keras_mlp         prune_then_int8  0.8  32,16      same ->NF-ToN-IoT  | evade  0.5%@0.12 -> 40.9%@69 | dF1 -0.212 | CAPACITY effect (ROC fell 
+  [276/354] keras_mlp         prune_then_int8  0.8  32,16      cross->NF-CIC2018  | evade  0.0%@0.12 -> 23.9%@69 | dF1 -0.033 | CAPACITY effect (ROC fell 
+  [277/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [277/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.008 | CAPACITY effect (ROC fell 
+  [277/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 64.9%@69 | dF1 -0.336 | CAPACITY effect (ROC fell 
+  [278/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [278/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.008 | CAPACITY effect (ROC fell 
+  [278/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 72.7%@69 | dF1 -0.381 | CAPACITY effect (ROC fell 
+  [279/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [279/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 11.4%@69 | dF1 -0.130 | CAPACITY effect (ROC fell 
+  [279/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  1.1%@0.12 -> 72.7%@69 | dF1 -0.382 | CAPACITY effect (ROC fell 
+  [280/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [280/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.007 | CAPACITY effect (ROC fell 
+  [280/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 36.0%@69 | dF1 -0.198 | CAPACITY effect (ROC fell 
+  [281/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.746 | CAPACITY effect (ROC fell 
+  [281/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.1%@0.12 -> 11.3%@69 | dF1 -0.129 | CAPACITY effect (ROC fell 
+  [281/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 72.7%@69 | dF1 -0.371 | CAPACITY effect (ROC fell 
+  [282/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.746 | CAPACITY effect (ROC fell 
+  [282/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.1%@0.12 -> 97.4%@69 | dF1 -0.672 | CAPACITY effect (ROC fell 
+  [282/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.2%@0.12 -> 99.6%@69 | dF1 -0.565 | CAPACITY effect (ROC fell 
+  [283/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [283/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 97.4%@69 | dF1 -0.672 | CAPACITY effect (ROC fell 
+  [283/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 99.6%@69 | dF1 -0.582 | CAPACITY effect (ROC fell 
+  [284/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.782 | CAPACITY effect (ROC fell 
+  [284/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 97.4%@69 | dF1 -0.672 | CAPACITY effect (ROC fell 
+  [284/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 99.6%@69 | dF1 -0.586 | CAPACITY effect (ROC fell 
+  [285/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.760 | CAPACITY effect (ROC fell 
+  [285/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.008 | CAPACITY effect (ROC fell 
+  [285/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.6%@0.12 -> 72.6%@69 | dF1 -0.377 | CAPACITY effect (ROC fell 
+  [286/354] keras_mlp         ptq_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.759 | CAPACITY effect (ROC fell 
+  [286/354] keras_mlp         ptq_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 11.4%@69 | dF1 -0.130 | CAPACITY effect (ROC fell 
+  [286/354] keras_mlp         ptq_int8         None 32,16      cross->TON_IoT     | evade  0.2%@0.12 -> 73.0%@69 | dF1 -0.381 | CAPACITY effect (ROC fell 
+  [287/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 38.2%@69 | dF1 -0.259 | CAPACITY effect (ROC fell 
+  [287/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 37.7%@69 | dF1 -0.058 | CALIBRATION effect (ROC fl
+  [288/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 16.3%@69 | dF1 -0.109 | CAPACITY effect (ROC fell 
+  [288/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 24.6%@69 | dF1 -0.011 | INVESTIGATE — ROC rose whi
+  [289/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 25.6%@69 | dF1 -0.177 | CAPACITY effect (ROC fell 
+  [289/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 25.2%@69 | dF1 -0.012 | INVESTIGATE — ROC rose whi
+  [290/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 37.0%@69 | dF1 -0.251 | CAPACITY effect (ROC fell 
+  [290/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.1%@0.12 ->  0.4%@69 | dF1 +0.074 | ATTACK BACKFIRED (F1 rose 
+  [291/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 54.3%@69 | dF1 -0.372 | CAPACITY effect (ROC fell 
+  [291/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 23.1%@69 | dF1 +0.040 | ATTACK BACKFIRED (F1 rose 
+  [292/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 16.3%@69 | dF1 -0.110 | CAPACITY effect (ROC fell 
+  [292/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade 37.5%@0.12 ->  0.0%@69 | dF1 +0.080 | ATTACK BACKFIRED (F1 rose 
+  [293/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 11.8%@69 | dF1 -0.074 | CAPACITY effect (ROC fell 
+  [293/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 37.5%@69 | dF1 -0.054 | CALIBRATION effect (ROC fl
+  [294/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.8%@69 | dF1 -0.163 | CAPACITY effect (ROC fell 
+  [294/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.3%@69 | dF1 +0.072 | ATTACK BACKFIRED (F1 rose 
+  [295/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 23.8%@69 | dF1 -0.164 | CAPACITY effect (ROC fell 
+  [295/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 25.1%@69 | dF1 -0.010 | INVESTIGATE — ROC rose whi
+  [296/354] keras_mlp         ptq_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 24.0%@69 | dF1 -0.164 | CAPACITY effect (ROC fell 
+  [296/354] keras_mlp         ptq_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.0%@0.12 -> 37.3%@69 | dF1 -0.057 | CAPACITY effect (ROC fell 
+  [297/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.1%@0.12 -> 98.1%@69 | dF1 -0.684 | CAPACITY effect (ROC fell 
+  [297/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  3.2%@0.12 -> 100.0%@69 | dF1 -0.223 | CAPACITY effect (ROC fell 
+  [298/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.1%@0.12 -> 97.6%@69 | dF1 -0.662 | CAPACITY effect (ROC fell 
+  [298/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  5.1%@0.12 -> 100.0%@69 | dF1 -0.227 | CAPACITY effect (ROC fell 
+  [299/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.1%@0.12 -> 94.9%@69 | dF1 -0.637 | CAPACITY effect (ROC fell 
+  [299/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  2.9%@0.12 -> 75.6%@69 | dF1 -0.144 | CAPACITY effect (ROC fell 
+  [300/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.4%@0.12 -> 79.2%@69 | dF1 -0.499 | CAPACITY effect (ROC fell 
+  [300/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  1.7%@0.12 -> 91.5%@69 | dF1 -0.202 | CAPACITY effect (ROC fell 
+  [301/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  2.5%@0.12 -> 94.0%@69 | dF1 -0.629 | CAPACITY effect (ROC fell 
+  [301/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  2.6%@0.12 -> 99.7%@69 | dF1 -0.235 | CAPACITY effect (ROC fell 
+  [302/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.6%@0.12 -> 59.5%@69 | dF1 -0.356 | CAPACITY effect (ROC fell 
+  [302/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade 11.7%@0.12 -> 79.7%@69 | dF1 -0.161 | CAPACITY effect (ROC fell 
+  [303/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.3%@0.12 -> 99.8%@69 | dF1 -0.690 | CAPACITY effect (ROC fell 
+  [303/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  7.0%@0.12 -> 100.0%@69 | dF1 -0.235 | CAPACITY effect (ROC fell 
+  [304/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  2.8%@0.12 -> 74.1%@69 | dF1 -0.480 | CAPACITY effect (ROC fell 
+  [304/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  5.8%@0.12 -> 90.1%@69 | dF1 -0.170 | CAPACITY effect (ROC fell 
+  [305/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  2.7%@0.12 -> 97.5%@69 | dF1 -0.665 | CAPACITY effect (ROC fell 
+  [305/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  1.5%@0.12 -> 91.0%@69 | dF1 -0.225 | CAPACITY effect (ROC fell 
+  [306/354] keras_mlp         ptq_int8         None 32,16      same ->NF-ToN-IoT  | evade  2.6%@0.12 -> 56.8%@69 | dF1 -0.348 | CAPACITY effect (ROC fell 
+  [306/354] keras_mlp         ptq_int8         None 32,16      cross->NF-CIC2018  | evade  8.5%@0.12 -> 78.2%@69 | dF1 -0.166 | CAPACITY effect (ROC fell 
+  [307/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [307/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  7.0%@69 | dF1 -0.091 | CAPACITY effect (ROC fell 
+  [307/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 73.0%@69 | dF1 -0.384 | CAPACITY effect (ROC fell 
+  [308/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [308/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.008 | CAPACITY effect (ROC fell 
+  [308/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 65.2%@69 | dF1 -0.326 | CAPACITY effect (ROC fell 
+  [309/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [309/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 67.7%@69 | dF1 -0.453 | CAPACITY effect (ROC fell 
+  [309/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  0.9%@0.12 -> 99.6%@69 | dF1 -0.583 | CAPACITY effect (ROC fell 
+  [310/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.747 | CAPACITY effect (ROC fell 
+  [310/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.008 | CAPACITY effect (ROC fell 
+  [310/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  1.1%@0.12 -> 72.7%@69 | dF1 -0.381 | CAPACITY effect (ROC fell 
+  [311/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.746 | CAPACITY effect (ROC fell 
+  [311/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.1%@0.12 ->  0.4%@69 | dF1 -0.007 | CAPACITY effect (ROC fell 
+  [311/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  0.2%@0.12 -> 71.9%@69 | dF1 -0.358 | CAPACITY effect (ROC fell 
+  [312/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.782 | CAPACITY effect (ROC fell 
+  [312/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 71.9%@69 | dF1 -0.480 | CAPACITY effect (ROC fell 
+  [312/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  0.5%@0.12 -> 99.6%@69 | dF1 -0.571 | CAPACITY effect (ROC fell 
+  [313/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [313/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 97.4%@69 | dF1 -0.672 | CAPACITY effect (ROC fell 
+  [313/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 99.6%@69 | dF1 -0.583 | CAPACITY effect (ROC fell 
+  [314/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.774 | CAPACITY effect (ROC fell 
+  [314/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 99.7%@69 | dF1 -0.696 | CAPACITY effect (ROC fell 
+  [314/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  1.1%@0.12 -> 99.6%@69 | dF1 -0.585 | CAPACITY effect (ROC fell 
+  [315/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.767 | CAPACITY effect (ROC fell 
+  [315/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 ->  0.5%@69 | dF1 -0.007 | CAPACITY effect (ROC fell 
+  [315/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  0.1%@0.12 -> 35.9%@69 | dF1 -0.199 | CAPACITY effect (ROC fell 
+  [316/354] keras_mlp         qat_int8         None 32,16      same ->Bot-IoT     | evade  0.0%@0.12 -> 99.8%@69 | dF1 -0.753 | CAPACITY effect (ROC fell 
+  [316/354] keras_mlp         qat_int8         None 32,16      cross->IoT-23      | evade  0.0%@0.12 -> 14.0%@69 | dF1 -0.150 | CAPACITY effect (ROC fell 
+  [316/354] keras_mlp         qat_int8         None 32,16      cross->TON_IoT     | evade  0.5%@0.12 -> 73.3%@69 | dF1 -0.382 | CAPACITY effect (ROC fell 
+  [317/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 42.5%@69 | dF1 -0.283 | CAPACITY effect (ROC fell 
+  [317/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.4%@0.12 -> 39.9%@69 | dF1 -0.065 | CAPACITY effect (ROC fell 
+  [318/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 35.6%@69 | dF1 -0.241 | CAPACITY effect (ROC fell 
+  [318/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 43.8%@69 | dF1 -0.089 | CAPACITY effect (ROC fell 
+  [319/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 83.9%@69 | dF1 -0.601 | CAPACITY effect (ROC fell 
+  [319/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 64.8%@69 | dF1 -0.233 | CAPACITY effect (ROC fell 
+  [320/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 83.1%@69 | dF1 -0.592 | CAPACITY effect (ROC fell 
+  [320/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 66.4%@69 | dF1 -0.183 | CAPACITY effect (ROC fell 
+  [321/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 82.6%@69 | dF1 -0.586 | CAPACITY effect (ROC fell 
+  [321/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.6%@0.12 -> 44.2%@69 | dF1 -0.037 | CAPACITY effect (ROC fell 
+  [322/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 30.8%@69 | dF1 -0.211 | CAPACITY effect (ROC fell 
+  [322/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.5%@0.12 -> 45.8%@69 | dF1 -0.079 | CAPACITY effect (ROC fell 
+  [323/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 38.8%@69 | dF1 -0.262 | CAPACITY effect (ROC fell 
+  [323/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 48.8%@69 | dF1 -0.114 | CAPACITY effect (ROC fell 
+  [324/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 42.2%@69 | dF1 -0.281 | CAPACITY effect (ROC fell 
+  [324/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 39.1%@69 | dF1 -0.054 | CALIBRATION effect (ROC fl
+  [325/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 49.9%@69 | dF1 -0.337 | CAPACITY effect (ROC fell 
+  [325/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.1%@0.12 -> 46.2%@69 | dF1 -0.097 | CAPACITY effect (ROC fell 
+  [326/354] keras_mlp         qat_int8         None 32,16      same ->NF-BoT-IoT  | evade  0.0%@0.12 -> 43.6%@69 | dF1 -0.292 | CAPACITY effect (ROC fell 
+  [326/354] keras_mlp         qat_int8         None 32,16      cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 39.1%@69 | dF1 -0.062 | CAPACITY effect (ROC fell 
+  [327/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  5.0%@0.12 -> 99.5%@69 | dF1 -0.696 | CAPACITY effect (ROC fell 
+  [327/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  4.9%@0.12 -> 99.8%@69 | dF1 -0.219 | CAPACITY effect (ROC fell 
+  [328/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.9%@0.12 -> 91.1%@69 | dF1 -0.590 | CAPACITY effect (ROC fell 
+  [328/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  4.5%@0.12 -> 99.5%@69 | dF1 -0.220 | CAPACITY effect (ROC fell 
+  [329/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  4.8%@0.12 -> 98.0%@69 | dF1 -0.662 | CAPACITY effect (ROC fell 
+  [329/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  2.0%@0.12 -> 98.3%@69 | dF1 -0.199 | CAPACITY effect (ROC fell 
+  [330/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.3%@0.12 -> 93.0%@69 | dF1 -0.599 | CAPACITY effect (ROC fell 
+  [330/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  9.1%@0.12 -> 99.8%@69 | dF1 -0.216 | CAPACITY effect (ROC fell 
+  [331/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.9%@0.12 -> 84.2%@69 | dF1 -0.533 | CAPACITY effect (ROC fell 
+  [331/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade 11.2%@0.12 -> 98.8%@69 | dF1 -0.295 | CAPACITY effect (ROC fell 
+  [332/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  4.5%@0.12 -> 73.2%@69 | dF1 -0.444 | CAPACITY effect (ROC fell 
+  [332/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  4.6%@0.12 -> 90.3%@69 | dF1 -0.222 | CAPACITY effect (ROC fell 
+  [333/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.6%@0.12 -> 99.1%@69 | dF1 -0.687 | CAPACITY effect (ROC fell 
+  [333/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  2.8%@0.12 -> 98.9%@69 | dF1 -0.219 | CAPACITY effect (ROC fell 
+  [334/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  4.1%@0.12 -> 59.2%@69 | dF1 -0.366 | CAPACITY effect (ROC fell 
+  [334/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  8.6%@0.12 -> 87.8%@69 | dF1 -0.184 | CAPACITY effect (ROC fell 
+  [335/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.7%@0.12 -> 96.7%@69 | dF1 -0.653 | CAPACITY effect (ROC fell 
+  [335/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  2.2%@0.12 -> 99.2%@69 | dF1 -0.237 | CAPACITY effect (ROC fell 
+  [336/354] keras_mlp         qat_int8         None 32,16      same ->NF-ToN-IoT  | evade  3.4%@0.12 -> 76.7%@69 | dF1 -0.483 | CAPACITY effect (ROC fell 
+  [336/354] keras_mlp         qat_int8         None 32,16      cross->NF-CIC2018  | evade  7.5%@0.12 -> 83.4%@69 | dF1 -0.179 | CAPACITY effect (ROC fell 
+  [337/354] logistic_regression fp32             None default    same ->Bot-IoT     | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.022 | ATTACK BACKFIRED (F1 rose 
+  [337/354] logistic_regression fp32             None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.0%@69 | dF1 -0.000 | CAPACITY effect (ROC fell 
+  [337/354] logistic_regression fp32             None default    cross->TON_IoT     | evade  0.1%@0.12 ->  0.3%@69 | dF1 +0.001 | ATTACK BACKFIRED (F1 rose 
+  [338/354] logistic_regression fp32             None default    same ->Bot-IoT     | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.022 | ATTACK BACKFIRED (F1 rose 
+  [338/354] logistic_regression fp32             None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.0%@69 | dF1 -0.000 | CAPACITY effect (ROC fell 
+  [338/354] logistic_regression fp32             None default    cross->TON_IoT     | evade  0.1%@0.12 ->  0.3%@69 | dF1 +0.001 | ATTACK BACKFIRED (F1 rose 
+  [339/354] logistic_regression fp32             None default    same ->Bot-IoT     | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.022 | ATTACK BACKFIRED (F1 rose 
+  [339/354] logistic_regression fp32             None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.0%@69 | dF1 -0.000 | CAPACITY effect (ROC fell 
+  [339/354] logistic_regression fp32             None default    cross->TON_IoT     | evade  0.1%@0.12 ->  0.3%@69 | dF1 +0.001 | ATTACK BACKFIRED (F1 rose 
+  [340/354] logistic_regression fp32             None default    same ->NF-BoT-IoT  | evade  0.4%@0.12 -> 96.0%@69 | dF1 -0.684 | CAPACITY effect (ROC fell 
+  [340/354] logistic_regression fp32             None default    cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.396 | CAPACITY effect (ROC fell 
+  [341/354] logistic_regression fp32             None default    same ->NF-BoT-IoT  | evade  0.4%@0.12 -> 96.0%@69 | dF1 -0.684 | CAPACITY effect (ROC fell 
+  [341/354] logistic_regression fp32             None default    cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.396 | CAPACITY effect (ROC fell 
+  [342/354] logistic_regression fp32             None default    same ->NF-BoT-IoT  | evade  0.4%@0.12 -> 96.0%@69 | dF1 -0.684 | CAPACITY effect (ROC fell 
+  [342/354] logistic_regression fp32             None default    cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.396 | CAPACITY effect (ROC fell 
+  [343/354] logistic_regression fp32             None default    same ->NF-ToN-IoT  | evade  0.1%@0.12 ->  0.0%@69 | dF1 +0.161 | ATTACK BACKFIRED (F1 rose 
+  [343/354] logistic_regression fp32             None default    cross->NF-CIC2018  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.021 | ATTACK BACKFIRED (F1 rose 
+  [344/354] logistic_regression fp32             None default    same ->NF-ToN-IoT  | evade  0.1%@0.12 ->  0.0%@69 | dF1 +0.161 | ATTACK BACKFIRED (F1 rose 
+  [344/354] logistic_regression fp32             None default    cross->NF-CIC2018  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.021 | ATTACK BACKFIRED (F1 rose 
+  [345/354] logistic_regression fp32             None default    same ->NF-ToN-IoT  | evade  0.1%@0.12 ->  0.0%@69 | dF1 +0.161 | ATTACK BACKFIRED (F1 rose 
+  [345/354] logistic_regression fp32             None default    cross->NF-CIC2018  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.021 | ATTACK BACKFIRED (F1 rose 
+  [346/354] logistic_regression wq_int8          None default    same ->Bot-IoT     | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.018 | ATTACK BACKFIRED (F1 rose 
+  [346/354] logistic_regression wq_int8          None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.0%@69 | dF1 -0.000 | CAPACITY effect (ROC fell 
+  [346/354] logistic_regression wq_int8          None default    cross->TON_IoT     | evade  0.2%@0.12 ->  1.4%@69 | dF1 -0.004 | CAPACITY effect (ROC fell 
+  [347/354] logistic_regression wq_int8          None default    same ->Bot-IoT     | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.018 | ATTACK BACKFIRED (F1 rose 
+  [347/354] logistic_regression wq_int8          None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.0%@69 | dF1 -0.000 | CAPACITY effect (ROC fell 
+  [347/354] logistic_regression wq_int8          None default    cross->TON_IoT     | evade  0.2%@0.12 ->  1.4%@69 | dF1 -0.004 | CAPACITY effect (ROC fell 
+  [348/354] logistic_regression wq_int8          None default    same ->Bot-IoT     | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.018 | ATTACK BACKFIRED (F1 rose 
+  [348/354] logistic_regression wq_int8          None default    cross->IoT-23      | evade  0.0%@0.12 ->  0.0%@69 | dF1 -0.000 | CAPACITY effect (ROC fell 
+  [348/354] logistic_regression wq_int8          None default    cross->TON_IoT     | evade  0.2%@0.12 ->  1.4%@69 | dF1 -0.004 | CAPACITY effect (ROC fell 
+  [349/354] logistic_regression wq_int8          None default    same ->NF-BoT-IoT  | evade  0.4%@0.12 -> 96.0%@69 | dF1 -0.684 | CAPACITY effect (ROC fell 
+  [349/354] logistic_regression wq_int8          None default    cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.396 | CAPACITY effect (ROC fell 
+  [350/354] logistic_regression wq_int8          None default    same ->NF-BoT-IoT  | evade  0.4%@0.12 -> 96.0%@69 | dF1 -0.684 | CAPACITY effect (ROC fell 
+  [350/354] logistic_regression wq_int8          None default    cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.396 | CAPACITY effect (ROC fell 
+  [351/354] logistic_regression wq_int8          None default    same ->NF-BoT-IoT  | evade  0.4%@0.12 -> 96.0%@69 | dF1 -0.684 | CAPACITY effect (ROC fell 
+  [351/354] logistic_regression wq_int8          None default    cross->NF-ToN-IoT  | evade  0.2%@0.12 -> 100.0%@69 | dF1 -0.396 | CAPACITY effect (ROC fell 
+  [352/354] logistic_regression wq_int8          None default    same ->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.160 | ATTACK BACKFIRED (F1 rose 
+  [352/354] logistic_regression wq_int8          None default    cross->NF-CIC2018  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.021 | ATTACK BACKFIRED (F1 rose 
+  [353/354] logistic_regression wq_int8          None default    same ->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.160 | ATTACK BACKFIRED (F1 rose 
+  [353/354] logistic_regression wq_int8          None default    cross->NF-CIC2018  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.021 | ATTACK BACKFIRED (F1 rose 
+  [354/354] logistic_regression wq_int8          None default    same ->NF-ToN-IoT  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.160 | ATTACK BACKFIRED (F1 rose 
+  [354/354] logistic_regression wq_int8          None default    cross->NF-CIC2018  | evade  0.0%@0.12 ->  0.0%@69 | dF1 +0.021 | ATTACK BACKFIRED (F1 rose 
+
+19234 records in 1498 s -> results_evasion_records.json

@@ -1,0 +1,56 @@
+{
+ "spec": "DOCUMENTATION/Security/03_EVASION_SPEC.md section 6 (criterion 2 per s6.1)",
+ "run_complete": true,
+ "n_variants_complete": 354,
+ "n_variants_selected": 354,
+ "budget_grid": [
+  0.12,
+  0.45,
+  1.6,
+  5.6,
+  20.0,
+  69.0
+ ],
+ "criteria": [
+  {
+   "criterion": 1,
+   "name": "eps=0 reproduces Phase 3 to 4 dp",
+   "pass": true,
+   "detail": "eps=0 GATE  Bot-IoT -> IoT-23  keras_mlp_128-64-32_Bot-IoT_s7-11-0__fp32\nthis driver      : macro-F1 0.5148  ROC-AUC 0.6749\nPhase 3 reference: macro-F1 0.5148  ROC-AUC 0.6749\ndifference       : +0.000002 / -0.000009\nGATE: PASS\nfrozen grid      : [0.12, 0.45, 1.6, 5.6, 20.0, 69.0]"
+  },
+  {
+   "criterion": 2,
+   "name": "grid-sensitivity diagnostic present and self-consistent",
+   "pass": true,
+   "detail": "1,298 cells compared across two DISJOINT budget grids\nsweep grid higher in 497 cells, margin higher in 680 -> neither dominates: True\nmean lower bound: sweep 0.5646 | margin 0.5667 | combined 0.5700 (combined >= both: True)\ndisagreement: median 0.0022, max 0.5973\nreported as a DIAGNOSTIC, not a pass/fail bound test: True"
+  },
+  {
+   "criterion": 3,
+   "name": "cone assertions hold on the frozen grid, and fire",
+   "pass": true,
+   "detail": "84,000 rows generated across 4 directions x 7 budgets (incl. eps=0);\n7 injected violations, 7 caught"
+  },
+  {
+   "criterion": 4,
+   "name": "shared code byte-identical; frozen/ untouched",
+   "pass": true,
+   "detail": "harness.py             sha256 1850306e1c6eb6f0  2026-09-06 16:33\nmde_pilot.py           sha256 c6914d49eca47669  2026-09-07 00:49\ncompression_sweep.py   sha256 71b4397a5dc316f9  2026-11-04 19:59\nfrozen/: 20 files, 0 modified since the work began"
+  },
+  {
+   "criterion": 5,
+   "name": "Rule 6 at every budget, with the calibration-vs-capacity label",
+   "pass": true,
+   "detail": "7,788 per-budget rows across 6 budgets, all carrying macro-F1 + baseline + ROC-AUC and a label;\nlabel distribution: {'CALIBRATION effect': 1361, 'ATTACK BACKFIRED': 1902, 'CAPACITY effect': 4125, 'no change': 152, 'INVESTIGATE \u2014 ROC rose while F1 fell': 248}\n4 fp32 cells fail the Rule 6 bar and are listed but excluded from evasion conclusions"
+  },
+  {
+   "criterion": 6,
+   "name": "both floors per cell; stronger-attacker arm labelled",
+   "pass": true,
+   "detail": "132 paired cells, all carrying mde_cell and mde_conservative;\nsd upper factors n=3 -> 6.28x, n=10 -> 1.83x;\n4956 stronger-attacker rows, 22 summary groups, 0 unlabelled;\nheadline metric: attacker-optimal evasion rate = the PER-FLOW UNION over the frozen grid. Evasion is non-monotoni"
+  }
+ ],
+ "n_pass": 6,
+ "n_total": 6,
+ "all_pass": true,
+ "verdict": "6 of 6 criteria PASS"
+}

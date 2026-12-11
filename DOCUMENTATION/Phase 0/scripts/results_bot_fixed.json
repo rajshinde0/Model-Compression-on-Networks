@@ -1,0 +1,72 @@
+{
+ "RandomForest(120)": {
+  "same_TON": [
+   0.985,
+   0.0005
+  ],
+  "same_BOT": [
+   0.9603,
+   0.0047
+  ],
+  "TON2BOT_nat": [
+   0.3099,
+   0.0016
+  ],
+  "TON2BOT_dd": [
+   0.4007,
+   0.0026
+  ],
+  "BOT2TON_nat": [
+   0.6568,
+   0.0028
+  ],
+  "BOT2TON_dd": [
+   0.7201,
+   0.0032
+  ],
+  "auc": {
+   "TON2BOT_nat": 0.5078,
+   "BOT2TON_nat": 0.7981
+  }
+ },
+ "DecisionTree(d=8)": {
+  "same_TON": [
+   0.9423,
+   0.0032
+  ],
+  "same_BOT": [
+   0.845,
+   0.0794
+  ],
+  "TON2BOT_nat": [
+   0.3103,
+   0.0
+  ],
+  "TON2BOT_dd": [
+   0.4025,
+   0.0
+  ],
+  "BOT2TON_nat": [
+   0.6351,
+   0.0004
+  ],
+  "BOT2TON_dd": [
+   0.4885,
+   0.0019
+  ],
+  "auc": {
+   "TON2BOT_nat": 0.6676,
+   "BOT2TON_nat": 0.6122
+  }
+ },
+ "headline": {
+  "macro_f1": 0.6585,
+  "lo": 0.6558,
+  "hi": 0.6613,
+  "ci_width": 0.0055,
+  "roc_auc": 0.8097,
+  "baseline": 0.4649,
+  "oracle": 0.7345,
+  "oracle_inv": 0.4595
+ }
+}

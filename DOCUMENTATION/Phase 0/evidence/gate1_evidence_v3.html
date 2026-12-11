@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gate 1 v3 — final</title><style>
+:root{color-scheme:light}
+body{margin:0;background:#f9f9f7;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#0b0b0b}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:20px;margin:0 0 4px} .sub{color:#52514e;margin:0 0 22px;font-size:13px;max-width:76ch}
+.card{background:#fcfcfb;border:1px solid rgba(11,11,11,.10);border-radius:12px;padding:18px 18px 14px;margin-bottom:20px}
+h2{font-size:14px;margin:0 0 2px} .note{color:#52514e;font-size:12.5px;margin:0 0 14px;max-width:82ch}
+svg{width:100%;height:auto;display:block}
+.g{stroke:#e1e0d9;stroke-width:1}
+.tk{font-size:10px;fill:#898781;font-variant-numeric:tabular-nums} .tk2{font-size:9.5px;fill:#898781}
+.vl{font-size:10px;fill:#52514e;font-variant-numeric:tabular-nums}
+.bb{fill:#c3c2b7} .ok{fill:#2a78d6} .no{fill:#d03b3b}
+.lg{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:0 0 10px 4px;font-size:12.5px;color:#52514e}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block;margin-right:6px;vertical-align:-1px}
+table{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:6px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #e1e0d9}
+td.n,th.n{font-variant-numeric:tabular-nums;text-align:right} th{color:#52514e;font-weight:600}
+.pass{color:#006300;font-weight:600;font-size:10px} .fail{color:#d03b3b;font-weight:600;font-size:10px}
+td.pass,td.fail{font-size:12.5px} code{font-size:12px;background:#f0efec;padding:1px 4px;border-radius:3px}
+.hero{display:flex;gap:26px;flex-wrap:wrap;margin:4px 0 2px}
+.stat{min-width:118px} .stat .v{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}
+.stat .l{font-size:11px;color:#898781}
+</style></head><body><div class="wrap">
+<h1>Gate 1 v3 — final results</h1>
+<p class="sub">Six transfer directions across three dataset pairings and two model families. All figures use the <strong>natural (non-deduplicated) target distribution</strong>; v1 and v2 figures are superseded. TON_IoT = USNW shards 1 &amp; 12 + Kaggle split. Bot-IoT = full 5% subset (3,668,522 rows). IoT-23 = 19 malware + 3 benign captures, systematically sampled.</p>
+
+<div class="card"><h2>1 · Cross-network macro-F1 against the trivial baseline</h2>
+<p class="note">Grey = a model that ignores every input and always predicts "attack". A bar that does not clear grey is a negative result.</p>
+<div class="lg"><span><span class="sw" style="background:#c3c2b7"></span>Trivial baseline</span><span><span class="sw" style="background:#2a78d6"></span>Cross-network — passes</span><span><span class="sw" style="background:#d03b3b"></span>Cross-network — fails</span></div>
+<svg viewBox="0 0 860 250" role="img" aria-label="Cross-network macro-F1 versus trivial baseline for six transfer directions"><line x1="58" y1="208.0" x2="850" y2="208.0" class="g"/><text x="50" y="211.5" class="tk" text-anchor="end">0.00</text><line x1="58" y1="158.5" x2="850" y2="158.5" class="g"/><text x="50" y="162.0" class="tk" text-anchor="end">0.25</text><line x1="58" y1="109.0" x2="850" y2="109.0" class="g"/><text x="50" y="112.5" class="tk" text-anchor="end">0.50</text><line x1="58" y1="59.5" x2="850" y2="59.5" class="g"/><text x="50" y="63.0" class="tk" text-anchor="end">0.75</text><line x1="58" y1="10.0" x2="850" y2="10.0" class="g"/><text x="50" y="13.5" class="tk" text-anchor="end">1.00</text><rect x="63.2" y="115.9" width="60.0" height="92.1" rx="4" class="bb"/><text x="93.2" y="110.9" class="vl" text-anchor="middle">0.46</text><rect x="127.2" y="78.0" width="60.0" height="130.0" rx="4" class="ok"/><text x="157.1" y="73.0" class="vl" text-anchor="middle">0.66</text><text x="123.2" y="222.0" class="tk" text-anchor="middle">Bot-IoT → TON_IoT</text><text x="123.2" y="234.0" class="tk2" text-anchor="middle">Random forest</text><text x="123.2" y="246.0" class="pass" text-anchor="middle">PASS</text><rect x="193.5" y="115.9" width="60.0" height="92.1" rx="4" class="bb"/><text x="223.5" y="110.9" class="vl" text-anchor="middle">0.46</text><rect x="257.5" y="82.3" width="60.0" height="125.7" rx="4" class="ok"/><text x="287.5" y="77.3" class="vl" text-anchor="middle">0.64</text><text x="253.5" y="222.0" class="tk" text-anchor="middle">Bot-IoT → TON_IoT</text><text x="253.5" y="234.0" class="tk2" text-anchor="middle">Decision tree</text><text x="253.5" y="246.0" class="pass" text-anchor="middle">PASS</text><rect x="323.9" y="109.0" width="60.0" height="99.0" rx="4" class="bb"/><text x="353.9" y="104.0" class="vl" text-anchor="middle">0.50</text><rect x="387.8" y="146.6" width="60.0" height="61.4" rx="4" class="no"/><text x="417.8" y="141.6" class="vl" text-anchor="middle">0.31</text><text x="383.8" y="222.0" class="tk" text-anchor="middle">TON_IoT → Bot-IoT</text><text x="383.8" y="234.0" class="tk2" text-anchor="middle">Random forest</text><text x="383.8" y="246.0" class="fail" text-anchor="middle">FAIL</text><rect x="454.2" y="109.0" width="60.0" height="99.0" rx="4" class="bb"/><text x="484.2" y="104.0" class="vl" text-anchor="middle">0.50</text><rect x="518.2" y="146.6" width="60.0" height="61.4" rx="4" class="no"/><text x="548.1" y="141.6" class="vl" text-anchor="middle">0.31</text><text x="514.2" y="222.0" class="tk" text-anchor="middle">TON_IoT → Bot-IoT</text><text x="514.2" y="234.0" class="tk2" text-anchor="middle">Decision tree</text><text x="514.2" y="246.0" class="fail" text-anchor="middle">FAIL</text><rect x="584.5" y="115.1" width="60.0" height="92.9" rx="4" class="bb"/><text x="614.5" y="110.1" class="vl" text-anchor="middle">0.47</text><rect x="648.5" y="171.6" width="60.0" height="36.4" rx="4" class="no"/><text x="678.5" y="166.6" class="vl" text-anchor="middle">0.18</text><text x="644.5" y="222.0" class="tk" text-anchor="middle">TON_IoT → IoT-23</text><text x="644.5" y="234.0" class="tk2" text-anchor="middle">Random forest</text><text x="644.5" y="246.0" class="fail" text-anchor="middle">FAIL</text><rect x="714.9" y="116.0" width="60.0" height="92.0" rx="4" class="bb"/><text x="744.9" y="111.0" class="vl" text-anchor="middle">0.46</text><rect x="778.8" y="179.2" width="60.0" height="28.8" rx="4" class="no"/><text x="808.8" y="174.2" class="vl" text-anchor="middle">0.15</text><text x="774.8" y="222.0" class="tk" text-anchor="middle">IoT-23 → TON_IoT</text><text x="774.8" y="234.0" class="tk2" text-anchor="middle">Random forest</text><text x="774.8" y="246.0" class="fail" text-anchor="middle">FAIL</text>
+<text x="14" y="109.0" class="tk" transform="rotate(-90 14 109.0)" text-anchor="middle">macro-F1</text></svg>
+<table><caption style="text-align:left;font-size:11.5px;color:#898781;padding:8px 0 2px">Table view</caption>
+<tr><th>Direction</th><th>Model</th><th class="n">Cross</th><th class="n">Baseline</th><th class="n">Margin</th><th class="n">ROC-AUC</th><th></th></tr><tr><td>Bot-IoT → TON_IoT</td><td>Random forest</td><td class="n">0.6568</td><td class="n">0.4649</td><td class="n">+0.1919</td><td class="n">0.8097</td><td class="pass">PASS</td></tr><tr><td>Bot-IoT → TON_IoT</td><td>Decision tree</td><td class="n">0.6351</td><td class="n">0.4649</td><td class="n">+0.1702</td><td class="n">0.6122</td><td class="pass">PASS</td></tr><tr><td>TON_IoT → Bot-IoT</td><td>Random forest</td><td class="n">0.3099</td><td class="n">0.5000</td><td class="n">-0.1901</td><td class="n">0.5078</td><td class="fail">FAIL</td></tr><tr><td>TON_IoT → Bot-IoT</td><td>Decision tree</td><td class="n">0.3103</td><td class="n">0.5000</td><td class="n">-0.1897</td><td class="n">0.6676</td><td class="fail">FAIL</td></tr><tr><td>TON_IoT → IoT-23</td><td>Random forest</td><td class="n">0.1839</td><td class="n">0.4691</td><td class="n">-0.2852</td><td class="n">0.2417</td><td class="fail">FAIL</td></tr><tr><td>IoT-23 → TON_IoT</td><td>Random forest</td><td class="n">0.1457</td><td class="n">0.4648</td><td class="n">-0.3191</td><td class="n">0.7801</td><td class="fail">FAIL</td></tr></table></div>
+
+<div class="card"><h2>2 · The surviving result</h2>
+<p class="note">Bot-IoT → TON_IoT, random forest, natural target: 300,000 TON_IoT rows of which 39,388 benign.</p>
+<div class="hero">
+<div class="stat"><div class="v">0.6568</div><div class="l">cross macro-F1</div></div>
+<div class="stat"><div class="v">0.4649</div><div class="l">trivial baseline</div></div>
+<div class="stat"><div class="v">0.9603</div><div class="l">same-network</div></div>
+<div class="stat"><div class="v">0.3035</div><div class="l">generalization gap</div></div>
+<div class="stat"><div class="v">0.0055</div><div class="l">95% CI width</div></div>
+<div class="stat"><div class="v">0.8097</div><div class="l">ROC-AUC</div></div>
+</div>
+<p class="note" style="margin-top:14px">Oracle-tuned threshold reaches 0.7345; oracle-tuned with <em>inverted</em> predictions reaches only 0.4595. The ranking is correctly oriented — this is genuine transferred signal. A CI width of 0.0055 means compression effects above ~0.01 macro-F1 are resolvable in Phase 3.</p></div>
+
+<div class="card"><h2>3 · Why IoT-23 fails — concept shift</h2>
+<p class="note">IoT-23 shares TON_IoT's exact Zeek schema: 11 aligned features instead of 6, and <code>conn_state</code> matching code-for-code across all 13 states. It should have been the better pair. Instead its transfer ROC-AUC is 0.2417 — <strong>below chance</strong>. The same connection state carries opposite label meaning in the two testbeds.</p>
+<table><tr><th><code>conn_state</code></th><th class="n">TON_IoT % attack</th><th class="n">IoT-23 % attack</th><th></th></tr><tr><td><code>S0 — no reply</code></td><td class="n">86.1%</td><td class="n">87.6%</td><td class="pass">agrees</td></tr><tr><td><code>OTH</code></td><td class="n">32.6%</td><td class="n">97.7%</td><td class="fail">INVERTED</td></tr><tr><td><code>SF — completed</code></td><td class="n">93.7%</td><td class="n">38.4%</td><td class="fail">INVERTED</td></tr><tr><td><code>REJ — rejected</code></td><td class="n">100.0%</td><td class="n">32.2%</td><td class="fail">INVERTED</td></tr><tr><td><code>S3</code></td><td class="n">99.9%</td><td class="n">63.8%</td><td class="fail">INVERTED</td></tr></table>
+<p class="note" style="margin-top:14px">TON_IoT's attacks (password brute-force, injection, XSS) complete TCP handshakes, so a finished connection is 94% attack. IoT-23's attacks are horizontal port scans that never complete, so a finished connection is 62% <em>benign</em> — a device working normally. This is concept shift: P(y│x) differs between datasets. Feature alignment, more data and better models do not address it.</p></div>
+
+<div class="card"><h2>4 · Domain separability is not the diagnostic</h2>
+<p class="note">Both pairs are near-perfectly separable on the shared features, yet one transfers usefully and one inverts. Domain AUC measures covariate shift; it does not predict transferability. Earlier drafts treated a domain AUC near 1.0 as disqualifying — that was wrong.</p>
+<table><tr><th>Pair</th><th class="n">Domain AUC</th><th class="n">Benign-only control</th><th class="n">Best cross macro-F1</th></tr>
+<tr><td>TON_IoT vs Bot-IoT</td><td class="n">0.9999</td><td class="n">0.9923</td><td class="n">0.6568</td></tr>
+<tr><td>TON_IoT vs IoT-23</td><td class="n">0.9993</td><td class="n">0.9990</td><td class="n">0.1839</td></tr></table></div>
+</div></body></html>

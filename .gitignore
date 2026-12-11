@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+claude-convo.txt
+DOCUMENTATION/Security/scripts/results_margin_records.json

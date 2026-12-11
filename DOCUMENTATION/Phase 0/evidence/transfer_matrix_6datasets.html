@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cross-dataset transfer matrix — 6 datasets, 30 directions</title><style>
+:root{color-scheme:light}
+body{margin:0;background:#f9f9f7;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#0b0b0b}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 48px}
+h1{font-size:20px;margin:0 0 4px} .sub{color:#52514e;margin:0 0 20px;font-size:13px;max-width:80ch}
+.card{background:#fcfcfb;border:1px solid rgba(11,11,11,.10);border-radius:12px;padding:18px;margin-bottom:20px}
+h2{font-size:14px;margin:0 0 2px} .note{color:#52514e;font-size:12.5px;margin:0 0 14px;max-width:84ch}
+table{border-collapse:separate;border-spacing:3px;width:100%;font-size:12px}
+th{color:#52514e;font-weight:600;font-size:11.5px;padding:4px}
+th.rh{text-align:right;padding-right:8px;white-space:nowrap}
+td{text-align:center;border-radius:6px;padding:6px 4px;font-variant-numeric:tabular-nums;line-height:1.25}
+td b{display:block;font-size:13px} td span{display:block;font-size:9.5px;opacity:.75}
+td em{display:block;font-size:9px;font-style:normal;letter-spacing:.04em;opacity:.85;margin-top:1px}
+.ok{background:#d9ead6;color:#0b3d10} .wk{background:#f3efd2;color:#5a4c0b}
+.no{background:#f5dcda;color:#6b1512} .inv{background:#eceae4;color:#77746c} .dg{background:#f5f4f0;color:#b5b2aa}
+.lg{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 12px;font-size:12px;color:#52514e}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:-1px}
+table.plain{border-spacing:0} table.plain td,table.plain th{border-bottom:1px solid #e1e0d9;text-align:left;padding:6px 8px}
+table.plain td.n,table.plain th.n{text-align:right}
+</style></head><body><div class="wrap">
+<h1>Cross-dataset transfer matrix — 6 datasets, 30 directions</h1>
+<p class="sub">Rows = source (training). Columns = target (testing). Six common flow features, RandomForest, natural target distributions, 3 seeds. Baseline is the better of always-attack and always-benign. <strong>PASS requires margin &gt; 0.02 and ROC-AUC &gt; 0.55</strong> — a positive margin with ROC below 0.5 is an inverted ranking, not transfer.</p>
+
+<div class="card"><h2>The matrix</h2>
+<div class="lg">
+<span><span class="sw" style="background:#d9ead6"></span>PASS — genuine transfer</span>
+<span><span class="sw" style="background:#f3efd2"></span>noise — margin under 0.02</span>
+<span><span class="sw" style="background:#f5dcda"></span>fail / inverted</span>
+<span><span class="sw" style="background:#eceae4"></span>n/a — same underlying capture</span>
+</div>
+<table><tr><th></th><th>TON_IoT</th><th>Bot-IoT</th><th>IoT-23</th><th>UNSW-NB15</th><th>NF-ToN-IoT</th><th>NF-CIC2018</th></tr><tr><th class="rh">TON_IoT</th><td class="dg">—</td><td class="no"><b>0.310</b><span>-0.190 · AUC 0.50</span><em>fail</em></td><td class="no"><b>0.145</b><span>-0.324 · AUC 0.39</span><em>fail</em></td><td class="no"><b>0.351</b><span>-0.038 · AUC 0.29</span><em>fail</em></td><td class="inv"><b>0.478</b><span>+0.087 · AUC 0.54</span><em>n/a</em></td><td class="ok"><b>0.596</b><span>+0.128 · AUC 0.74</span><em>PASS</em></td></tr><tr><th class="rh">Bot-IoT</th><td class="ok"><b>0.709</b><span>+0.244 · AUC 0.80</span><em>PASS</em></td><td class="dg">—</td><td class="ok"><b>0.715</b><span>+0.245 · AUC 0.58</span><em>PASS</em></td><td class="no"><b>0.373</b><span>-0.017 · AUC 0.39</span><em>fail</em></td><td class="no"><b>0.391</b><span>+0.001 · AUC 0.44</span><em>fail</em></td><td class="no"><b>0.149</b><span>-0.319 · AUC 0.31</span><em>fail</em></td></tr><tr><th class="rh">IoT-23</th><td class="no"><b>0.376</b><span>-0.089 · AUC 0.63</span><em>fail</em></td><td class="no"><b>0.067</b><span>-0.433 · AUC 0.56</span><em>fail</em></td><td class="dg">—</td><td class="no"><b>0.347</b><span>-0.043 · AUC 0.38</span><em>fail</em></td><td class="no"><b>0.270</b><span>-0.120 · AUC 0.36</span><em>fail</em></td><td class="wk"><b>0.468</b><span>+0.000 · AUC 0.78</span><em>noise</em></td></tr><tr><th class="rh">UNSW-NB15</th><td class="no"><b>0.188</b><span>-0.277 · AUC 0.33</span><em>fail</em></td><td class="no"><b>0.364</b><span>-0.136 · AUC 0.27</span><em>fail</em></td><td class="no"><b>0.077</b><span>-0.392 · AUC 0.38</span><em>fail</em></td><td class="dg">—</td><td class="wk"><b>0.398</b><span>+0.008 · AUC 0.69</span><em>noise</em></td><td class="ok"><b>0.757</b><span>+0.289 · AUC 0.82</span><em>PASS</em></td></tr><tr><th class="rh">NF-ToN-IoT</th><td class="inv"><b>0.251</b><span>-0.214 · AUC 0.70</span><em>n/a</em></td><td class="no"><b>0.169</b><span>-0.331 · AUC 0.74</span><em>fail</em></td><td class="no"><b>0.104</b><span>-0.365 · AUC 0.70</span><em>fail</em></td><td class="no"><b>0.351</b><span>-0.039 · AUC 0.27</span><em>fail</em></td><td class="dg">—</td><td class="ok"><b>0.667</b><span>+0.200 · AUC 0.88</span><em>PASS</em></td></tr><tr><th class="rh">NF-CIC2018</th><td class="no"><b>0.166</b><span>-0.299 · AUC 0.68</span><em>fail</em></td><td class="no"><b>0.009</b><span>-0.491 · AUC 0.33</span><em>fail</em></td><td class="no"><b>0.104</b><span>-0.365 · AUC 0.65</span><em>fail</em></td><td class="no"><b>0.265</b><span>-0.125 · AUC 0.64</span><em>fail</em></td><td class="no"><b>0.349</b><span>-0.041 · AUC 0.37</span><em>fail</em></td><td class="dg">—</td></tr></table>
+<p class="note" style="margin-top:14px"><strong>No pair transfers in both directions.</strong> 30 directions tested; 5 genuine one-way passes.</p></div>
+
+<div class="card"><h2>Genuine passes, ranked by margin over baseline</h2>
+<table class="plain"><tr><th>Direction</th><th class="n">macro-F1</th><th class="n">baseline</th><th class="n">margin</th><th class="n">ROC-AUC</th></tr><tr><td>UNSW-NB15 → NF-CIC2018</td><td class="n">0.7570</td><td class="n">0.4680</td><td class="n">+0.2890</td><td class="n">0.8239</td></tr><tr><td>Bot-IoT → IoT-23</td><td class="n">0.7145</td><td class="n">0.4691</td><td class="n">+0.2454</td><td class="n">0.5800</td></tr><tr><td>Bot-IoT → TON_IoT</td><td class="n">0.7093</td><td class="n">0.4649</td><td class="n">+0.2444</td><td class="n">0.8024</td></tr><tr><td>NF-ToN-IoT → NF-CIC2018</td><td class="n">0.6675</td><td class="n">0.4680</td><td class="n">+0.1995</td><td class="n">0.8791</td></tr><tr><td>TON_IoT → NF-CIC2018</td><td class="n">0.5964</td><td class="n">0.4680</td><td class="n">+0.1284</td><td class="n">0.7391</td></tr></table></div>
+
+<div class="card"><h2>Two corrections found while producing this</h2>
+<p class="note"><strong>1 — the trivial baseline was wrong for benign-majority targets.</strong> Earlier runs used always-predict-attack only. For NF-CSE-CIC-IDS2018 (88% benign) the correct bar is always-predict-<em>benign</em>, macro-F1 0.4680 rather than 0.1074. One direction flipped from PASS to INVERTED once corrected (Bot-IoT → NF-CIC2018: 0.1487 against a 0.4680 bar).</p>
+<p class="note"><strong>2 — more features made transfer worse.</strong> On the full 39-feature NetFlow schema, NF-ToN-IoT → NF-CIC2018 scores 0.4531 (ROC 0.7734) versus <strong>0.6675 (ROC 0.8791) on just six</strong>. The extra 33 columns carry testbed-specific detail the model overfits. The DecisionTree appears to pass both directions on 39 features, but its ROC-AUCs are 0.41 and 0.46 — inverted rankings, not transfer.</p></div>
+</div></body></html>

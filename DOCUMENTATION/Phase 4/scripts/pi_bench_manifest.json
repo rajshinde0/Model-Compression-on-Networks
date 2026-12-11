@@ -1,0 +1,3466 @@
+{
+ "generated_by": "stage_pi_subset.py",
+ "pass": 1,
+ "pass_note": "TFLite/keras_mlp only. DecisionTree + LogisticRegression are pass 2, after scikit-learn is installed on the Pi.",
+ "seeds_per_cell": 3,
+ "n_variants": 216,
+ "n_cells": 24,
+ "variants": [
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__fp32",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__fp32",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__fp32",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__fp32",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__fp32",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__fp32",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__fp32",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__fp32",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__fp32",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-20",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-20",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-20",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-20",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-20",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-20",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-20",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-20",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-20",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-40",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-40",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-40",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-40",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-40",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-40",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-40",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-40",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-40",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-60",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-60",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-60",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-60",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-60",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-60",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-60",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-60",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-60",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-80",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-80",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-80",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49096,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-80",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-80",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-80",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49112,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-80",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-80",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-80",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 49124,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-20-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-40-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-60-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-80-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21008,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__ptq-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 21032,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 20616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 20616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 20648,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 20648,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20648,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 20672,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 20672,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__ptq-int8-io",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 20672,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__qat-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-0__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 16288,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__qat-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-1__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 16288,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__qat-int8",
+   "artifact": "keras_mlp_128-64-32_Bot-IoT_s7-11-2__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 16288,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__qat-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-0__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 16304,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__qat-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-1__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 16304,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__qat-int8",
+   "artifact": "keras_mlp_128-64-32_NF-BoT-IoT_s7-11-2__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 16304,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__qat-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-0__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 16344,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__qat-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-1__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 16344,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__qat-int8",
+   "artifact": "keras_mlp_128-64-32_NF-ToN-IoT_s7-11-2__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 16344,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__fp32",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5464,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__fp32",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__fp32",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__fp32",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__fp32",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__fp32",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__fp32",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__fp32",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__fp32",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__fp32.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "fp32_tflite",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-20",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5464,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-20",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-20",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-20",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-20",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-20",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-20",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-20",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-20",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-20.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-40",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5464,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-40",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-40",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-40",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-40",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-40",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-40",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-40",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-40",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-40.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-60",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5464,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-60",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-60",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-60",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-60",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-60",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-60",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-60",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-60",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-60.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-80",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5464,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-80",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-80",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5500,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-80",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-80",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-80",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-80",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-80",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-80",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-80.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 5564,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-20-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4864,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-20-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-20-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-20-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-20-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-20-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-20-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-20-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-20-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-20-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-40-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4864,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-40-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-40-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-40-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-40-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-40-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-40-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-40-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-40-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-40-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-60-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4864,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-60-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-60-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-60-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-60-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-60-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-60-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-60-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-60-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-60-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-80-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4864,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-80-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-80-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-80-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-80-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-80-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-80-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-80-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-80-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__prune-80-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__ptq-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4864,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__ptq-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__ptq-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4896,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__ptq-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__ptq-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__ptq-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__ptq-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__ptq-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__ptq-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__ptq-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4976,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4520,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4552,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4552,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__ptq-int8-io",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__ptq-int8-io.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4616,
+   "int8_io": true
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-0__qat-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-0__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4248,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-1__qat-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-1__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4304,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_Bot-IoT_s7-11-2__qat-int8",
+   "artifact": "keras_mlp_32-16_Bot-IoT_s7-11-2__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "Bot-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4304,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__qat-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-0__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4384,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__qat-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-1__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4384,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__qat-int8",
+   "artifact": "keras_mlp_32-16_NF-BoT-IoT_s7-11-2__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-BoT-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4384,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__qat-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-0__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 0
+   },
+   "pc_file_bytes": 4384,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__qat-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-1__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 1
+   },
+   "pc_file_bytes": 4384,
+   "int8_io": false
+  },
+  {
+   "variant_id": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__qat-int8",
+   "artifact": "keras_mlp_32-16_NF-ToN-IoT_s7-11-2__qat-int8.tflite",
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "source": "NF-ToN-IoT",
+   "seeds": {
+    "sample": 7,
+    "split": 11,
+    "model": 2
+   },
+   "pc_file_bytes": 4384,
+   "int8_io": false
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Compression Gap Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@600&display=swap">
+<style>
+:root{
+  --bg:#F3F6F6; --panel:#FFFFFF; --line:#D6DFE1; --ink:#14232B; --muted:#5A6A71;
+  --benign:#1F7A76; --attack:#B23A3A; --comp:#C7741A; --soft:#E7F0EF; --warnbg:#FBEEDD;
+  --tintB:#DCEEEC; --tintA:#F6DCD8; --mid:#FFFFFF;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --serif:"IBM Plex Serif",Georgia,serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;--bg:#0E181D;--panel:#15232A;--line:#2A3B43;--ink:#E4ECEE;--muted:#98A9AF;
+  --benign:#4FB3AC;--attack:#E0706C;--comp:#E6A04C;--soft:#1B2E33;--warnbg:#2E2519;
+  --tintB:#16393A;--tintA:#40221F;--mid:#15232A;}}
+:root[data-theme="dark"]{
+  color-scheme:dark;--bg:#0E181D;--panel:#15232A;--line:#2A3B43;--ink:#E4ECEE;--muted:#98A9AF;
+  --benign:#4FB3AC;--attack:#E0706C;--comp:#E6A04C;--soft:#1B2E33;--warnbg:#2E2519;
+  --tintB:#16393A;--tintA:#40221F;--mid:#15232A;}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.45;padding-inline:20px;padding-block:22px 40px}
+.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px}
+h1{font-family:var(--serif);font-size:30px;line-height:1.15;margin:0;text-wrap:balance}
+.tag{font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--comp);background:var(--warnbg);padding:6px 10px;border-radius:6px}
+.sub{color:var(--muted);margin:6px 0 0;max-width:70ch}
+.main{display:grid;grid-template-columns:290px 1fr;gap:18px;align-items:start}
+@media (max-width:900px){.main{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.controls{display:flex;flex-direction:column;gap:18px}
+.group h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:600}
+.ctl{display:flex;flex-direction:column;gap:6px}
+.ctl label{display:flex;justify-content:space-between;font-weight:500;font-size:14px}
+.ctl output{font-family:var(--mono);font-weight:600;color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--comp)}
+#shift,#benign{accent-color:var(--benign)}
+.bits{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.bits button{font:600 13px var(--mono);padding:8px 0;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.bits button[aria-pressed="true"]{background:var(--comp);border-color:var(--comp);color:#fff}
+.btn{font:600 14px var(--sans);padding:10px 12px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--panel);cursor:pointer}
+.btn:focus-visible,.bits button:focus-visible,input:focus-visible{outline:2px solid var(--comp);outline-offset:2px}
+.note{font-size:12.5px;color:var(--muted);margin:0}
+.results{display:flex;flex-direction:column;gap:18px}
+.grid{display:grid;grid-template-columns:120px 1fr 1fr 110px;gap:8px;align-items:stretch}
+.grid .h{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;align-self:end;padding-bottom:2px}
+.rl{font-weight:600;font-size:14px;display:flex;flex-direction:column;justify-content:center}
+.rl small{font-weight:400;color:var(--muted);font-family:var(--mono);font-size:12px}
+.cell{border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.cell.same{background:var(--soft)}.cell.cross{background:var(--warnbg)}
+.v{font-family:var(--mono);font-size:28px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.cell.same .v{color:var(--benign)}.cell.cross .v{color:var(--attack)}
+.m{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.gapc{display:flex;flex-direction:column;justify-content:center;padding-left:6px}
+.gapc .v{font-size:22px;color:var(--ink)}
+@media (max-width:560px){.grid{grid-template-columns:78px 1fr 1fr}.gapc{grid-column:2 / 4;flex-direction:row;gap:8px;align-items:baseline}.grid .hg{display:none}.v{font-size:22px}}
+.verdict{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;border-top:1px solid var(--line);padding-top:14px}
+.dg{font-family:var(--mono);font-size:22px;font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.facts b{color:var(--ink);font-family:var(--mono);font-weight:600}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:560px){.plots{grid-template-columns:1fr}}
+.plot{display:flex;flex-direction:column;gap:6px}
+.plot .t{font-size:13.5px;font-weight:600;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.plot .t span{font-family:var(--mono);font-weight:500;color:var(--muted);font-size:12.5px}
+canvas{width:100%;aspect-ratio:7/5;max-width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.legend i.l{border-radius:0;height:3px;width:16px;vertical-align:3px}
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Compression Gap Prototype</h1>
+      <p class="sub">An intrusion detector is trained on one network, compressed, and tested on the network it was trained on and on an unseen one. Move the controls to see whether compression costs more on the unseen network.</p>
+    </div>
+    <div class="tag">Prototype · synthetic two-feature traffic · not project results</div>
+  </header>
+
+  <div class="main">
+    <aside class="panel controls" aria-label="Controls">
+      <div class="group">
+        <h2>Unseen network</h2>
+        <div class="ctl" style="margin-bottom:14px">
+          <label for="shift">Distribution shift <output id="shiftO">100%</output></label>
+          <input id="shift" type="range" min="0" max="100" value="100">
+        </div>
+        <div class="ctl">
+          <label for="benign">Benign share of traffic <output id="benignO">85%</output></label>
+          <input id="benign" type="range" min="40" max="95" value="85">
+        </div>
+      </div>
+      <div class="group">
+        <h2>Compression</h2>
+        <div class="ctl" style="margin-bottom:14px">
+          <label>Weight precision <output id="bitsO">int8</output></label>
+          <div class="bits" id="bits" role="group" aria-label="Weight precision">
+            <button data-b="32" aria-pressed="false">32</button><button data-b="8" aria-pressed="true">8</button><button data-b="6" aria-pressed="false">6</button><button data-b="4" aria-pressed="false">4</button><button data-b="3" aria-pressed="false">3</button><button data-b="2" aria-pressed="false">2</button>
+          </div>
+        </div>
+        <div class="ctl">
+          <label for="prune">Pruned weights <output id="pruneO">0%</output></label>
+          <input id="prune" type="range" min="0" max="95" step="5" value="0">
+        </div>
+      </div>
+      <div class="group" style="display:flex;flex-direction:column;gap:8px">
+        <button class="btn" id="retrain">Retrain on a new source sample</button>
+        <p class="note" id="trainNote">MLP (16, 8) · trained in your browser</p>
+      </div>
+      <p class="note">Rules kept from the project: the scaler is fit on the source only, compression is post-training, and the threshold stays at 0.5.</p>
+    </aside>
+
+    <section class="results">
+      <div class="panel">
+        <div class="grid" id="grid">
+          <div></div><div class="h">Same network</div><div class="h">Cross network</div><div class="h hg">Gap</div>
+          <div class="rl">Uncompressed<small>fp32</small></div>
+          <div class="cell same"><div class="v" id="f32s">–</div><div class="m" id="r32s"></div></div>
+          <div class="cell cross"><div class="v" id="f32c">–</div><div class="m" id="r32c"></div></div>
+          <div class="gapc"><div class="m">gap</div><div class="v" id="g32">–</div></div>
+          <div class="rl">Compressed<small id="compLab">int8</small></div>
+          <div class="cell same"><div class="v" id="fqs">–</div><div class="m" id="rqs"></div></div>
+          <div class="cell cross"><div class="v" id="fqc">–</div><div class="m" id="rqc"></div></div>
+          <div class="gapc"><div class="m">gap</div><div class="v" id="gq">–</div></div>
+        </div>
+        <div class="verdict" style="margin-top:14px">
+          <div><span class="m">Δgap = gap(compressed) − gap(fp32)&nbsp;&nbsp;</span><span class="dg" id="dgap">–</span></div>
+          <div id="verdict" style="font-weight:600"></div>
+        </div>
+        <div class="facts" style="margin-top:10px">
+          <span>Macro-F1 at threshold 0.5</span>
+          <span>Trivial baseline: same <b id="bls">–</b> · cross <b id="blc">–</b></span>
+          <span>Model size <b id="sz">–</b></span>
+          <span>Predictions changed on unseen network <b id="flip">–</b></span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="plots">
+          <div class="plot"><div class="t">Uncompressed · same network <span id="p0"></span></div><canvas id="c0" width="700" height="500"></canvas></div>
+          <div class="plot"><div class="t">Uncompressed · cross network <span id="p1"></span></div><canvas id="c1" width="700" height="500"></canvas></div>
+          <div class="plot"><div class="t">Compressed · same network <span id="p2"></span></div><canvas id="c2" width="700" height="500"></canvas></div>
+          <div class="plot"><div class="t">Compressed · cross network <span id="p3"></span></div><canvas id="c3" width="700" height="500"></canvas></div>
+        </div>
+        <div class="legend" style="margin-top:12px">
+          <span><i style="background:var(--benign)"></i>benign flow</span>
+          <span><i style="background:var(--attack)"></i>attack flow</span>
+          <span><i class="l" style="background:var(--ink)"></i>decision boundary</span>
+          <span><i class="l" style="background:var(--comp)"></i>fp32 boundary, visible only where compression moved it</span>
+          <span>x: log(bytes) · y: log(duration)</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const hex = h => { h = h.replace('#',''); return [parseInt(h.slice(0,2),16),parseInt(h.slice(2,4),16),parseInt(h.slice(4,6),16)]; };
+
+function mulberry(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+let seed = 7, rnd = mulberry(seed);
+const gauss = () => { let u=0,v=0; while(!u)u=rnd(); while(!v)v=rnd(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); };
+function sample(mu,[a,b,c],n,label,X,Y){const l11=Math.sqrt(a),l21=b/l11,l22=Math.sqrt(c-l21*l21);
+  for(let i=0;i<n;i++){const z1=gauss(),z2=gauss();X.push([mu[0]+l11*z1,mu[1]+l21*z1+l22*z2]);Y.push(label);}}
+function network(n,benignFrac,bMu,aMu,bCov,aCov){const X=[],Y=[];const nb=Math.round(n*benignFrac);
+  sample(bMu,bCov,nb,0,X,Y);sample(aMu,aCov,n-nb,1,X,Y);return {X,Y};}
+
+// ---------- data ----------
+let src, tr, te, tgt, mean, sd;
+function makeSource(){ rnd = mulberry(seed);
+  src = network(4000,0.40,[2.0,1.0],[4.0,3.0],[0.6,0.2,0.6],[0.7,-0.2,0.5]);
+  const idx = src.X.map((_,i)=>i); for(let i=idx.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[idx[i],idx[j]]=[idx[j],idx[i]];}
+  const cut = Math.round(idx.length*0.7);
+  tr = {X:idx.slice(0,cut).map(i=>src.X[i]),Y:idx.slice(0,cut).map(i=>src.Y[i])};
+  te = {X:idx.slice(cut).map(i=>src.X[i]),Y:idx.slice(cut).map(i=>src.Y[i])};
+  mean=[0,0]; sd=[0,0];
+  for(const x of tr.X){mean[0]+=x[0];mean[1]+=x[1];} mean=mean.map(m=>m/tr.X.length);
+  for(const x of tr.X){sd[0]+=(x[0]-mean[0])**2;sd[1]+=(x[1]-mean[1])**2;} sd=sd.map(s=>Math.sqrt(s/tr.X.length));
+}
+function makeTarget(){ const s=+$('shift').value/100, bf=+$('benign').value/100; const r=mulberry(seed*31+3); const keep=rnd; rnd=r;
+  tgt = network(4000,bf,[2.0+1.0*s,1.0+0.2*s],[4.0+0.2*s,3.0-0.9*s],[0.6+0.2*s,0.2+0.1*s,0.6+0.1*s],[0.7-0.2*s,-0.2+0.2*s,0.5+0.1*s]);
+  rnd = keep; }
+
+// ---------- model ----------
+const SIZES=[2,16,8,1];
+function initParams(){const P=[];for(let l=0;l<3;l++){const n=SIZES[l],m=SIZES[l+1],W=new Float64Array(n*m),b=new Float64Array(m);const s=Math.sqrt(2/n);
+  for(let i=0;i<W.length;i++)W[i]=gauss()*s;P.push({W,b});}return P;}
+function fwd(P,x0,x1){ let a=[(x0-mean[0])/sd[0],(x1-mean[1])/sd[1]];
+  for(let l=0;l<3;l++){const {W,b}=P[l],n=SIZES[l],m=SIZES[l+1],z=new Array(m);
+    for(let j=0;j<m;j++){let s=b[j];for(let i=0;i<n;i++)s+=a[i]*W[i*m+j];z[j]=l<2?(s>0?s:0):s;} a=z;}
+  return 1/(1+Math.exp(-a[0])); }
+function train(){ rnd=mulberry(seed*7+1); const P=initParams();
+  const M=P.map(p=>({W:new Float64Array(p.W.length),b:new Float64Array(p.b.length)})), V=P.map(p=>({W:new Float64Array(p.W.length),b:new Float64Array(p.b.length)}));
+  const lr=0.01,b1=0.9,b2=0.999,eps=1e-8; let t=0; const N=tr.X.length, idx=[...Array(N).keys()], B=64;
+  const Xn=tr.X.map(x=>[(x[0]-mean[0])/sd[0],(x[1]-mean[1])/sd[1]]);
+  for(let ep=0;ep<40;ep++){ for(let i=N-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[idx[i],idx[j]]=[idx[j],idx[i]];}
+    for(let s0=0;s0<N;s0+=B){ const G=P.map(p=>({W:new Float64Array(p.W.length),b:new Float64Array(p.b.length)})); const bs=Math.min(B,N-s0);
+      for(let k=s0;k<s0+bs;k++){ const x=Xn[idx[k]],y=tr.Y[idx[k]]; const acts=[x],pre=[];
+        let a=x; for(let l=0;l<3;l++){const {W,b}=P[l],n=SIZES[l],m=SIZES[l+1],z=new Array(m),o=new Array(m);
+          for(let j=0;j<m;j++){let s=b[j];for(let i=0;i<n;i++)s+=a[i]*W[i*m+j];z[j]=s;o[j]=l<2?(s>0?s:0):s;} pre.push(z);acts.push(o);a=o;}
+        let d=[1/(1+Math.exp(-a[0]))-y];
+        for(let l=2;l>=0;l--){const {W}=P[l],n=SIZES[l],m=SIZES[l+1],ai=acts[l],nd=new Array(n).fill(0);
+          for(let j=0;j<m;j++){G[l].b[j]+=d[j];for(let i=0;i<n;i++){G[l].W[i*m+j]+=ai[i]*d[j];nd[i]+=W[i*m+j]*d[j];}}
+          if(l>0){for(let i=0;i<n;i++)nd[i]*=pre[l-1][i]>0?1:0;} d=nd;}
+      }
+      t++; for(let l=0;l<3;l++)for(const key of ['W','b']){const p=P[l][key],g=G[l][key],mm=M[l][key],vv=V[l][key];
+        for(let i=0;i<p.length;i++){const gi=g[i]/bs;mm[i]=b1*mm[i]+(1-b1)*gi;vv[i]=b2*vv[i]+(1-b2)*gi*gi;
+          p[i]-=lr*(mm[i]/(1-b1**t))/(Math.sqrt(vv[i]/(1-b2**t))+eps);}}
+    }}
+  return P; }
+
+function compress(P,bits,prunePct){
+  const all=[];P.forEach(p=>p.W.forEach(w=>all.push(Math.abs(w)))); all.sort((a,b)=>a-b);
+  const thr = prunePct>0 ? all[Math.min(all.length-1,Math.floor(all.length*prunePct/100))] : -1;
+  const q=(arr,isW)=>{const out=Float64Array.from(arr,v=>(isW&&Math.abs(v)<thr)?0:v); if(bits>=32)return out;
+    const L=2**(bits-1)-1, mx=out.reduce((m,v)=>Math.max(m,Math.abs(v)),0)||1, s=mx/L;
+    return out.map(v=>Math.max(-L,Math.min(L,Math.round(v/s)))*s);};
+  return P.map(p=>({W:q(p.W,true),b:q(p.b,false)}));
+}
+
+// ---------- metrics ----------
+function macroF1(Y,pred){let tp=0,fp=0,fn=0,tn=0;for(let i=0;i<Y.length;i++){if(pred[i]){Y[i]?tp++:fp++;}else{Y[i]?fn++:tn++;}}
+  const f=(a,b,c)=>a?2*a/(2*a+b+c):0; return (f(tp,fp,fn)+f(tn,fn,fp))/2;}
+function auc(Y,p){const o=p.map((v,i)=>[v,Y[i]]).sort((a,b)=>a[0]-b[0]);let r=0,np=0,nn=0,i=0,rank=1;
+  while(i<o.length){let j=i;while(j<o.length&&o[j][0]===o[i][0])j++;const avg=(rank+rank+(j-i)-1)/2;
+    for(let k=i;k<j;k++){if(o[k][1]){r+=avg;np++;}else nn++;} rank+=j-i;i=j;}
+  return np&&nn?(r-np*(np+1)/2)/(np*nn):0.5;}
+const baseline = Y => Math.max(macroF1(Y,Y.map(()=>1)),macroF1(Y,Y.map(()=>0)));
+function evalSet(P,D){const p=D.X.map(x=>fwd(P,x[0],x[1]));return {p,f1:macroF1(D.Y,p.map(v=>v>=0.5?1:0)),roc:auc(D.Y,p)};}
+
+// ---------- drawing ----------
+const XR=[-0.5,6.5], YR=[-1.5,5.0], GN=140;
+function gridP(P){const g=new Float32Array(GN*GN);for(let r=0;r<GN;r++){const y=YR[1]-(r+.5)/GN*(YR[1]-YR[0]);
+  for(let c=0;c<GN;c++){const x=XR[0]+(c+.5)/GN*(XR[1]-XR[0]);g[r*GN+c]=fwd(P,x,y);}}return g;}
+function draw(cv,g,g32,D,showRef){
+  const ctx=cv.getContext('2d'),W=cv.width,H=cv.height; const off=document.createElement('canvas');off.width=GN;off.height=GN;
+  const octx=off.getContext('2d'),img=octx.createImageData(GN,GN);const tb=hex(css('--tintB')),ta=hex(css('--tintA')),mid=hex(css('--mid'));
+  for(let i=0;i<GN*GN;i++){const p=g[i];let c;if(p<0.5){const t=p/0.5;c=tb.map((v,k)=>v+(mid[k]-v)*t*t);}else{const t=(p-0.5)/0.5;c=mid.map((v,k)=>v+(ta[k]-v)*Math.sqrt(t));}
+    img.data[i*4]=c[0];img.data[i*4+1]=c[1];img.data[i*4+2]=c[2];img.data[i*4+3]=255;}
+  octx.putImageData(img,0,0); ctx.imageSmoothingEnabled=true; ctx.drawImage(off,0,0,W,H);
+  const cw=W/GN,ch=H/GN;
+  const edge=(G,color,w)=>{ctx.fillStyle=color;for(let r=0;r<GN-1;r++)for(let c=0;c<GN-1;c++){const a=G[r*GN+c]>=.5;
+    if(a!==(G[r*GN+c+1]>=.5)||a!==(G[(r+1)*GN+c]>=.5))ctx.fillRect((c+.5)*cw-w/2,(r+.5)*ch-w/2,w,w);}};
+  if(showRef)edge(g32,css('--comp'),6);
+  const cB=css('--benign'),cA=css('--attack'); ctx.globalAlpha=.7;
+  const n=D.X.length, step=Math.max(1,Math.floor(n/420));
+  for(let i=0;i<n;i+=step){const [x,y]=D.X[i];const px=(x-XR[0])/(XR[1]-XR[0])*W,py=(YR[1]-y)/(YR[1]-YR[0])*H;
+    ctx.fillStyle=D.Y[i]?cA:cB;ctx.beginPath();ctx.arc(px,py,3.2,0,6.283);ctx.fill();}
+  ctx.globalAlpha=1; edge(g,css('--ink'),4.5);
+}
+
+// ---------- state & render ----------
+let P32, g32cache, bits=8;
+const f3=v=>v.toFixed(3);
+function render(){
+  const pr=+$('prune').value; const PQ=compress(P32,bits,pr);
+  const s32=evalSet(P32,te), c32=evalSet(P32,tgt), sq=evalSet(PQ,te), cq=evalSet(PQ,tgt);
+  const g32=s32.f1-c32.f1, gq=sq.f1-cq.f1, dg=gq-g32;
+  $('f32s').textContent=f3(s32.f1);$('f32c').textContent=f3(c32.f1);$('fqs').textContent=f3(sq.f1);$('fqc').textContent=f3(cq.f1);
+  $('r32s').textContent='ROC-AUC '+f3(s32.roc);$('r32c').textContent='ROC-AUC '+f3(c32.roc);$('rqs').textContent='ROC-AUC '+f3(sq.roc);$('rqc').textContent='ROC-AUC '+f3(cq.roc);
+  $('g32').textContent=f3(g32);$('gq').textContent=f3(gq);
+  const dgE=$('dgap'); dgE.textContent=(dg>=0?'+':'−')+Math.abs(dg).toFixed(4);
+  const v=$('verdict');
+  if(Math.abs(dg)<0.005){v.textContent='No meaningful change: compression costs the same on both networks.';dgE.style.color=css('--muted');}
+  else if(dg>0){v.textContent='Compression widened the gap: it costs more on the unseen network.';dgE.style.color=css('--attack');}
+  else{v.textContent='Compression narrowed the gap: it costs more on the training network.';dgE.style.color=css('--benign');}
+  $('bls').textContent=f3(baseline(te.Y));$('blc').textContent=f3(baseline(tgt.Y));
+  const nParams=P32.reduce((s,p)=>s+p.W.length+p.b.length,0), nW=P32.reduce((s,p)=>s+p.W.length,0);
+  const kept=nW-Math.round(nW*pr/100)+(nParams-nW); const bytes=bits>=32?kept*4:Math.ceil(kept*bits/8)+6*4;
+  $('sz').textContent=`${nParams*4} B → ${bytes} B`;
+  let ch=0;for(let i=0;i<c32.p.length;i++)if((c32.p[i]>=.5)!==(cq.p[i]>=.5))ch++; $('flip').textContent=(ch/c32.p.length*100).toFixed(2)+'%';
+  const lab=(bits>=32?'fp32':'int'+bits)+(pr?` · ${pr}% pruned`:''); $('compLab').textContent=lab; $('bitsO').textContent=bits>=32?'fp32 (off)':'int'+bits;
+  $('p0').textContent='F1 '+f3(s32.f1);$('p1').textContent='F1 '+f3(c32.f1);$('p2').textContent='F1 '+f3(sq.f1);$('p3').textContent='F1 '+f3(cq.f1);
+  const gq_=gridP(PQ);
+  draw($('c0'),g32cache,null,te,false);draw($('c1'),g32cache,null,tgt,false);draw($('c2'),gq_,g32cache,te,true);draw($('c3'),gq_,g32cache,tgt,true);
+}
+function retrain(){ const t0=performance.now(); makeSource(); makeTarget(); P32=train(); g32cache=gridP(P32);
+  $('trainNote').textContent=`MLP (16, 8) · trained in your browser in ${Math.round(performance.now()-t0)} ms · sample #${seed-6}`; render(); }
+
+$('shift').addEventListener('input',()=>{$('shiftO').textContent=$('shift').value+'%';makeTarget();render();});
+$('benign').addEventListener('input',()=>{$('benignO').textContent=$('benign').value+'%';makeTarget();render();});
+$('prune').addEventListener('input',()=>{$('pruneO').textContent=$('prune').value+'%';render();});
+$('bits').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;bits=+b.dataset.b;
+  [...$('bits').children].forEach(x=>x.setAttribute('aria-pressed',x===b));render();});
+$('retrain').addEventListener('click',()=>{seed++;retrain();});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',render);
+new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+retrain();
+})();
+</script>
+
+</body></html>

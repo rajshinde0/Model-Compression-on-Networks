@@ -1,0 +1,57 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793804575.379047    6516 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793804579.620544    6516 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+====================================================================================================
+PHASE 3 — CROSS-EVALUATION OF THE COMPRESSED ZOO
+====================================================================================================
+variants in accounting: 783
+accuracy-relevant (excluding ['ptq_int8_io']): 723
+evaluations to run: 1687
+data version: v2.1-2026-09-06
+
+metric policy: fixed-0.5 macro-F1 + ROC-AUC on BOTH sides; source-calibrated-threshold macro-F1 CROSS-NETWORK ONLY (see module docstring note 3)
+
+  25/723 variants · 65 records · 0 skipped · [11s]
+  50/723 variants · 120 records · 0 skipped · [21s]
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+I0000 00:00:1793804613.271389    6516 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\optimizers\__init__.py:317: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+  75/723 variants · 183 records · 0 skipped · [38s]
+  100/723 variants · 258 records · 0 skipped · [61s]
+  125/723 variants · 333 records · 0 skipped · [84s]
+  150/723 variants · 408 records · 0 skipped · [107s]
+  175/723 variants · 481 records · 0 skipped · [129s]
+  200/723 variants · 531 records · 0 skipped · [141s]
+  225/723 variants · 581 records · 0 skipped · [152s]
+  250/723 variants · 631 records · 0 skipped · [164s]
+  275/723 variants · 681 records · 0 skipped · [176s]
+  300/723 variants · 731 records · 0 skipped · [188s]
+  325/723 variants · 781 records · 0 skipped · [201s]
+  350/723 variants · 831 records · 0 skipped · [213s]
+  375/723 variants · 881 records · 0 skipped · [226s]
+  400/723 variants · 938 records · 0 skipped · [239s]
+  425/723 variants · 1013 records · 0 skipped · [256s]
+  450/723 variants · 1088 records · 0 skipped · [272s]
+  475/723 variants · 1163 records · 0 skipped · [289s]
+  500/723 variants · 1238 records · 0 skipped · [305s]
+  525/723 variants · 1291 records · 0 skipped · [315s]
+  550/723 variants · 1341 records · 0 skipped · [324s]
+  575/723 variants · 1391 records · 0 skipped · [332s]
+  600/723 variants · 1441 records · 0 skipped · [341s]
+  625/723 variants · 1491 records · 0 skipped · [350s]
+  650/723 variants · 1541 records · 0 skipped · [359s]
+  675/723 variants · 1591 records · 0 skipped · [368s]
+  700/723 variants · 1641 records · 0 skipped · [378s]
+  723/723 variants · 1687 records · 0 skipped · [386s]
+
+wrote results_phase3_records.json — 1687 records, 0 skipped [386s]
+
+NEXT: python phase3_analyse.py

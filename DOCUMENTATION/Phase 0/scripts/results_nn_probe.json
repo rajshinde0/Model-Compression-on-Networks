@@ -1,0 +1,532 @@
+[
+ {
+  "source": "TON_IoT",
+  "target": "Bot-IoT",
+  "nn_f1": 0.2807,
+  "nn_std": 0.0101,
+  "nn_roc": 0.6083,
+  "baseline": 0.5,
+  "margin": -0.2192,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "IoT-23",
+  "nn_f1": 0.3101,
+  "nn_std": 0.0819,
+  "nn_roc": 0.5538,
+  "baseline": 0.469,
+  "margin": -0.1588,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "UNSW-NB15",
+  "nn_f1": 0.308,
+  "nn_std": 0.022,
+  "nn_roc": 0.2393,
+  "baseline": 0.3899,
+  "margin": -0.0819,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-ToN-IoT",
+  "verdict": "n/a"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-BoT-IoT",
+  "nn_f1": 0.0074,
+  "nn_std": 0.0008,
+  "nn_roc": 0.3268,
+  "baseline": 0.4991,
+  "margin": -0.4918,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-UNSW",
+  "nn_f1": 0.3524,
+  "nn_std": 0.0631,
+  "nn_roc": 0.3493,
+  "baseline": 0.4898,
+  "margin": -0.1374,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "TON_IoT",
+  "target": "NF-CIC2018",
+  "nn_f1": 0.4388,
+  "nn_std": 0.034,
+  "nn_roc": 0.323,
+  "baseline": 0.4681,
+  "margin": -0.0294,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "TON_IoT",
+  "nn_f1": 0.595,
+  "nn_std": 0.0018,
+  "nn_roc": 0.5326,
+  "baseline": 0.4649,
+  "margin": 0.1301,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "IoT-23",
+  "nn_f1": 0.5142,
+  "nn_std": 0.0001,
+  "nn_roc": 0.76,
+  "baseline": 0.469,
+  "margin": 0.0452,
+  "verdict": "PASS"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "UNSW-NB15",
+  "nn_f1": 0.3283,
+  "nn_std": 0.006,
+  "nn_roc": 0.4045,
+  "baseline": 0.3899,
+  "margin": -0.0616,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "NF-ToN-IoT",
+  "nn_f1": 0.3652,
+  "nn_std": 0.0005,
+  "nn_roc": 0.2557,
+  "baseline": 0.3903,
+  "margin": -0.0251,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "NF-BoT-IoT",
+  "verdict": "n/a"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "NF-UNSW",
+  "nn_f1": 0.2733,
+  "nn_std": 0.008,
+  "nn_roc": 0.5667,
+  "baseline": 0.4898,
+  "margin": -0.2165,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "Bot-IoT",
+  "target": "NF-CIC2018",
+  "nn_f1": 0.3427,
+  "nn_std": 0.0004,
+  "nn_roc": 0.1536,
+  "baseline": 0.4681,
+  "margin": -0.1255,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "IoT-23",
+  "target": "TON_IoT",
+  "nn_f1": 0.168,
+  "nn_std": 0.0123,
+  "nn_roc": 0.8163,
+  "baseline": 0.4649,
+  "margin": -0.2969,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "IoT-23",
+  "target": "Bot-IoT",
+  "nn_f1": 0.1858,
+  "nn_std": 0.0271,
+  "nn_roc": 0.4499,
+  "baseline": 0.5,
+  "margin": -0.3142,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "IoT-23",
+  "target": "UNSW-NB15",
+  "nn_f1": 0.3755,
+  "nn_std": 0.0421,
+  "nn_roc": 0.423,
+  "baseline": 0.3899,
+  "margin": -0.0144,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "IoT-23",
+  "target": "NF-ToN-IoT",
+  "nn_f1": 0.269,
+  "nn_std": 0.0046,
+  "nn_roc": 0.444,
+  "baseline": 0.3903,
+  "margin": -0.1212,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "IoT-23",
+  "target": "NF-BoT-IoT",
+  "nn_f1": 0.0035,
+  "nn_std": 0.0,
+  "nn_roc": 0.4281,
+  "baseline": 0.4991,
+  "margin": -0.4956,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "IoT-23",
+  "target": "NF-UNSW",
+  "nn_f1": 0.3668,
+  "nn_std": 0.0606,
+  "nn_roc": 0.371,
+  "baseline": 0.4898,
+  "margin": -0.123,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "IoT-23",
+  "target": "NF-CIC2018",
+  "nn_f1": 0.4699,
+  "nn_std": 0.0099,
+  "nn_roc": 0.1321,
+  "baseline": 0.4681,
+  "margin": 0.0017,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "TON_IoT",
+  "nn_f1": 0.4426,
+  "nn_std": 0.2036,
+  "nn_roc": 0.53,
+  "baseline": 0.4649,
+  "margin": -0.0223,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "Bot-IoT",
+  "nn_f1": 0.3637,
+  "nn_std": 0.0093,
+  "nn_roc": 0.3282,
+  "baseline": 0.5,
+  "margin": -0.1362,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "IoT-23",
+  "nn_f1": 0.3894,
+  "nn_std": 0.2278,
+  "nn_roc": 0.5458,
+  "baseline": 0.469,
+  "margin": -0.0796,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-ToN-IoT",
+  "nn_f1": 0.4563,
+  "nn_std": 0.0186,
+  "nn_roc": 0.5575,
+  "baseline": 0.3903,
+  "margin": 0.0661,
+  "verdict": "PASS"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-BoT-IoT",
+  "nn_f1": 0.2413,
+  "nn_std": 0.1394,
+  "nn_roc": 0.368,
+  "baseline": 0.4991,
+  "margin": -0.2578,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-UNSW",
+  "verdict": "n/a"
+ },
+ {
+  "source": "UNSW-NB15",
+  "target": "NF-CIC2018",
+  "nn_f1": 0.4023,
+  "nn_std": 0.0654,
+  "nn_roc": 0.531,
+  "baseline": 0.4681,
+  "margin": -0.0658,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "TON_IoT",
+  "verdict": "n/a"
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "Bot-IoT",
+  "nn_f1": 0.0741,
+  "nn_std": 0.0719,
+  "nn_roc": 0.6077,
+  "baseline": 0.5,
+  "margin": -0.4259,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "IoT-23",
+  "nn_f1": 0.106,
+  "nn_std": 0.001,
+  "nn_roc": 0.4411,
+  "baseline": 0.469,
+  "margin": -0.363,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "UNSW-NB15",
+  "nn_f1": 0.3351,
+  "nn_std": 0.0337,
+  "nn_roc": 0.3655,
+  "baseline": 0.3899,
+  "margin": -0.0548,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "NF-BoT-IoT",
+  "nn_f1": 0.008,
+  "nn_std": 0.0019,
+  "nn_roc": 0.5612,
+  "baseline": 0.4991,
+  "margin": -0.4911,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "NF-UNSW",
+  "nn_f1": 0.5038,
+  "nn_std": 0.049,
+  "nn_roc": 0.4913,
+  "baseline": 0.4898,
+  "margin": 0.014,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-ToN-IoT",
+  "target": "NF-CIC2018",
+  "nn_f1": 0.6463,
+  "nn_std": 0.0237,
+  "nn_roc": 0.8066,
+  "baseline": 0.4681,
+  "margin": 0.1782,
+  "verdict": "PASS"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "TON_IoT",
+  "nn_f1": 0.1466,
+  "nn_std": 0.0075,
+  "nn_roc": 0.4028,
+  "baseline": 0.4649,
+  "margin": -0.3183,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "Bot-IoT",
+  "verdict": "n/a"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "IoT-23",
+  "nn_f1": 0.1175,
+  "nn_std": 0.0417,
+  "nn_roc": 0.3546,
+  "baseline": 0.469,
+  "margin": -0.3514,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "UNSW-NB15",
+  "nn_f1": 0.3972,
+  "nn_std": 0.0726,
+  "nn_roc": 0.5397,
+  "baseline": 0.3899,
+  "margin": 0.0073,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "NF-ToN-IoT",
+  "nn_f1": 0.545,
+  "nn_std": 0.0123,
+  "nn_roc": 0.6307,
+  "baseline": 0.3903,
+  "margin": 0.1547,
+  "verdict": "PASS"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "NF-UNSW",
+  "nn_f1": 0.5917,
+  "nn_std": 0.0786,
+  "nn_roc": 0.7233,
+  "baseline": 0.4898,
+  "margin": 0.1019,
+  "verdict": "PASS"
+ },
+ {
+  "source": "NF-BoT-IoT",
+  "target": "NF-CIC2018",
+  "nn_f1": 0.5534,
+  "nn_std": 0.0073,
+  "nn_roc": 0.7689,
+  "baseline": 0.4681,
+  "margin": 0.0852,
+  "verdict": "PASS"
+ },
+ {
+  "source": "NF-UNSW",
+  "target": "TON_IoT",
+  "nn_f1": 0.4367,
+  "nn_std": 0.0054,
+  "nn_roc": 0.5635,
+  "baseline": 0.4649,
+  "margin": -0.0282,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "NF-UNSW",
+  "target": "Bot-IoT",
+  "nn_f1": 0.3591,
+  "nn_std": 0.0051,
+  "nn_roc": 0.4977,
+  "baseline": 0.5,
+  "margin": -0.1408,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-UNSW",
+  "target": "IoT-23",
+  "nn_f1": 0.4864,
+  "nn_std": 0.0137,
+  "nn_roc": 0.3819,
+  "baseline": 0.469,
+  "margin": 0.0175,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-UNSW",
+  "target": "UNSW-NB15",
+  "verdict": "n/a"
+ },
+ {
+  "source": "NF-UNSW",
+  "target": "NF-ToN-IoT",
+  "nn_f1": 0.4087,
+  "nn_std": 0.0677,
+  "nn_roc": 0.4326,
+  "baseline": 0.3903,
+  "margin": 0.0184,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-UNSW",
+  "target": "NF-BoT-IoT",
+  "nn_f1": 0.2597,
+  "nn_std": 0.1242,
+  "nn_roc": 0.343,
+  "baseline": 0.4991,
+  "margin": -0.2394,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-UNSW",
+  "target": "NF-CIC2018",
+  "nn_f1": 0.3299,
+  "nn_std": 0.0927,
+  "nn_roc": 0.2913,
+  "baseline": 0.4681,
+  "margin": -0.1382,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-CIC2018",
+  "target": "TON_IoT",
+  "nn_f1": 0.427,
+  "nn_std": 0.2056,
+  "nn_roc": 0.5106,
+  "baseline": 0.4649,
+  "margin": -0.0379,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "NF-CIC2018",
+  "target": "Bot-IoT",
+  "nn_f1": 0.0006,
+  "nn_std": 0.0003,
+  "nn_roc": 0.3768,
+  "baseline": 0.5,
+  "margin": -0.4993,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-CIC2018",
+  "target": "IoT-23",
+  "nn_f1": 0.4809,
+  "nn_std": 0.2928,
+  "nn_roc": 0.5657,
+  "baseline": 0.469,
+  "margin": 0.0119,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "NF-CIC2018",
+  "target": "UNSW-NB15",
+  "nn_f1": 0.2689,
+  "nn_std": 0.0012,
+  "nn_roc": 0.5134,
+  "baseline": 0.3899,
+  "margin": -0.121,
+  "verdict": "FAIL"
+ },
+ {
+  "source": "NF-CIC2018",
+  "target": "NF-ToN-IoT",
+  "nn_f1": 0.3677,
+  "nn_std": 0.0628,
+  "nn_roc": 0.4743,
+  "baseline": 0.3903,
+  "margin": -0.0226,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-CIC2018",
+  "target": "NF-BoT-IoT",
+  "nn_f1": 0.004,
+  "nn_std": 0.0013,
+  "nn_roc": 0.126,
+  "baseline": 0.4991,
+  "margin": -0.4951,
+  "verdict": "INVERTED"
+ },
+ {
+  "source": "NF-CIC2018",
+  "target": "NF-UNSW",
+  "nn_f1": 0.5006,
+  "nn_std": 0.0109,
+  "nn_roc": 0.5195,
+  "baseline": 0.4898,
+  "margin": 0.0108,
+  "verdict": "FAIL"
+ }
+]

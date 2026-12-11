@@ -1,0 +1,1175 @@
+{
+ "a": {
+  "machine": "win32",
+  "python": "3.12.10",
+  "sklearn": "1.9.0",
+  "numpy": "2.5.2",
+  "joblib": "1.6.0"
+ },
+ "b": {
+  "machine": "linux",
+  "python": "3.13.5",
+  "sklearn": "1.9.0",
+  "numpy": "2.5.3",
+  "joblib": "1.6.0"
+ },
+ "criterion": "elementwise agreement < 1e-09 AND zero 0.5-threshold flips. Bit-identity is deliberately NOT the criterion: a float64 matvec reorders between ARM and x86, so LogisticRegression differs in the last bits by construction.",
+ "tolerance_elementwise": 1e-09,
+ "n_cases": 126,
+ "n_bit_identical": 93,
+ "n_missing": 0,
+ "worst_abs_elem_diff": 5.551115123125783e-16,
+ "total_threshold_flips": 0,
+ "by_family": {
+  "decision_tree": {
+   "n": 90,
+   "bit_identical": 90,
+   "worst_elem": 0.0,
+   "flips": 0
+  },
+  "logistic_regression": {
+   "n": 36,
+   "bit_identical": 3,
+   "worst_elem": 5.551115123125783e-16,
+   "flips": 0
+  }
+ },
+ "per_case": [
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-20",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-20",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-40",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-40",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-60",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-60",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-80",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__ccp-80",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-0__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-1__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_Bot-IoT_s7-11-2__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-0__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-1__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-BoT-IoT_s7-11-2__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-0__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-1__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__fp32",
+   "kind": "same",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "decision_tree_default_NF-ToN-IoT_s7-11-2__fp32",
+   "kind": "cross",
+   "family": "decision_tree",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-0__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 5.551115123125783e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-0__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-1__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 5.551115123125783e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-1__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-2__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 5.551115123125783e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-2__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": true,
+   "max_abs_elem_diff": 0.0,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-0__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-0__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-1__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-1__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-2__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-2__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-0__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-0__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-1__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-1__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-2__fp32",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-2__fp32",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-0__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 5.551115123125783e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-0__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 8.131516293641283e-19,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-1__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 5.551115123125783e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-1__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 8.131516293641283e-19,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-2__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 5.551115123125783e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_Bot-IoT_s7-11-2__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 8.131516293641283e-19,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-0__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-0__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-1__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-1__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-2__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-BoT-IoT_s7-11-2__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-0__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-0__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-1__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-1__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-2__wq-int8",
+   "kind": "same",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  },
+  {
+   "variant_id": "logistic_regression_default_NF-ToN-IoT_s7-11-2__wq-int8",
+   "kind": "cross",
+   "family": "logistic_regression",
+   "bit_identical": false,
+   "max_abs_elem_diff": 2.220446049250313e-16,
+   "threshold_flips": 0,
+   "n": 512
+  }
+ ],
+ "n_rows_per_case": 512,
+ "verdict": "EQUIVALENT \u2014 differences are FP64 round-off from ARM-vs-x86 arithmetic ordering; no prediction changes side of the 0.5 threshold, so no metric at reported precision can differ. Pass 2 measures the same models Phase 3 evaluated."
+}

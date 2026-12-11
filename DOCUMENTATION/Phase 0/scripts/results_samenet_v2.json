@@ -1,0 +1,82 @@
+[
+ {
+  "dataset": "TON_IoT",
+  "rf_f1": 0.9805,
+  "rf_roc": 0.9995,
+  "nn_f1": 0.8747,
+  "nn_std": 0.0435,
+  "nn_roc": 0.9941,
+  "baseline": 0.4897,
+  "rf_minus_nn": 0.1058
+ },
+ {
+  "dataset": "Bot-IoT",
+  "rf_f1": 0.8773,
+  "rf_roc": 1.0,
+  "nn_f1": 0.7712,
+  "nn_std": 0.0017,
+  "nn_roc": 1.0,
+  "baseline": 0.4998,
+  "rf_minus_nn": 0.106
+ },
+ {
+  "dataset": "IoT-23",
+  "rf_f1": 0.9375,
+  "rf_roc": 0.9826,
+  "nn_f1": 0.9292,
+  "nn_std": 0.0008,
+  "nn_roc": 0.9731,
+  "baseline": 0.4153,
+  "rf_minus_nn": 0.0082
+ },
+ {
+  "dataset": "UNSW-NB15",
+  "rf_f1": 0.8894,
+  "rf_roc": 0.968,
+  "nn_f1": 0.8508,
+  "nn_std": 0.0012,
+  "nn_roc": 0.943,
+  "baseline": 0.3536,
+  "rf_minus_nn": 0.0386
+ },
+ {
+  "dataset": "NF-ToN-IoT",
+  "rf_f1": 0.9071,
+  "rf_roc": 0.9804,
+  "nn_f1": 0.8565,
+  "nn_std": 0.0081,
+  "nn_roc": 0.9564,
+  "baseline": 0.4415,
+  "rf_minus_nn": 0.0506
+ },
+ {
+  "dataset": "NF-BoT-IoT",
+  "rf_f1": 0.9444,
+  "rf_roc": 0.996,
+  "nn_f1": 0.9292,
+  "nn_std": 0.0028,
+  "nn_roc": 0.996,
+  "baseline": 0.4844,
+  "rf_minus_nn": 0.0152
+ },
+ {
+  "dataset": "NF-UNSW",
+  "rf_f1": 0.9071,
+  "rf_roc": 0.9716,
+  "nn_f1": 0.8695,
+  "nn_std": 0.007,
+  "nn_roc": 0.9535,
+  "baseline": 0.3973,
+  "rf_minus_nn": 0.0376
+ },
+ {
+  "dataset": "NF-CIC2018",
+  "rf_f1": 0.9831,
+  "rf_roc": 0.9932,
+  "nn_f1": 0.9717,
+  "nn_std": 0.0003,
+  "nn_roc": 0.9914,
+  "baseline": 0.4241,
+  "rf_minus_nn": 0.0114
+ }
+]

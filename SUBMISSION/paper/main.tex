@@ -1,0 +1,754 @@
+%% =====================================================================
+%%  Impact of Model Compression on Cross-Network Generalization
+%%  in IoT Intrusion Detection Systems
+%%
+%%  DRAFT v1 -- 6 November 2026
+%%
+%%  BEFORE SUBMITTING, READ THIS:
+%%
+%%  1. The IEEE template you added (IEEE_Conference_Template__13_ (1).pdf) is 0 bytes --
+%%     the copy did not complete. This file uses the standard IEEEtran conference class.
+%%     If your course template differs (author block, section numbering, required
+%%     headings), re-add it and the preamble can be swapped without touching the body.
+%%
+%%  2. EVERY NUMBER IN THIS FILE IS MACHINE-CHECKED.
+%%     Run:  python "../../DOCUMENTATION/Phase 5/scripts/verify_paper.py"
+%%     It recomputes each figure from the results_*.json that owns it. Two of the
+%%     project's logged errors were hand-typed figures in prose -- do not add a number
+%%     by hand without adding a check for it.
+%%
+%%  3. CITATIONS MARKED  % VERIFY  NEED THEIR DETAILS CONFIRMED before submission.
+%%     The claims are right; the volume/page/year fields are from memory and must be
+%%     checked against the actual papers.
+%%
+%%  4. The author block is a placeholder. CLAUDE.md states the project is yours alone;
+%%     fill in your own details and your guide's if the course requires it.
+%% =====================================================================
+
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[table]{xcolor}
+\usepackage{balance}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\begin{document}
+
+\title{Impact of Model Compression on Cross-Network\\Generalization in IoT Intrusion Detection}
+
+\author{\IEEEauthorblockN{Rajwardhan Shinde}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{Vishwakarma Institute of Technology}\\
+Pune, India \\
+rajwardhanshindeworks@gmail.com}
+}
+
+\maketitle
+
+% =====================================================================
+\begin{abstract}
+Intrusion detectors deployed on IoT edge hardware are routinely compressed to fit
+their target device. If compression degrades a model unevenly---harming it more on
+traffic unlike its training data than on traffic resembling it---then a model that
+validates well will fail silently once deployed on an unfamiliar network. We test
+this directly. Screening eight public IoT intrusion-detection datasets across 50
+source--target directions, we find \textbf{no pair that transfers in both
+directions}, which constrains the study to four single-direction transfers drawn
+from three source datasets. Across these we train three model families, generate
+\textbf{783 compressed variants} spanning post-training int8 quantization,
+quantization-aware training, magnitude pruning and decision-tree cost-complexity
+pruning, and evaluate every variant on three axes: cross-network accuracy, measured
+cost on a Raspberry Pi 3 B+, and robustness to a feasible-cone evasion attack.
+The compression penalty on cross-network generalization is real but
+\textbf{narrow}: of 116 paired cells, 70 show no detectable effect, and only
+\textbf{four} survive a conservative noise floor---all of them decision trees. On
+hardware, the inference runtime dominates the model by a factor of \textbf{102},
+magnitude pruning yields \textbf{zero} size or latency benefit, and the per-flow
+cost ranking \textbf{inverts} under batching. Adversarially, cost-complexity pruning
+raises decision-tree evadability from \textbf{0.4\% to 100\%}---but the
+cross-network direction \textbf{reverses}, with compression damaging robustness more
+on the model's own network than on the unseen one. The three axes therefore
+disagree, and we argue that a deployment rule must be built on that disagreement
+rather than despite it.
+\end{abstract}
+
+\begin{IEEEkeywords}
+intrusion detection, model compression, quantization, pruning, domain shift, edge
+computing, adversarial evasion, Internet of Things
+\end{IEEEkeywords}
+
+% =====================================================================
+\section{Introduction}
+
+Machine-learning intrusion detection for the Internet of Things is usually deployed
+where the traffic is: on gateways and single-board computers with a few hundred
+megabytes of memory and no accelerator. Fitting a trained model to such a device
+means compressing it---quantizing weights to eight bits, pruning connections, or
+simplifying a tree. These techniques are well characterised by their effect on
+\emph{in-distribution} accuracy, and that effect is typically small.
+
+In-distribution accuracy is not the quantity that matters for a deployed detector.
+A detector is valuable precisely when it sees traffic it was not trained on: a new
+subnet, a different device mix, a network whose capture pipeline differs from the
+one that produced its training data. The question this paper asks is whether
+compression costs \emph{more} under those conditions than it does on familiar
+traffic. If it does, the standard validation procedure---compress, confirm accuracy
+holds on a held-out split of the training distribution, ship---is systematically
+blind to the damage.
+
+The question is not idle. Hooker et al.~\cite{hooker2019} showed that compression
+damage in deep networks is \emph{not uniform}: it concentrates on a narrow subset of
+inputs while aggregate accuracy barely moves. Their mechanism was memorisation of
+rare examples, measured across classes. We ask whether the same \emph{shape} of
+result appears across networks.
+
+Three findings frame what follows.
+
+First, cross-network transfer in this domain is hard before compression enters the
+picture. Screening eight datasets across 50 directions, we found that
+\textbf{no pair transfers in both directions}. This is structural rather than
+unlucky: a dataset is a good \emph{source} by being attack-rich with strong learnable
+signal, which is exactly what makes it useless as a \emph{target}, since almost no
+benign traffic remains to score against. A dataset is a good \emph{target} by being
+benign-heavy and realistic, which starves it as a source.
+
+Second, the surviving directions are few. Four passed a pre-registered feasibility
+gate, drawn from three distinct source datasets.
+
+Third, the deployment target is real hardware with real constraints, not a
+simulated budget. All cost measurements in this paper were taken on a Raspberry Pi
+3~B+ under a single-core, thermally-logged protocol.
+
+\subsection{Contributions}
+
+\begin{itemize}
+\item A paired experimental design that isolates the effect of compression on the
+      \emph{generalization gap}, evaluated over 783 compressed variants and 116
+      cells, with every effect read against that cell's own noise floor.
+\item Evidence that the compression penalty on cross-network generalization is
+      narrow rather than broad---4 of 116 cells, one model family---and a
+      decomposition showing why the opposite conclusion is easy to reach by
+      accident.
+\item Hardware measurements refuting three common assumptions: that pruning shrinks
+      a deployed model, that smaller models use less memory, and that per-flow cost
+      ranking is stable under batching.
+\item An adversarial evaluation under a fully enumerated feasible manipulation
+      cone, which finds that compression damages evasion-robustness substantially
+      but in the \emph{opposite} cross-network direction to the clean-traffic
+      result.
+\item A deployment rule derived from the joined evidence, together with an explicit
+      statement of the risk the rule does not cover.
+\end{itemize}
+
+% =====================================================================
+\section{Related Work}
+
+\subsection{Non-Uniform Compression Damage}
+
+Hooker et al.~\cite{hooker2019} introduced \emph{pruning identified exemplars}:
+inputs on which pruned and unpruned networks diverge sharply, while top-line accuracy
+remains comparable. The important structural claim is that compression damage
+concentrates. A study reporting only aggregate metrics will conclude that
+compression is harmless, and will be wrong about a specific and identifiable
+subpopulation.
+
+Our result has the same shape, relocated from \emph{across classes} to \emph{across
+networks}: 70 of 116 cells show nothing, and the damage that survives statistical
+scrutiny lands in four cells on one model family. We stress that the analogy is
+\textbf{structural, not mechanistic}. Hooker's mechanism concerns memorisation of
+rare training examples; ours concerns distribution shift between capture
+environments. We demonstrate the same shape of result, not the same cause.
+
+\subsection{Compression and Adversarial Robustness}
+
+The literature here is unsettled, which is itself informative. Quantization has been
+reported to \emph{raise} apparent robustness through gradient masking rather than
+genuine resistance~\cite{quantmask}.\;% VERIFY
+For pruning, systematic evaluation finds that robustness ``neither significantly
+deteriorates nor improves'' across a range of sparsity levels~\cite{prunerobust}.\;% VERIFY
+Neither line of work evaluates compression against \emph{cross-network} shift, and
+neither reports measurements on constrained hardware.
+
+\subsection{Realistic Attacks on ML-Based NIDS}
+
+Apruzzese et al.~\cite{apruzzese2022} formalise three realism criteria for attacks
+on network intrusion detection: restricted attacker knowledge, respect for domain
+constraints, and an explicitly bounded manipulation space. Work on feature
+perturb-ability~\cite{perturbability} establishes that forward-direction flow
+features are attacker-controllable while aggregates depending on the victim's
+response are not. Others argue that evasion attacks remain largely impractical
+against deployed ML-NIDS under realistic constraints~\cite{impractical}; we cite this
+against our own adversarial results in Section~\ref{sec:limits}.
+
+Our threat model satisfies all three realism criteria \emph{by construction} rather
+than by assertion, a consequence of the narrow feature set discussed in
+Section~\ref{sec:method}.
+
+\subsection{Methodological Pitfalls}
+
+Arp et al.~\cite{arp2022} survey pervasive methodological problems in machine
+learning for security, reporting base-rate fallacies and inappropriate performance
+measures in the majority of papers examined. Three of their recommendations are
+load-bearing in our design and we state them as such: every macro-F1 is reported
+beside the trivial always-one-class baseline for that exact test set; evasion is
+defined as a ratio over attacks the model actually caught, not as a raw accuracy
+drop; and all cost claims come from physical hardware with per-run thermal logging.
+
+% =====================================================================
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Datasets and the Feature Intersection}
+
+Eight public IoT and network intrusion datasets were screened: Bot-IoT~\cite{botiot}, TON\_IoT~\cite{toniot}, IoT-23~\cite{iot23}, UNSW-NB15~\cite{unsw}, CSE-CIC-IDS2018~\cite{cic2018}, and the NetFlow-standardised re-releases NF-BoT-IoT, NF-ToN-IoT and NF-CIC2018~\cite{nfdatasets}. They are produced by
+three different flow extractors, which agree on exactly six fields:
+\texttt{proto}, \texttt{duration}, \texttt{src\_bytes}, \texttt{dst\_bytes},
+\texttt{src\_pkts} and \texttt{dst\_pkts}. Every model in this study sees only these
+six features. The restriction is severe and is revisited in
+Section~\ref{sec:limits}; it is also what makes the adversarial analysis tractable.
+
+All preprocessing is governed by a written contract frozen before any modelling:
+label harmonisation to a binary benign/attack target, per-source scaler fitting,
+and---critically---\textbf{source pools are deduplicated while target pools are
+not}. Deduplicating a cross-network target distorts its class balance and therefore
+its trivial baseline; an early violation of this rule shifted results by up to 0.31.
+
+\subsection{Feasibility Gate and the Study Population}
+
+Each of the 50 candidate directions was screened with a pre-registered gate
+requiring a model to beat the target's trivial baseline by a stated margin with an
+ROC-AUC above chance. \textbf{Zero of the 25 valid dataset pairs passed in both
+directions.} Four directions passed in one direction and form the study population:
+
+\begin{itemize}
+\item \texttt{Bot-IoT} $\rightarrow$ \texttt{IoT-23}
+\item \texttt{Bot-IoT} $\rightarrow$ \texttt{TON\_IoT}
+\item \texttt{NF-BoT-IoT} $\rightarrow$ \texttt{NF-ToN-IoT}
+\item \texttt{NF-ToN-IoT} $\rightarrow$ \texttt{NF-CIC2018} \quad (Panel 2)
+\end{itemize}
+
+The fourth is reported separately as \emph{Panel 2} because its target is 88\%
+benign, unlike the other three, and a result driven by class balance must not be
+allowed to inflate a headline computed over all four.
+
+Note that four directions are drawn from only \textbf{three} sources:
+\texttt{Bot-IoT} feeds two of them. There are consequently four unseen-network
+measurements but only three seen-network ones. This is why every comparison in this
+paper is \textbf{paired against the variant's own fp32 parent at the same seed}
+rather than averaged across directions---pairing inside a direction cancels the
+shared-source structure, whereas averaging would double-weight \texttt{Bot-IoT} on
+the seen side and some of the resulting ``effect'' would be that weighting.
+
+\subsection{Models and Compression}
+
+Three model families are used: a decision tree, a logistic regression, and
+multi-layer perceptrons with hidden layers $(128,64,32)$ and $(32,16)$. The larger
+MLP has 11{,}649 parameters. Compression techniques are:
+
+\begin{itemize}
+\item \textbf{int8 post-training quantization (PTQ)}, with float input/output and,
+      separately, with int8 input/output as a deployment artifact;
+\item \textbf{int8 quantization-aware training (QAT)};
+\item \textbf{magnitude pruning} at 20/40/60/80\% sparsity, and pruning followed by
+      int8 quantization;
+\item \textbf{cost-complexity pruning} (\texttt{ccp\_alpha}) for the decision tree,
+      at four levels;
+\item \textbf{weight quantization} for logistic regression.
+\end{itemize}
+
+Every int8 conversion uses a representative dataset drawn from a held-out split of
+the \textbf{source}, never the target. Omitting this degrades the int8 model in a way
+that closely imitates the effect this paper is looking for, and would be a
+conversion artifact rather than a finding.
+
+The sweep produces \textbf{783 variants}. Model seeds 0--9 are used for the neural
+families and 0--2 for the deterministic-leaning sklearn families; sampling and
+splitting seeds are held fixed at 7 and 11 respectively.
+
+\subsection{The Measurement Design}
+
+The core object is a $2\times2$: one trained parent, evaluated in
+$\{\textrm{uncompressed}, \textrm{compressed}\} \times \{\textrm{seen},
+\textrm{unseen}\}$. Writing $\textrm{gap} = F_{1}^{\textrm{same}} -
+F_{1}^{\textrm{cross}}$, the quantity of interest is
+
+\begin{equation}
+\Delta\textrm{gap} = \textrm{gap}_{\textrm{compressed}} - \textrm{gap}_{\textrm{fp32}}
+\label{eq:dgap}
+\end{equation}
+
+with $\Delta\textrm{gap} > 0$ meaning compression cost more on the unseen network.
+The adversarial evaluation adds a third axis,
+$\{\textrm{clean}, \textrm{attacked}\}$, making the full design a $2\times2\times2$.
+
+\subsection{Metric Policy}
+
+Following Arp et al.~\cite{arp2022}, macro-F1 is never reported alone. Each
+evaluation reports macro-F1 at a fixed 0.5 threshold, ROC-AUC, and the trivial
+baseline $\max(\textrm{always-attack}, \textrm{always-benign})$ for that specific
+test set. Raw accuracy is never used as a headline: on \texttt{Bot-IoT}, answering
+``attack'' to every flow scores 99.94\%.
+
+One labelling rule is applied automatically throughout: \textbf{a flat ROC-AUC
+combined with a moving fixed-threshold F1 is a calibration effect, not a change in
+discriminative capacity.} This distinction removes a substantial fraction of
+apparent effects, as Section~\ref{sec:acc} shows.
+
+\subsection{Noise Floors}
+\label{sec:floors}
+
+Each cell's minimum detectable effect is estimated from its own across-seed spread.
+We report two floors. The \textbf{primary} floor uses the point-estimate standard
+deviation. The \textbf{conservative} floor substitutes the 95\% upper confidence
+bound on the standard deviation, obtained from the $\chi^2$ distribution:
+
+\begin{equation}
+\textrm{sd}_{\textrm{upper95}} = \textrm{sd}\sqrt{\frac{n-1}{\chi^{2}_{0.025,\,n-1}}}
+\label{eq:chi2}
+\end{equation}
+
+which inflates the standard deviation by $6.28\times$ at $n=3$ and $1.83\times$ at
+$n=10$. A result clearing only the primary floor is reported as \emph{suggestive};
+only the conservative floor is treated as \textbf{established}. This distinction is
+not cosmetic---Section~\ref{sec:acc} shows that it overturns the study's own
+headline.
+
+\subsection{Hardware Protocol}
+
+Cost is measured on a Raspberry Pi 3~B+ (quad-core Cortex-A53, 1\,GB RAM) running a
+single-threaded, \texttt{taskset}-pinned benchmark with per-run clock and throttle
+logging. A faster board would push kilobyte-scale differences below timing noise and
+would remove memory as a binding constraint; the Pi 3 is therefore a deliberate
+choice rather than a limitation. Clock acceptance requires the ARM clock to hold at
+least 99\% of nominal---an exact-equality assertion would have spuriously discarded
+roughly 15\% of runs, since readings scatter by a few kilohertz and sometimes read
+\emph{above} nominal.
+
+\subsection{Threat Model}
+
+Of the six features, only three are attacker-controllable, and only upward:
+\texttt{duration}, \texttt{src\_bytes} and \texttt{src\_pkts}. The remaining three
+are the victim's responses or properties of the attack's own transport. The
+manipulation space is therefore a three-dimensional upward cone, small enough to
+enumerate exhaustively. Perturbations preserve monotonicity, the
+packets-carry-bytes relationship and integrality, and a cone-membership assertion is
+checked on every perturbed record.
+
+The attacker is black-box with no feedback channel, since the deployment scores
+flows offline. Budgets follow a hybrid rule
+$x \mapsto x(1+\varepsilon) + \varepsilon\,\textrm{SCALE}[x]$, necessary because a
+purely relative budget cannot move a feature whose value is zero---and
+\texttt{src\_bytes} is zero in 99.5\% of \texttt{IoT-23} flows. The budget grid was
+\textbf{frozen before any evasion results were examined}, derived by a
+pre-registered rule from 372{,}736 pooled fp32 flows:
+$\varepsilon \in \{0.12, 0.45, 1.6, 5.6, 20.0, 69.0\}$.
+
+% =====================================================================
+\section{Results}
+
+\subsection{Cross-Network Accuracy}
+\label{sec:acc}
+
+\textbf{The measurement chain is exact.} Before interpreting any compressed result,
+the fp32 TFLite exports were checked against the original Keras models on the same
+(source, seed) pairs. They reproduce cross-network macro-F1 to
+\textbf{$+0.000000$}. No downstream result can be attributed to conversion error.
+
+Across 116 cells and 964 paired rows, the headline is that most of the design
+produces nothing: \textbf{70 of 116 cells fall below their own noise floor}. We
+report this as a result rather than omitting it.
+
+Of the 46 detectable cells, \textbf{41 appear to have narrowed the gap}, which reads
+as compression \emph{improving} cross-network generalization. That reading is wrong,
+and the decomposition in Table~\ref{tab:decomp} shows why. Because
+$\textrm{gap} = \textrm{same} - \textrm{cross}$, a gap can shrink because the
+cross-network side improved \emph{or} because the same-network side degraded. In 21
+of the 41 cases the same-network side degraded while cross held; in 2 both degraded.
+Only 18 cells show cross-network performance genuinely improving. Of those 18,
+ROC-AUC splits them evenly: 6 are calibration artifacts, 6 are genuine ranking
+gains, and in 6 the ROC-AUC \emph{worsened} while fixed-threshold F1 rose.
+
+\begin{table}[t]
+\caption{Decomposition of the apparent accuracy effect. The naive reading is 41
+cells; the defensible count is 4.}
+\label{tab:decomp}
+\centering
+\begin{tabular}{lrl}
+\toprule
+\textbf{Step} & \textbf{Cells} & \textbf{Interpretation} \\
+\midrule
+Total measured            & 116 & direction $\times$ family $\times$ technique \\
+Below own noise floor     & 70  & reported as NULL \\
+Detectable                & 46  & of which 41 ``narrowed'' \\
+\quad same-network degraded & 21 & the easy side got worse \\
+\quad both degraded         & 2  & \\
+\quad cross genuinely rose  & 18 & 6 calibration, 6 genuine, 6 ROC fell \\
+Survives conservative floor & 27 & see Eq.~\eqref{eq:chi2} \\
+\textbf{Established as widened} & \textbf{4} & \textbf{all DecisionTree
+\texttt{ccp\_alpha}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Applying the conservative floor reduces detectable cells from 46 to 27 and widened
+cells from 5 to 4. The four surviving cells are
+\texttt{NF-BoT-IoT}$\rightarrow$\texttt{NF-ToN-IoT} at \texttt{ccp\_alpha}
+0.4, 0.6 and 0.8 ($\Delta\textrm{gap}$ = $+0.0194$, $+0.0275$, $+0.0228$) and
+\texttt{NF-ToN-IoT}$\rightarrow$\texttt{NF-CIC2018} at \texttt{ccp\_alpha} 0.8
+($+0.0111$). \textbf{There is no conservatively-established neural-network
+evidence for the compression penalty.}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/F1_gap_vs_level.png}
+\caption{Generalization gap against compression level, one subplot per direction.
+Rings mark cells established at the conservative floor. Directions are never
+averaged: \texttt{Bot-IoT} feeds two of them, and averaging would double-weight it
+on the same-network side.}
+\label{fig:f1}
+\end{figure}
+
+\paragraph{Effect size and statistical security run in opposite directions}
+The cell with the \emph{largest} measured effect is the only widened cell that
+\textbf{fails} the conservative floor: $\Delta\textrm{gap} = +0.0608$ on
+MLP$(128,64,32)$ \texttt{prune\_then\_int8} 0.2, which clears its primary floor by
+only $1.06\times$. This is the single most transferable methodological point in the
+study: \textbf{$\Delta\textrm{gap}$ must never be ranked by magnitude}, because the
+largest effects in a sweep are frequently those measured in the noisiest cells.
+
+\subsection{Cost on Real Hardware}
+
+279 distinct artifacts were measured across 342 runs---the scikit-learn set was run
+twice in opposite order as a measurement-order control---with \textbf{zero runs
+discarded}. Three widely-held expectations fail.
+
+\textbf{Pruning buys nothing.} In 8 of 8 paired cells the pruned model is
+\emph{byte-identical} in size to its parent and its latency differs by
+0.12--0.43\%, within measurement noise. This is a property of the dense flatbuffer
+format, and it holds at every sparsity level tested. Phase~3 separately measured
+pruning costing 32 cells their Rule-6 passes. Pruning in this setting costs accuracy
+and buys nothing.
+
+\textbf{Memory cannot separate variants.} All 24 measured cells land between 42{,}767
+and 43{,}682\,kB of peak resident memory; the interpreter and its dependencies are
+roughly $892\times$ the size of the model. Residual differences are not
+model-attributable---one variant is 0.6\,kB smaller on disk yet shows 594\,kB
+\emph{more} peak RSS---so only the baseline-dominance conclusion is claimed.
+
+\textbf{The runtime dominates the model by $102\times$.} Per-flow latency across
+families spans 21.3\,$\mu$s to 2{,}182.9\,$\mu$s, and the split is almost entirely
+by execution runtime rather than by model size or parameter count. The smallest
+artifact in the study (logistic regression, 1{,}529\,B) is also the
+\textbf{slowest} thing measured.
+
+\textbf{The ranking inverts under batching.} The decision tree is roughly
+$33\times$ slower than the MLP per individual flow, and $2.6\times$ \emph{faster}
+at batch size 1024. A deployment that scores flows in windows should therefore read
+a different cost table from one that scores them singly.
+
+int8 quantization helps latency only on the larger network: $0.835\times$ per-flow
+on MLP$(128,64,32)$ and $0.994\times$---that is, nothing---on MLP$(32,16)$. The int8
+input/output deployment artifact, despite saving the most bytes of any variant, is
+$4.9\times$ and $7.1\times$ \emph{slower} per flow, because client-side conversion
+costs roughly four times the inference itself.
+
+\subsection{Adversarial Robustness}
+
+Margin analysis and an evasion sweep were run over 354 variants each, producing
+5{,}192 and 19{,}234 records respectively, with all pre-registered acceptance
+criteria satisfied.
+
+\textbf{Cost-complexity pruning destroys decision-tree evasion-robustness.} On
+\texttt{Bot-IoT} cross-network, the fraction of flows unreachable within the
+feasible cone falls from 99.6\% to 0.0\%, which is $66\times$ the cell's conservative
+floor; the evasion sweep independently measures evadability rising from 0.4\% to
+100.0\%. The mechanism is visible in the artifact: the parent tree has 67 nodes, of
+which 33 are splits, and 24 of those test attacker-controlled features.
+\texttt{ccp\_alpha} removes nodes, and the nodes it removes are disproportionately
+the ones standing between an attacker and the benign region.
+
+\textbf{The cross-network direction reverses.} All four established
+$\Delta\textrm{evade-gap}$ cells are negative and all three established
+$\Delta\textrm{unreach-gap}$ cells are positive; under the opposing sign conventions
+of the two measurements, \textbf{7 of 7 established cells agree that compression
+damaged the model's \emph{own} network more than the unseen one.} The clean-traffic
+pattern does not reproduce in the adversarial domain. Phase~3's penalty concerns
+discrimination on natural traffic; this concerns adversarial reachability. They are
+different failure modes and must not be reported as one.
+
+The starkest example makes the asymmetry concrete. On
+\texttt{Bot-IoT}$\rightarrow$\texttt{IoT-23} at \texttt{ccp\_alpha} 0.4, evadability
+on the \emph{seen} network rises from 9.3\% to 64.9\%, while on the unseen network it
+moves from 0.4\% to 0.4\%---that is, not at all.
+
+\textbf{The deployable family is the least robust to begin with.} Before any
+compression, evadability is 28.4\% for logistic regression, 47.8\% for the decision
+tree and 69.5\% for the MLP: a 40-point spread, wider than anything compression
+subsequently does.
+
+\paragraph{Evasion is not monotonic in the budget}
+\textbf{39.9\%} of measured (cell, seed) curves are non-monotonic: increasing the
+perturbation budget can carry a flow back \emph{into} the attack region
+(Fig.~\ref{fig:f2}). Two consequences follow. First, the attacker-optimal metric is
+the \textbf{per-flow union} across budgets, not the maximum of per-budget rates,
+which understates the adversary by $1.53\times$ and by $14\times$ against the largest
+budget alone. Second, \textbf{any single-grid evasion rate on a non-monotonic model
+is a grid-dependent lower bound}: two reasonable grids disagreed by up to 0.60 on the
+same cell. A published evasion number without its grid is not reproducible. We regard
+this as a contribution independent of our other findings.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/F2_evasion_vs_budget.png}
+\caption{Evasion rate against perturbation budget. Left: all complete (cell, seed)
+curves, with non-monotonic ones highlighted. Right: the six starkest reversals,
+where additional budget makes the attacker measurably worse off.}
+\label{fig:f2}
+\end{figure}
+
+% =====================================================================
+\section{Synthesis: A Deployment Rule}
+
+Joining the three axes per (family, architecture, technique, level) yields 27
+candidate variants, 12 of which have all three axes measured. Classifying each by
+whether it buys resources and whether it carries an established penalty gives 9
+\textsc{not worth it}, 7 \textsc{unresolved}, 6 \textsc{trade-off} and 5
+\textsc{free}. The thresholds defining ``worth it'' are declared explicitly as a
+parameter block and printed into the generated output, so a reader who disagrees can
+recompute the classification.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/F3_tradeoff_scatter.png}
+\caption{Bytes saved against per-flow latency ratio, coloured by verdict (log
+$y$-axis). All eight plain-pruning variants sit exactly on the origin. The largest
+byte saving carries the worst latency.}
+\label{fig:f3}
+\end{figure}
+
+The rule that follows from the rows is:
+
+\begin{quote}
+\emph{Compress the MLP with int8 PTQ and stop there. Never prune. Compress a decision
+tree only if artifact size genuinely matters, knowing that \texttt{ccp\_alpha}
+measurably damages both cross-network accuracy and adversarial robustness. Never
+compress logistic regression.}
+\end{quote}
+
+Each clause traces to specific rows. All 8 pruning variants are \textsc{not worth
+it}. Both MLP int8 PTQ variants are \textsc{free}: $+28{,}105$\,B saved and 16\%
+faster on the large arm, with no conservatively-established penalty on any axis. All
+3 fully-measured \texttt{ccp\_alpha} rows are \textsc{trade-off}---it is the only
+technique in the study that shrinks an artifact, and the only one carrying
+established penalties on \emph{both} accuracy and robustness. Logistic regression's
+int8 file is 148\,B \emph{larger} than its parent.
+
+\subsection{What the Rule Does Not Cover}
+
+The rule is correct on the resource axes and \textbf{silent on a risk this study
+measured}. Three qualifications belong with it.
+
+The accuracy penalty survives on decision trees only, so ``int8 is free'' rests
+partly on \emph{absence of evidence} rather than evidence of absence---and
+Section~\ref{sec:limits} explains why that absence is partly a property of the
+design.
+
+The runtime matters $102\times$ more than the model and the per-flow ranking inverts
+under batching, so a windowed deployment should read a different table.
+
+Most importantly, the adversarial axis says compression damages robustness more on
+the model's own network, reversing the clean-traffic pattern---and the MLP this rule
+recommends is the \emph{least} evasion-robust family before any compression is
+applied. \textbf{A practitioner following this rule obtains a cheap, fast model that
+is also the easiest of the three families to evade.}
+
+We regard this as the paper's central result rather than a flaw in the rule. Three
+axes were measured, they disagree, and a rule constructed on the assumption that
+they agree would be confidently wrong.
+
+% =====================================================================
+\section{Limitations}
+\label{sec:limits}
+
+Each limitation below states its direction of bias, since that is what tells a
+reader how to adjust their reading.
+
+\textbf{Six features.} The extractor intersection caps every model. We cannot
+determine whether a richer feature set would widen or narrow the cross-network
+gap---more features offer more opportunity to learn environment-specific
+artifacts---so we state this as undetermined rather than guess. The same restriction
+is what allows the manipulation space in our threat model to be \emph{derived}
+rather than assumed.
+
+\textbf{Four directions from three sources.} No claim about IoT intrusion detection
+in general is supported; the claims are about these four transfers. The shared-source
+structure is handled by pairing rather than averaging, as described in
+Section~\ref{sec:method}.
+
+\textbf{Logistic regression is statistically unmeasurable here.} It is deterministic
+across the model seed, so its across-seed spread is exactly zero, no noise floor
+exists, and it contributes 0 of 46 detectable cells. This is a statement about the
+design, not the model: \emph{``logistic regression is unaffected by compression'' is
+a claim this study cannot make.} A test-set bootstrap was considered and rejected,
+because at approximately 250{,}000 rows it yields intervals roughly $100\times$
+narrower than the seed-based floor while supplying none of the missing \emph{training}
+variance. Decision trees, by contrast, \emph{do} vary across the model seed---
+scikit-learn permutes features at each split, so ties break differently---and that
+small variance is precisely what makes the four surviving cells establishable.
+
+\textbf{Unequal seed counts.} The sklearn families use $n=3$ against $n=10$ for the
+neural families, so the $6.28\times$ $\chi^2$ inflation falls hardest on the family
+carrying the only surviving accuracy result. That result is therefore held to a
+stricter standard than the MLP results and survives anyway.
+
+\textbf{Null results are format- and runtime-specific.} Pruning's uselessness is a
+property of dense storage and dense kernels; the $892\times$ memory ratio is a
+property of the Python interpreter stack. Both are addressable with different
+software, and both were deliberately not pursued, because scikit-learn models cannot
+execute in a C++ or micro runtime and switching would break the cross-family
+comparability on which the $102\times$ and batching-inversion results depend.
+
+\textbf{Energy was not measured.} The fourth cost axis is absent for want of an
+inline power meter. It cannot be inferred from latency, since a model that finishes
+sooner may draw more while running.
+
+\textbf{Record-space, not problem-space, perturbation.} No packets were transmitted.
+This is optimistic for the attacker---a real adversary must also keep the attack
+functional---so reported evasion rates are upper bounds on attacker success and
+reported robustness is a lower bound. That is the conservative direction for a
+defensive claim.
+
+\textbf{Non-adaptive attacker in the headline figures.} A 16-query adaptive
+attacker, measured as a labelled excursion beyond the threat model, gains $+0.391$
+mean and $+0.743$ maximum evasion rate. Our main results understate a
+feedback-capable adversary substantially, and we note Shu et al.'s argument that
+such attacks remain impractical in deployment~\cite{impractical} applies to our
+results as much as to others'.
+
+\textbf{Artifact security is out of scope.} Model files on the device are
+unencrypted, unsigned and world-readable; extraction and substitution are both
+trivial.
+
+\textbf{Random forests are not reproducible} on this environment's scikit-learn
+version, so the family is absent from the study and one screened direction was
+dropped because its feasibility pass had been carried by a random forest.
+
+% =====================================================================
+\section{Conclusion and Future Work}
+
+We set out to determine whether model compression costs disproportionately more on
+networks a detector was not trained on. The answer is three answers.
+
+On clean traffic the penalty is \textbf{real but narrow}: 4 of 116 cells, decision
+trees only, with no conservatively-established neural-network effect. The shape
+matches Hooker et al.'s finding that compression damage concentrates rather than
+spreads, relocated from classes to networks.
+
+On real hardware, \textbf{what you pay for compression is dominated by the runtime,
+not the model}, magnitude pruning pays nothing at all, and the cost ranking is not
+even stable under a change of batch size.
+
+Adversarially, compression \textbf{does} damage robustness severely, but \textbf{not}
+in a cross-network-specific way---it damages the model's own network more, so the
+project's central pattern does not generalise across failure modes.
+
+A practitioner wanting a single number will not find one here. What the evidence
+supports is a rule with its blind spot stated: compress the MLP with int8 and stop,
+never prune, and understand that the model this recommends is the easiest of the
+three to evade.
+
+\subsection{Future Work}
+
+Sparse storage formats would likely recover pruning's size saving, though at 11{,}649
+weights index overhead may approach break-even and sparse kernels are not expected to
+help latency at this scale. A C++ or TFLite-Micro runtime would make memory
+discriminating, at the cost of the cross-family comparability this study depends on.
+Varying the data split seed would supply the training-variance estimate the
+deterministic families lack. Problem-space attacks---transmitting real traffic rather
+than perturbing records---would convert our upper bounds on attacker success into
+realisable ones. Finally, energy per inference remains the one cost axis this study
+leaves blank, and it is the axis a battery-powered deployment would care about most.
+
+% =====================================================================
+\section*{Reproducibility}
+
+All results derive from a frozen dataset version (\texttt{v2.1-2026-09-06}) with a
+written preprocessing contract. Every figure and table in this paper is generated
+from a machine-readable results file rather than transcribed, and a verification
+script recomputes each number in the text against the file that owns it. Seeds are
+recorded separately for sampling (7), splitting (11) and model initialisation
+(0--9).
+
+% =====================================================================
+\balance
+\begin{thebibliography}{00}
+
+\bibitem{hooker2019}
+S.~Hooker, A.~Courville, G.~Clark, Y.~Dauphin, and A.~Frome, ``What do compressed
+deep neural networks forget?'' \emph{arXiv preprint arXiv:1911.05248}, 2019.
+
+\bibitem{arp2022}
+D.~Arp \emph{et al.}, ``Dos and don'ts of machine learning in computer security,''
+in \emph{Proc. 31st USENIX Security Symposium}, 2022, pp.~3971--3988. % VERIFY pages
+
+\bibitem{apruzzese2022}
+G.~Apruzzese, M.~Andreolini, L.~Ferretti, M.~Marchetti, and M.~Colajanni,
+``Modeling realistic adversarial attacks against network intrusion detection
+systems,'' \emph{Digital Threats: Research and Practice}, vol.~3, no.~3, 2022. % VERIFY
+
+\bibitem{quantmask}
+Y.~Lin \emph{et al.}, ``Defensive quantization: When efficiency meets robustness,''
+\emph{arXiv preprint arXiv:2105.00227}, 2021. % VERIFY authors/title
+
+\bibitem{prunerobust}
+``On the robustness of pruned neural networks,'' \emph{arXiv preprint
+arXiv:2308.08160}, 2023. % VERIFY authors/title
+
+\bibitem{impractical}
+``Evaluating the practicality of adversarial evasion attacks on network intrusion
+detection,'' \emph{arXiv preprint arXiv:2306.05494}, 2023. % VERIFY authors/title
+
+\bibitem{perturbability}
+M.~Hashemi and E.~Keller, ``Feature perturb-ability in adversarial attacks against
+network intrusion detection,'' 2024. % VERIFY venue
+
+\bibitem{botiot}
+N.~Koroniotis, N.~Moustafa, E.~Sitnikova, and B.~Turnbull, ``Towards the development
+of realistic botnet dataset in the Internet of Things for network forensic
+analytics: Bot-IoT dataset,'' \emph{Future Generation Computer Systems}, vol.~100,
+pp.~779--796, 2019.
+
+\bibitem{toniot}
+N.~Moustafa, ``A new distributed architecture for evaluating AI-based security
+systems at the edge: Network TON\_IoT datasets,'' \emph{Sustainable Cities and
+Society}, vol.~72, 2021.
+
+\bibitem{iot23}
+S.~Garcia, A.~Parmisano, and M.~J.~Erquiaga, ``IoT-23: A labeled dataset with
+malicious and benign IoT network traffic,'' Stratosphere Laboratory, 2020.
+
+\bibitem{nfdatasets}
+M.~Sarhan, S.~Layeghy, N.~Moustafa, and M.~Portmann, ``NetFlow datasets for machine
+learning-based network intrusion detection systems,'' in \emph{Big Data Technologies
+and Applications}, 2021. % VERIFY
+
+\bibitem{cic2018}
+I.~Sharafaldin, A.~H.~Lashkari, and A.~A.~Ghorbani, ``Toward generating a new
+intrusion detection dataset and intrusion traffic characterization,'' in \emph{Proc.
+ICISSP}, 2018.
+
+\bibitem{unsw}
+N.~Moustafa and J.~Slay, ``UNSW-NB15: A comprehensive data set for network intrusion
+detection systems,'' in \emph{Proc. Military Communications and Information Systems
+Conference (MilCIS)}, 2015.
+
+\end{thebibliography}
+
+\end{document}

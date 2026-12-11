@@ -1,0 +1,135 @@
+{
+ "screen": [
+  {
+   "feature": "duration",
+   "TON_AUC": 0.6253,
+   "UNSW_AUC": 0.3458,
+   "direction": "OPPOSITE"
+  },
+  {
+   "feature": "src_bytes",
+   "TON_AUC": 0.5056,
+   "UNSW_AUC": 0.2971,
+   "direction": "same"
+  },
+  {
+   "feature": "dst_bytes",
+   "TON_AUC": 0.5474,
+   "UNSW_AUC": 0.2331,
+   "direction": "same"
+  },
+  {
+   "feature": "src_pkts",
+   "TON_AUC": 0.7374,
+   "UNSW_AUC": 0.2989,
+   "direction": "OPPOSITE"
+  },
+  {
+   "feature": "dst_pkts",
+   "TON_AUC": 0.7106,
+   "UNSW_AUC": 0.235,
+   "direction": "OPPOSITE"
+  },
+  {
+   "feature": "proto",
+   "TON_AUC": 0.7216,
+   "UNSW_AUC": 0.7452,
+   "direction": "same"
+  },
+  {
+   "feature": "service",
+   "TON_AUC": 0.6933,
+   "UNSW_AUC": 0.6571,
+   "direction": "same"
+  }
+ ],
+ "domain_auc": 1.0,
+ "7 features (incl. service)|RandomForest(120)": {
+  "same_TON": [
+   0.9847,
+   0.0006
+  ],
+  "same_UNSW": [
+   0.8929,
+   0.0007
+  ],
+  "T2U": [
+   0.3659,
+   0.0067
+  ],
+  "U2T": [
+   0.2209,
+   0.0035
+  ],
+  "auc": {
+   "T2U": 0.3174,
+   "U2T": 0.2686
+  }
+ },
+ "7 features (incl. service)|DecisionTree(d=8)": {
+  "same_TON": [
+   0.9492,
+   0.0023
+  ],
+  "same_UNSW": [
+   0.8375,
+   0.0027
+  ],
+  "T2U": [
+   0.39,
+   0.0029
+  ],
+  "U2T": [
+   0.4051,
+   0.0439
+  ],
+  "auc": {
+   "T2U": 0.3613,
+   "U2T": 0.4259
+  }
+ },
+ "6 features (Bot-IoT-comparable)|RandomForest(120)": {
+  "same_TON": [
+   0.9838,
+   0.0007
+  ],
+  "same_UNSW": [
+   0.8894,
+   0.002
+  ],
+  "T2U": [
+   0.3739,
+   0.0065
+  ],
+  "U2T": [
+   0.1951,
+   0.0187
+  ],
+  "auc": {
+   "T2U": 0.394,
+   "U2T": 0.2613
+  }
+ },
+ "6 features (Bot-IoT-comparable)|DecisionTree(d=8)": {
+  "same_TON": [
+   0.9216,
+   0.001
+  ],
+  "same_UNSW": [
+   0.8339,
+   0.0019
+  ],
+  "T2U": [
+   0.4325,
+   0.0
+  ],
+  "U2T": [
+   0.1957,
+   0.0175
+  ],
+  "auc": {
+   "T2U": 0.4986,
+   "U2T": 0.4134
+  }
+ }
+}

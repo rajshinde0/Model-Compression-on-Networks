@@ -1,0 +1,80 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793785636.340687    7436 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793785640.981861    7436 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+====================================================================================================
+PHASE 2 VERIFICATION — 423 variants, data version v2.1-2026-09-06
+====================================================================================================
+
+[1] paired-design integrity ...
+    PASS — 423 variants, 0 problems
+
+[2] Phase 1 parents untouched ...
+    PASS — 144 files, 0 changed
+
+[3] int8 PTQ regression vs MDE pilot (the load-bearing check) ...
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\backend.py:1400: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+I0000 00:00:1793785649.589218    7436 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From G:\Rajwardhan Shinde\VIT\TY\Sem 5\EDI\.venv\Lib\site-packages\tf_keras\src\optimizers\__init__.py:317: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+    Bot-IoT->IoT-23 seed 0: pilot=0.7368 phase2=0.7368 diff=+0.000000
+    Bot-IoT->IoT-23 seed 1: pilot=0.7366 phase2=0.7366 diff=+0.000000
+    Bot-IoT->IoT-23 seed 2: pilot=0.7367 phase2=0.7367 diff=+0.000000
+    Bot-IoT->IoT-23 seed 3: pilot=0.7364 phase2=0.7364 diff=+0.000000
+    Bot-IoT->IoT-23 seed 4: pilot=0.7351 phase2=0.7351 diff=+0.000000
+    Bot-IoT->IoT-23 seed 5: pilot=0.7361 phase2=0.7361 diff=+0.000000
+    Bot-IoT->IoT-23 seed 6: pilot=0.7370 phase2=0.7370 diff=+0.000000
+    Bot-IoT->IoT-23 seed 7: pilot=0.7361 phase2=0.7361 diff=+0.000000
+    Bot-IoT->IoT-23 seed 8: pilot=0.7369 phase2=0.7369 diff=+0.000000
+    Bot-IoT->IoT-23 seed 9: pilot=0.7364 phase2=0.7364 diff=+0.000000
+    Bot-IoT->TON_IoT seed 0: pilot=0.5982 phase2=0.5982 diff=+0.000000
+    Bot-IoT->TON_IoT seed 1: pilot=0.5837 phase2=0.5837 diff=+0.000000
+    Bot-IoT->TON_IoT seed 2: pilot=0.6008 phase2=0.6008 diff=+0.000000
+    Bot-IoT->TON_IoT seed 3: pilot=0.5959 phase2=0.5959 diff=+0.000000
+    Bot-IoT->TON_IoT seed 4: pilot=0.5886 phase2=0.5886 diff=+0.000000
+    Bot-IoT->TON_IoT seed 5: pilot=0.5914 phase2=0.5914 diff=+0.000000
+    Bot-IoT->TON_IoT seed 6: pilot=0.6014 phase2=0.6014 diff=+0.000000
+    Bot-IoT->TON_IoT seed 7: pilot=0.5969 phase2=0.5969 diff=+0.000000
+    Bot-IoT->TON_IoT seed 8: pilot=0.5918 phase2=0.5918 diff=+0.000000
+    Bot-IoT->TON_IoT seed 9: pilot=0.5868 phase2=0.5868 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 0: pilot=0.5259 phase2=0.5259 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 1: pilot=0.5351 phase2=0.5351 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 2: pilot=0.4178 phase2=0.4178 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 3: pilot=0.5370 phase2=0.5370 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 4: pilot=0.4180 phase2=0.4180 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 5: pilot=0.5367 phase2=0.5367 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 6: pilot=0.4168 phase2=0.4168 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 7: pilot=0.5356 phase2=0.5356 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 8: pilot=0.4230 phase2=0.4230 diff=+0.000000
+    NF-BoT-IoT->NF-ToN-IoT seed 9: pilot=0.5383 phase2=0.5383 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 0: pilot=0.5923 phase2=0.5923 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 1: pilot=0.6309 phase2=0.6309 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 2: pilot=0.6290 phase2=0.6290 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 3: pilot=0.5800 phase2=0.5800 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 4: pilot=0.5971 phase2=0.5971 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 5: pilot=0.6644 phase2=0.6644 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 6: pilot=0.6367 phase2=0.6367 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 7: pilot=0.6489 phase2=0.6489 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 8: pilot=0.6063 phase2=0.6063 diff=+0.000000
+    NF-ToN-IoT->NF-CIC2018 seed 9: pilot=0.5875 phase2=0.5875 diff=+0.000000
+    PASS — 40 compared, 0 flagged
+
+[4] pruning actually achieved its nominal sparsity ...
+    PASS — 240 pruned variants, 0 out of tolerance
+
+[5] accounting table complete ...
+    PASS — 0 missing fields
+
+[6] Rule 11 — representative dataset from the source only ...
+    PASS — 0 problems
+
+====================================================================================================
+ALL SIX CRITERIA: PASS
+====================================================================================================
+wrote results_phase2_verification.json  [25s]
