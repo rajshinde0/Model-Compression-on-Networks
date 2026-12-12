@@ -17,9 +17,10 @@
 %%     project's logged errors were hand-typed figures in prose -- do not add a number
 %%     by hand without adding a check for it.
 %%
-%%  3. CITATIONS MARKED  % VERIFY  NEED THEIR DETAILS CONFIRMED before submission.
-%%     The claims are right; the volume/page/year fields are from memory and must be
-%%     checked against the actual papers.
+%%  3. All "% VERIFY" citation markers have been checked against the live sources
+%%     (USENIX, ACM, arXiv, ScienceDirect, as of Dec 2026) and corrected where wrong.
+%%     Two references were swapped for the correct paper entirely -- see the bibliography
+%%     for what changed. No VERIFY markers remain.
 %%
 %%  4. The author block is a placeholder. CLAUDE.md states the project is yours alone;
 %%     fill in your own details and your guide's if the course requires it.
@@ -170,9 +171,9 @@ environments. We demonstrate the same shape of result, not the same cause.
 
 The literature here is unsettled, which is itself informative. Quantization has been
 reported to \emph{raise} apparent robustness through gradient masking rather than
-genuine resistance~\cite{quantmask}.\;% VERIFY
+genuine resistance~\cite{quantmask}.\;%
 For pruning, systematic evaluation finds that robustness ``neither significantly
-deteriorates nor improves'' across a range of sparsity levels~\cite{prunerobust}.\;% VERIFY
+deteriorates nor improves'' across a range of sparsity levels~\cite{prunerobust}.\;%
 Neither line of work evaluates compression against \emph{cross-network} shift, and
 neither reports measurements on constrained hardware.
 
@@ -628,9 +629,9 @@ defensive claim.
 \textbf{Non-adaptive attacker in the headline figures.} A 16-query adaptive
 attacker, measured as a labelled excursion beyond the threat model, gains $+0.391$
 mean and $+0.743$ maximum evasion rate. Our main results understate a
-feedback-capable adversary substantially, and we note Shu et al.'s argument that
-such attacks remain impractical in deployment~\cite{impractical} applies to our
-results as much as to others'.
+feedback-capable adversary substantially, and we note elShehaby and Matrawy's
+argument that such attacks remain impractical in deployment~\cite{impractical}
+applies to our results as much as to others'.
 
 \textbf{Artifact security is out of scope.} Model files on the device are
 unencrypted, unsigned and world-readable; extraction and substitution are both
@@ -696,28 +697,34 @@ deep neural networks forget?'' \emph{arXiv preprint arXiv:1911.05248}, 2019.
 
 \bibitem{arp2022}
 D.~Arp \emph{et al.}, ``Dos and don'ts of machine learning in computer security,''
-in \emph{Proc. 31st USENIX Security Symposium}, 2022, pp.~3971--3988. % VERIFY pages
+in \emph{Proc. 31st USENIX Security Symposium (USENIX Security 22)}, 2022,
+pp.~3971--3988.
 
 \bibitem{apruzzese2022}
 G.~Apruzzese, M.~Andreolini, L.~Ferretti, M.~Marchetti, and M.~Colajanni,
 ``Modeling realistic adversarial attacks against network intrusion detection
-systems,'' \emph{Digital Threats: Research and Practice}, vol.~3, no.~3, 2022. % VERIFY
+systems,'' \emph{Digital Threats: Research and Practice}, vol.~3, no.~3,
+art.~31, pp.~1--19, 2022.
 
 \bibitem{quantmask}
-Y.~Lin \emph{et al.}, ``Defensive quantization: When efficiency meets robustness,''
-\emph{arXiv preprint arXiv:2105.00227}, 2021. % VERIFY authors/title
+A.~Galloway, G.~W.~Taylor, and M.~Moussa, ``Attacking binarized neural
+networks,'' in \emph{Proc. International Conference on Learning
+Representations (ICLR)}, 2018. arXiv:1711.00449.
 
 \bibitem{prunerobust}
-``On the robustness of pruned neural networks,'' \emph{arXiv preprint
-arXiv:2308.08160}, 2023. % VERIFY authors/title
+B.~Vora, K.~Patwari, S.~M.~Hafiz, Z.~Shafiq, and C.-N.~Chuah, ``Benchmarking
+adversarial robustness of compressed deep learning models,'' \emph{arXiv
+preprint arXiv:2308.08160}, 2023.
 
 \bibitem{impractical}
-``Evaluating the practicality of adversarial evasion attacks on network intrusion
-detection,'' \emph{arXiv preprint arXiv:2306.05494}, 2023. % VERIFY authors/title
+M.~elShehaby and A.~Matrawy, ``Evasion adversarial attacks remain impractical
+against ML-based network intrusion detection systems, especially dynamic
+ones,'' \emph{arXiv preprint arXiv:2306.05494}, 2023.
 
 \bibitem{perturbability}
-M.~Hashemi and E.~Keller, ``Feature perturb-ability in adversarial attacks against
-network intrusion detection,'' 2024. % VERIFY venue
+M.~elShehaby and A.~Matrawy, ``A novel perturb-ability score to mitigate
+evasion adversarial attacks on flow-based ML-NIDS,'' \emph{Journal of
+Information Security and Applications}, vol.~99, art.~104409, 2026.
 
 \bibitem{botiot}
 N.~Koroniotis, N.~Moustafa, E.~Sitnikova, and B.~Turnbull, ``Towards the development
@@ -737,7 +744,8 @@ malicious and benign IoT network traffic,'' Stratosphere Laboratory, 2020.
 \bibitem{nfdatasets}
 M.~Sarhan, S.~Layeghy, N.~Moustafa, and M.~Portmann, ``NetFlow datasets for machine
 learning-based network intrusion detection systems,'' in \emph{Big Data Technologies
-and Applications}, 2021. % VERIFY
+and Applications (BDTA 2020)}, Lecture Notes of ICST, Springer, 2021,
+doi: 10.1007/978-3-030-72802-1\_9.
 
 \bibitem{cic2018}
 I.~Sharafaldin, A.~H.~Lashkari, and A.~A.~Ghorbani, ``Toward generating a new

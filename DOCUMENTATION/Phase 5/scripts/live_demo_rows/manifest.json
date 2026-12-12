@@ -1,0 +1,56 @@
+{
+ "generated_by": "export_live_demo_rows.py",
+ "sample_seed": 7,
+ "split_seed": 11,
+ "n_per_kind": 8,
+ "directions": [
+  {
+   "tag": "NF-BoT-IoT_to_NF-ToN-IoT_same",
+   "source": "NF-BoT-IoT",
+   "target": "NF-ToN-IoT",
+   "kind": "same",
+   "pool_kind": "source",
+   "pool_name": "NF-BoT-IoT",
+   "primary_family": "decision_tree",
+   "n_rows": 8,
+   "n_benign": 4,
+   "n_attack": 4
+  },
+  {
+   "tag": "NF-BoT-IoT_to_NF-ToN-IoT_cross",
+   "source": "NF-BoT-IoT",
+   "target": "NF-ToN-IoT",
+   "kind": "cross",
+   "pool_kind": "target",
+   "pool_name": "NF-ToN-IoT",
+   "primary_family": "decision_tree",
+   "n_rows": 8,
+   "n_benign": 4,
+   "n_attack": 4
+  },
+  {
+   "tag": "Bot-IoT_to_IoT-23_same",
+   "source": "Bot-IoT",
+   "target": "IoT-23",
+   "kind": "same",
+   "pool_kind": "source",
+   "pool_name": "Bot-IoT",
+   "primary_family": "keras_mlp",
+   "n_rows": 8,
+   "n_benign": 4,
+   "n_attack": 4
+  },
+  {
+   "tag": "Bot-IoT_to_IoT-23_cross",
+   "source": "Bot-IoT",
+   "target": "IoT-23",
+   "kind": "cross",
+   "pool_kind": "target",
+   "pool_name": "IoT-23",
+   "primary_family": "keras_mlp",
+   "n_rows": 8,
+   "n_benign": 4,
+   "n_attack": 4
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "original": {
+  "proto": "tcp",
+  "duration": 54.428032,
+  "src_bytes": 867.0,
+  "dst_bytes": 766.0,
+  "src_pkts": 6.0,
+  "dst_pkts": 4.0
+ },
+ "perturbed_by_eps": {
+  "0.12": {
+   "proto": "tcp",
+   "duration": 61.079395840000004,
+   "src_bytes": 983.0400000000001,
+   "dst_bytes": 766.0,
+   "src_pkts": 7.0,
+   "dst_pkts": 4.0
+  },
+  "0.45": {
+   "proto": "tcp",
+   "duration": 79.3706464,
+   "src_bytes": 1302.1499999999999,
+   "dst_bytes": 766.0,
+   "src_pkts": 9.0,
+   "dst_pkts": 4.0
+  },
+  "1.6": {
+   "proto": "tcp",
+   "duration": 143.1128832,
+   "src_bytes": 2414.2000000000003,
+   "dst_bytes": 766.0,
+   "src_pkts": 17.0,
+   "dst_pkts": 4.0
+  },
+  "5.6": {
+   "proto": "tcp",
+   "duration": 364.8250112,
+   "src_bytes": 6282.2,
+   "dst_bytes": 766.0,
+   "src_pkts": 45.0,
+   "dst_pkts": 4.0
+  },
+  "20.0": {
+   "proto": "tcp",
+   "duration": 1162.988672,
+   "src_bytes": 20207.0,
+   "dst_bytes": 766.0,
+   "src_pkts": 146.0,
+   "dst_pkts": 4.0
+  },
+  "69.0": {
+   "proto": "tcp",
+   "duration": 3878.9622400000003,
+   "src_bytes": 67590.0,
+   "dst_bytes": 766.0,
+   "src_pkts": 489.0,
+   "dst_pkts": 4.0
+  }
+ }
+}

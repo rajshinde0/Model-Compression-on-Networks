@@ -1,0 +1,66 @@
+[
+ {
+  "proto": "udp",
+  "duration": 0.0,
+  "src_bytes": 71,
+  "dst_bytes": 126,
+  "src_pkts": 1,
+  "dst_pkts": 1
+ },
+ {
+  "proto": "udp",
+  "duration": 0.0,
+  "src_bytes": 65,
+  "dst_bytes": 65,
+  "src_pkts": 1,
+  "dst_pkts": 1
+ },
+ {
+  "proto": "tcp",
+  "duration": 0.0,
+  "src_bytes": 48,
+  "dst_bytes": 0,
+  "src_pkts": 1,
+  "dst_pkts": 0
+ },
+ {
+  "proto": "tcp",
+  "duration": 4294.514,
+  "src_bytes": 1183,
+  "dst_bytes": 2913,
+  "src_pkts": 16,
+  "dst_pkts": 13
+ },
+ {
+  "proto": "tcp",
+  "duration": 0.0,
+  "src_bytes": 44,
+  "dst_bytes": 0,
+  "src_pkts": 1,
+  "dst_pkts": 0
+ },
+ {
+  "proto": "tcp",
+  "duration": 0.0,
+  "src_bytes": 702,
+  "dst_bytes": 538,
+  "src_pkts": 6,
+  "dst_pkts": 4
+ },
+ {
+  "proto": "tcp",
+  "duration": 0.0,
+  "src_bytes": 44,
+  "dst_bytes": 0,
+  "src_pkts": 1,
+  "dst_pkts": 0
+ },
+ {
+  "proto": "tcp",
+  "duration": 0.0,
+  "src_bytes": 1111,
+  "dst_bytes": 3244,
+  "src_pkts": 7,
+  "dst_pkts": 8
+ }
+]

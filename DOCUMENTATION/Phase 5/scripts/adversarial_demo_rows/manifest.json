@@ -1,0 +1,36 @@
+{
+ "generated_by": "export_adversarial_demo_rows.py",
+ "grid": [
+  0.12,
+  0.45,
+  1.6,
+  5.6,
+  20.0,
+  69.0
+ ],
+ "direction": "all (upward 3-feature cone: duration, src_bytes, src_pkts)",
+ "rows": [
+  {
+   "kind": "same",
+   "original": {
+    "proto": "tcp",
+    "duration": 54.428032,
+    "src_bytes": 867.0,
+    "dst_bytes": 766.0,
+    "src_pkts": 6.0,
+    "dst_pkts": 4.0
+   }
+  },
+  {
+   "kind": "cross",
+   "original": {
+    "proto": "tcp",
+    "duration": 0.000254,
+    "src_bytes": 0.0,
+    "dst_bytes": 0.0,
+    "src_pkts": 4.0,
+    "dst_pkts": 0.0
+   }
+  }
+ ]
+}
