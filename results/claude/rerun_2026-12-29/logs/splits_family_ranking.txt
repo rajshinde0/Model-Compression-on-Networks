@@ -1,0 +1,24 @@
+== asis
+Logistic regression 20 pools 7 mean 28.4 min 28.3 max 28.6 split11 28.4
+Decision tree 20 pools 7 mean 65.4 min 46.2 max 86.1 split11 46.2
+MLP (32,16) 10 pools 7 mean 63.3 min 51.8 max 81.0 split11 nan
+MLP (128,64,32) 10 pools 7 mean 68.5 min 37.2 max 95.0 split11 nan
+ranking per split 0-9:
+Counter({('lr', '128-64-32', '32-16', 'tree'): 3, ('lr', '32-16', 'tree', '128-64-32'): 3, ('lr', 'tree', '128-64-32', '32-16'): 2, ('lr', '32-16', '128-64-32', 'tree'): 2})
+lr lowest 10 128 highest of LR/tree/128 5 tree beats 128 5 tree mean over 0-9 68.4
+== drop
+Logistic regression 20 pools 7 mean 5.0 min 4.9 max 5.1 split11 4.9
+Decision tree 20 pools 7 mean 74.3 min 55.5 max 94.0 split11 55.5
+MLP (32,16) 10 pools 7 mean 79.1 min 55.1 max 99.6 split11 nan
+MLP (128,64,32) 10 pools 7 mean 85.8 min 54.1 max 99.5 split11 nan
+ranking per split 0-9:
+Counter({('lr', '32-16', 'tree', '128-64-32'): 3, ('lr', 'tree', '32-16', '128-64-32'): 3, ('lr', 'tree', '128-64-32', '32-16'): 2, ('lr', '32-16', '128-64-32', 'tree'): 1, ('lr', '128-64-32', 'tree', '32-16'): 1})
+lr lowest 10 128 highest of LR/tree/128 8 tree beats 128 2 tree mean over 0-9 77.2
+== mag
+Logistic regression 20 pools 7 mean 29.0 min 28.9 max 29.2 split11 29.0
+Decision tree 20 pools 7 mean 72.7 min 54.8 max 90.9 split11 54.8
+MLP (32,16) 10 pools 7 mean 62.8 min 53.2 max 76.1 split11 nan
+MLP (128,64,32) 10 pools 7 mean 68.3 min 32.0 max 94.9 split11 nan
+ranking per split 0-9:
+Counter({('lr', '32-16', '128-64-32', 'tree'): 4, ('lr', '128-64-32', '32-16', 'tree'): 2, ('lr', '32-16', 'tree', '128-64-32'): 2, ('lr', 'tree', '32-16', '128-64-32'): 1, ('lr', '128-64-32', 'tree', '32-16'): 1})
+lr lowest 10 128 highest of LR/tree/128 3 tree beats 128 7 tree mean over 0-9 75.0

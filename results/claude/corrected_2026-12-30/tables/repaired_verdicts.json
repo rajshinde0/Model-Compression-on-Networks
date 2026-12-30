@@ -1,0 +1,1276 @@
+{
+ "rule": {
+  "name": "conservative-floor rule, v1",
+  "buys_bytes_min": 1,
+  "buys_latency_min_pct": 3.0,
+  "latency_regression_pct": 10.0,
+  "penalty_requires": "conservative",
+  "verdict_logic": [
+   "NOT WORTH IT      -- no size gain AND no latency gain (regardless of penalty)",
+   "BAD TRADE         -- no gain AND an established penalty on any axis",
+   "TRADE-OFF         -- a real gain AND an established penalty on any axis",
+   "FREE              -- a real gain AND no established penalty on any axis",
+   "UNRESOLVED        -- a real gain but an axis was never measured for this row",
+   "LATENCY PENALTY counts as a penalty axis in its own right, alongside accuracy and robustness -- a variant that saves bytes while running 4.9x slower is not a free win"
+  ],
+  "note": "Memory is deliberately NOT part of the gain test: Phase 4 established that resident memory cannot separate variants at all (the framework is ~892x the model), so a memory column would contribute noise, not signal."
+ },
+ "rows": [
+  {
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.2,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 15513.777777777777,
+    "bytes_saved": 3462.7555555555555,
+    "per_flow_us": 910.2967777777778,
+    "per_flow_vs_fp32": 1.0018672802112016,
+    "throughput_1024": 802949.2604121431,
+    "peak_rss_kb": null,
+    "model_rss_kb": 0.0,
+    "measured_on": "Pi pass 2 (scikit-learn)",
+    "bytes_saved_recorded": 3558.4444444444453
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +3,463 B but robustness never measured for this variant",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.9359,
+     "after": 0.9359,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9681,
+     "after": 0.9681,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8254,
+     "after": 0.8255,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.4,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 12016.0,
+    "bytes_saved": 6960.533333333333,
+    "per_flow_us": 909.4512222222222,
+    "per_flow_vs_fp32": 1.0009366667394282,
+    "throughput_1024": 809173.5287763623,
+    "peak_rss_kb": null,
+    "model_rss_kb": 2.2222222222222223,
+    "measured_on": "Pi pass 2 (scikit-learn)",
+    "bytes_saved_recorded": 7202.8888888888905
+   },
+   "robustness": {
+    "evade_worse": 0,
+    "unreach_worse": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +6,961 B; no established penalty on any axis",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.9359,
+     "after": 0.9218,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9681,
+     "after": 0.9678,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8254,
+     "after": 0.8254,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.6,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 8490.666666666666,
+    "bytes_saved": 10485.866666666667,
+    "per_flow_us": 907.1741111111111,
+    "per_flow_vs_fp32": 0.9984304916421188,
+    "throughput_1024": 798610.9691023425,
+    "peak_rss_kb": null,
+    "model_rss_kb": 1.3333333333333333,
+    "measured_on": "Pi pass 2 (scikit-learn)",
+    "bytes_saved_recorded": 10900.666666666668
+   },
+   "robustness": {
+    "evade_worse": 6,
+    "unreach_worse": 4,
+    "n_established_worse": 10,
+    "is_worse": true
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +10,486 B; costs robustness",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.9359,
+     "after": 0.852,
+     "established_drop": true,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9681,
+     "after": 0.9669,
+     "established_drop": true,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8254,
+     "after": 0.8227,
+     "established_drop": true,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "decision_tree",
+   "architecture": "default",
+   "technique": "ccp",
+   "level": 0.8,
+   "accuracy": {
+    "is_worse": true,
+    "n_established_worse": 1,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 4919.111111111111,
+    "bytes_saved": 14057.422222222222,
+    "per_flow_us": 908.0371666666666,
+    "per_flow_vs_fp32": 0.9993803655109756,
+    "throughput_1024": 828307.1365101342,
+    "peak_rss_kb": null,
+    "model_rss_kb": 1.7777777777777777,
+    "measured_on": "Pi pass 2 (scikit-learn)",
+    "bytes_saved_recorded": 14545.111111111113
+   },
+   "robustness": {
+    "evade_worse": 6,
+    "unreach_worse": 5,
+    "n_established_worse": 11,
+    "is_worse": true
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +14,057 B; costs accuracy and robustness",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.9359,
+     "after": 0.6643,
+     "established_drop": true,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9681,
+     "after": 0.9624,
+     "established_drop": true,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8254,
+     "after": 0.8165,
+     "established_drop": true,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.2,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 48984.0,
+    "bytes_saved": 0.0,
+    "per_flow_us": 32.66177777777778,
+    "per_flow_vs_fp32": 1.0024861284943065,
+    "throughput_1024": 252691.70674095716,
+    "peak_rss_kb": 43331.555555555555,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 0.0
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.7251,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9709,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8697,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.4,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 48984.0,
+    "bytes_saved": 0.0,
+    "per_flow_us": 32.65038888888889,
+    "per_flow_vs_fp32": 1.0021365699611564,
+    "throughput_1024": 252161.14992876552,
+    "peak_rss_kb": 43381.77777777778,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 0.0
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.7355,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9724,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8749,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.6,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 48984.0,
+    "bytes_saved": 0.0,
+    "per_flow_us": 32.72,
+    "per_flow_vs_fp32": 1.0042731399223128,
+    "throughput_1024": 252109.33159184834,
+    "peak_rss_kb": 43435.11111111111,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 0.0
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.7394,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9731,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8773,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune",
+   "level": 0.8,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 48984.0,
+    "bytes_saved": 0.0,
+    "per_flow_us": 32.67355555555556,
+    "per_flow_vs_fp32": 1.0028476231724912,
+    "throughput_1024": 252564.0633931054,
+    "peak_rss_kb": 43472.0,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 0.0
+   },
+   "robustness": {
+    "evade_worse": 1,
+    "unreach_worse": 1,
+    "n_established_worse": 2,
+    "is_worse": true
+   },
+   "axes_measured": 3,
+   "verdict": "BAD TRADE",
+   "reason": "no size or latency gain; established penalty on robustness",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.7523,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9727,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8682,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 20864.0,
+    "bytes_saved": 28120.0,
+    "per_flow_us": 27.245444444444445,
+    "per_flow_vs_fp32": 0.8362429107824314,
+    "throughput_1024": 320567.314348101,
+    "peak_rss_kb": 42952.444444444445,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 28105.333333333332
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +28,120 B and 16% faster but robustness never measured for this variant",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.5893,
+     "established_drop": true,
+     "splits_below_055": 11
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9712,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8706,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 20864.0,
+    "bytes_saved": 28120.0,
+    "per_flow_us": 27.314444444444447,
+    "per_flow_vs_fp32": 0.8383607239442481,
+    "throughput_1024": 320610.37833108153,
+    "peak_rss_kb": 42980.0,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 28105.333333333332
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +28,120 B and 16% faster but robustness never measured for this variant",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.58,
+     "established_drop": true,
+     "splits_below_055": 12
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9725,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8749,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 20864.0,
+    "bytes_saved": 28120.0,
+    "per_flow_us": 27.372777777777777,
+    "per_flow_vs_fp32": 0.840151145699407,
+    "throughput_1024": 320594.606842166,
+    "peak_rss_kb": 43031.555555555555,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 28105.333333333332
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +28,120 B and 16% faster but robustness never measured for this variant",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.5766,
+     "established_drop": true,
+     "splits_below_055": 12
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9729,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8748,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 20864.0,
+    "bytes_saved": 28120.0,
+    "per_flow_us": 27.187555555555555,
+    "per_flow_vs_fp32": 0.8344661303358831,
+    "throughput_1024": 320426.7678287456,
+    "peak_rss_kb": 43073.333333333336,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 28105.333333333332
+   },
+   "robustness": {
+    "evade_worse": 1,
+    "unreach_worse": 1,
+    "n_established_worse": 2,
+    "is_worse": true
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +28,120 B and 17% faster; costs robustness",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.5853,
+     "established_drop": true,
+     "splits_below_055": 12
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9725,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8662,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8",
+   "level": null,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 20864.0,
+    "bytes_saved": 28120.0,
+    "per_flow_us": 27.21055555555556,
+    "per_flow_vs_fp32": 0.8351720680564888,
+    "throughput_1024": 320501.9057918374,
+    "peak_rss_kb": 43080.88888888889,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 28105.333333333332
+   },
+   "robustness": {
+    "evade_worse": 0,
+    "unreach_worse": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +28,120 B and 16% faster; no established penalty on any axis",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.5876,
+     "established_drop": true,
+     "splits_below_055": 12
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9717,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8726,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "accuracy": null,
+   "cost": {
+    "file_bytes": 20520.0,
+    "bytes_saved": 28464.0,
+    "per_flow_us": 159.69527777777776,
+    "per_flow_vs_fp32": 4.901518277648375,
+    "throughput_1024": 324469.1454691354,
+    "peak_rss_kb": 43282.666666666664,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": true,
+    "bytes_saved_recorded": 28465.333333333332
+   },
+   "robustness": null,
+   "axes_measured": 1,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +28,464 B; costs latency (4.9x slower) (robustness still unmeasured)",
+   "own_f1": {}
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "128,64,32",
+   "technique": "qat_int8",
+   "level": null,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 16144.0,
+    "bytes_saved": 32840.0,
+    "per_flow_us": 27.17577777777778,
+    "per_flow_vs_fp32": 0.8341046356576987,
+    "throughput_1024": 320135.1331467626,
+    "peak_rss_kb": 43028.0,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 32798.666666666664
+   },
+   "robustness": {
+    "evade_worse": 0,
+    "unreach_worse": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +32,840 B and 17% faster; no established penalty on any axis",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7558,
+     "after": 0.7408,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9719,
+     "after": 0.9662,
+     "established_drop": true,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8725,
+     "after": 0.8671,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.2,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 5464.0,
+    "bytes_saved": 0.0,
+    "per_flow_us": 21.46411111111111,
+    "per_flow_vs_fp32": 1.001220577221593,
+    "throughput_1024": 2668886.320746647,
+    "peak_rss_kb": 42855.11111111111,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 0.0
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.7546,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9693,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.8435,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.4,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 5464.0,
+    "bytes_saved": 0.0,
+    "per_flow_us": 21.400333333333336,
+    "per_flow_vs_fp32": 0.9982455822101519,
+    "throughput_1024": 2638579.999720736,
+    "peak_rss_kb": 42935.11111111111,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 0.0
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.7543,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9694,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.8426,
+     "established_drop": true,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.6,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 5464.0,
+    "bytes_saved": 0.0,
+    "per_flow_us": 21.527666666666665,
+    "per_flow_vs_fp32": 1.0041852063967576,
+    "throughput_1024": 2656840.83299164,
+    "peak_rss_kb": 42998.666666666664,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 0.0
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.7464,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9683,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.8332,
+     "established_drop": true,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune",
+   "level": 0.8,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 5464.0,
+    "bytes_saved": 0.0,
+    "per_flow_us": 21.406111111111112,
+    "per_flow_vs_fp32": 0.9985150939533487,
+    "throughput_1024": 2664129.664075238,
+    "peak_rss_kb": 43030.666666666664,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 0.0
+   },
+   "robustness": {
+    "evade_worse": 2,
+    "unreach_worse": 2,
+    "n_established_worse": 4,
+    "is_worse": true
+   },
+   "axes_measured": 3,
+   "verdict": "BAD TRADE",
+   "reason": "no size or latency gain; established penalty on robustness",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.7274,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9543,
+     "established_drop": true,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.7871,
+     "established_drop": true,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.2,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 4864.0,
+    "bytes_saved": 600.0,
+    "per_flow_us": 21.249833333333335,
+    "per_flow_vs_fp32": 0.9912253195916898,
+    "throughput_1024": 2586515.2390498524,
+    "peak_rss_kb": 43172.88888888889,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 592.8888888888896
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +600 B but robustness never measured for this variant",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.5867,
+     "established_drop": true,
+     "splits_below_055": 12
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9693,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.8496,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.4,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 4864.0,
+    "bytes_saved": 600.0,
+    "per_flow_us": 21.284777777777776,
+    "per_flow_vs_fp32": 0.9928553473462163,
+    "throughput_1024": 2564435.2004746716,
+    "peak_rss_kb": 43223.555555555555,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 592.8888888888896
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +600 B but robustness never measured for this variant",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.5915,
+     "established_drop": true,
+     "splits_below_055": 12
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9692,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.8477,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.6,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 4864.0,
+    "bytes_saved": 600.0,
+    "per_flow_us": 21.238333333333333,
+    "per_flow_vs_fp32": 0.9906888875643654,
+    "throughput_1024": 2586924.7126526055,
+    "peak_rss_kb": 43261.333333333336,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 592.8888888888896
+   },
+   "robustness": null,
+   "axes_measured": 2,
+   "verdict": "UNRESOLVED",
+   "reason": "gains +600 B but robustness never measured for this variant",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.5863,
+     "established_drop": true,
+     "splits_below_055": 12
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9684,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.8377,
+     "established_drop": true,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "prune_then_int8",
+   "level": 0.8,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 4864.0,
+    "bytes_saved": 600.0,
+    "per_flow_us": 21.296166666666668,
+    "per_flow_vs_fp32": 0.9933865964554024,
+    "throughput_1024": 2586635.411122275,
+    "peak_rss_kb": 43313.77777777778,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 592.8888888888896
+   },
+   "robustness": {
+    "evade_worse": 2,
+    "unreach_worse": 2,
+    "n_established_worse": 4,
+    "is_worse": true
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +600 B; costs robustness",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.5809,
+     "established_drop": true,
+     "splits_below_055": 11
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9542,
+     "established_drop": true,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.7897,
+     "established_drop": true,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8",
+   "level": null,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 4864.0,
+    "bytes_saved": 600.0,
+    "per_flow_us": 21.302,
+    "per_flow_vs_fp32": 0.9936586996576683,
+    "throughput_1024": 2586098.882014556,
+    "peak_rss_kb": 43361.333333333336,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 592.8888888888896
+   },
+   "robustness": {
+    "evade_worse": 2,
+    "unreach_worse": 2,
+    "n_established_worse": 4,
+    "is_worse": true
+   },
+   "axes_measured": 3,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +600 B; costs robustness",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.5858,
+     "established_drop": true,
+     "splits_below_055": 12
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9697,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.853,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "ptq_int8_io",
+   "level": null,
+   "accuracy": null,
+   "cost": {
+    "file_bytes": 4520.0,
+    "bytes_saved": 944.0,
+    "per_flow_us": 152.99388888888888,
+    "per_flow_vs_fp32": 7.136593216078448,
+    "throughput_1024": 2708742.8535288284,
+    "peak_rss_kb": 43682.22222222222,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": true,
+    "bytes_saved_recorded": 947.5555555555557
+   },
+   "robustness": null,
+   "axes_measured": 1,
+   "verdict": "TRADE-OFF",
+   "reason": "gains +944 B; costs latency (7.1x slower) (robustness still unmeasured)",
+   "own_f1": {}
+  },
+  {
+   "family": "keras_mlp",
+   "architecture": "32,16",
+   "technique": "qat_int8",
+   "level": null,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 4248.0,
+    "bytes_saved": 1216.0,
+    "per_flow_us": 21.25588888888889,
+    "per_flow_vs_fp32": 0.9915077886302326,
+    "throughput_1024": 2587358.0000166395,
+    "peak_rss_kb": 43459.11111111111,
+    "measured_on": "Pi pass 1 (LiteRT)",
+    "int8_io_by_design": false,
+    "bytes_saved_recorded": 1187.5555555555557
+   },
+   "robustness": {
+    "evade_worse": 0,
+    "unreach_worse": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "axes_measured": 3,
+   "verdict": "FREE",
+   "reason": "gains +1,216 B; no established penalty on any axis",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.7532,
+     "after": 0.7506,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.9698,
+     "after": 0.9646,
+     "established_drop": true,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.8502,
+     "after": 0.8459,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  },
+  {
+   "family": "logistic_regression",
+   "architecture": "default",
+   "technique": "wq_int8",
+   "level": null,
+   "accuracy": {
+    "is_worse": false,
+    "n_established_worse": 0,
+    "n_direction_cells": 4
+   },
+   "cost": {
+    "file_bytes": 1677.15,
+    "bytes_saved": -148.1500000000001,
+    "per_flow_us": 2181.0041111111113,
+    "per_flow_vs_fp32": 0.9991130972872647,
+    "throughput_1024": 689268.2019192267,
+    "peak_rss_kb": null,
+    "model_rss_kb": 0.4444444444444444,
+    "measured_on": "Pi pass 2 (scikit-learn)",
+    "bytes_saved_recorded": -148.0
+   },
+   "robustness": {
+    "evade_worse": 0,
+    "unreach_worse": 0,
+    "n_established_worse": 0,
+    "is_worse": false
+   },
+   "axes_measured": 3,
+   "verdict": "NOT WORTH IT",
+   "reason": "no size or latency gain, and nothing established against it either",
+   "own_f1": {
+    "Bot-IoT": {
+     "before": 0.5337,
+     "after": 0.5344,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-BoT-IoT": {
+     "before": 0.883,
+     "after": 0.8828,
+     "established_drop": false,
+     "splits_below_055": 0
+    },
+    "NF-ToN-IoT": {
+     "before": 0.7038,
+     "after": 0.7039,
+     "established_drop": false,
+     "splits_below_055": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+accuracy records rerun 1687 recorded 1687 unmatched 0
+  ('decision_tree', 'default', 'ccp') 84 exact 84 mean|dF1| 0.0 max|dF1| 0.0
+  ('decision_tree', 'default', 'fp32') 21 exact 21 mean|dF1| 0.0 max|dF1| 0.0
+  ('keras_mlp', '128,64,32', 'fp32_tflite') 70 exact 24 mean|dF1| 0.0109 max|dF1| 0.2223
+  ('keras_mlp', '128,64,32', 'prune') 280 exact 8 mean|dF1| 0.0407 max|dF1| 0.4041
+  ('keras_mlp', '128,64,32', 'prune_then_int8') 280 exact 10 mean|dF1| 0.0193 max|dF1| 0.2427
+  ('keras_mlp', '128,64,32', 'ptq_int8') 70 exact 22 mean|dF1| 0.0033 max|dF1| 0.0323
+  ('keras_mlp', '128,64,32', 'qat_int8') 70 exact 3 mean|dF1| 0.0263 max|dF1| 0.223
+  ('keras_mlp', '32,16', 'fp32_tflite') 70 exact 34 mean|dF1| 0.0024 max|dF1| 0.0402
+  ('keras_mlp', '32,16', 'prune') 280 exact 20 mean|dF1| 0.0338 max|dF1| 0.6371
+  ('keras_mlp', '32,16', 'prune_then_int8') 280 exact 23 mean|dF1| 0.0243 max|dF1| 0.6286
+  ('keras_mlp', '32,16', 'ptq_int8') 70 exact 28 mean|dF1| 0.002 max|dF1| 0.0362
+  ('keras_mlp', '32,16', 'qat_int8') 70 exact 6 mean|dF1| 0.0091 max|dF1| 0.1401
+  ('logistic_regression', 'default', 'fp32') 21 exact 21 mean|dF1| 0.0 max|dF1| 0.0
+  ('logistic_regression', 'default', 'wq_int8') 21 exact 21 mean|dF1| 0.0 max|dF1| 0.0
+phase 1 matrix 266 of 396 {('keras_mlp', '32,16'): (90, 'exact', 40, 'max', 0.0402), ('keras_mlp', '128,64,32'): (110, 'exact', 29, 'max', 0.2223), ('decision_tree', 'default'): (33, 'exact', 33, 'max', 0.0), ('logistic_regression', 'default'): (33, 'exact', 33, 'max', 0.0)}
+evasion records 19234 recorded 19234 keys equal True
+   no-feedback 14278 exact 14277 max diff 4.1733091837845016e-05
+   16-query 4956 exact 2759 max diff 0.8834303747164317
+margin records 5192 recorded 5192 keys equal True
+   no-feedback 5192 exact 4103 max diff 0.03955078125

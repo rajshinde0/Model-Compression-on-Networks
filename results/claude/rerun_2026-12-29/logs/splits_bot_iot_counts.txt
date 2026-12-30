@@ -1,0 +1,19 @@
+excluding published split 19
+full own mean 0.844 min 0.335 max 0.951 | unseen mean 0.236 <1%: 14  >85%: 5  ==100%: 0
+ccp40 own mean 0.892 min 0.627 max 1.000 | unseen mean 0.347 <1%: 12  >85%: 7  ==100%: 3
+ccp60 own mean 0.989 min 0.872 max 1.000 | unseen mean 0.842 <1%: 3  >85%: 16  ==100%: 16
+ccp80 own mean 0.989 min 0.871 max 1.000 | unseen mean 0.842 <1%: 3  >85%: 16  ==100%: 16
+low unpruned 14 of which 100% at .6 11 never [5, 12, 15]
+ccp40 own rise>0.2 while unseen <0.05 rise [12]
+ccp40 unchanged 15
+own F1 full 0.935 split11 0.9347325703329075 IoT F1 0.73
+all 20
+full own mean 0.802 min 0.001 max 0.951 | unseen mean 0.224 <1%: 15  >85%: 5  ==100%: 0
+ccp40 own mean 0.875 min 0.558 max 1.000 | unseen mean 0.330 <1%: 13  >85%: 7  ==100%: 3
+ccp60 own mean 0.989 min 0.872 max 1.000 | unseen mean 0.850 <1%: 3  >85%: 17  ==100%: 17
+ccp80 own mean 0.990 min 0.871 max 1.000 | unseen mean 0.850 <1%: 3  >85%: 17  ==100%: 17
+low unpruned 15 of which 100% at .6 12 never [5, 12, 15]
+ccp40 own rise>0.2 while unseen <0.05 rise [11, 12]
+ccp40 unchanged 15
+own F1 full 0.935 split11 0.9347325703329075 IoT F1 0.73
+dict_keys(['variant_id', 'family', 'architecture', 'technique', 'level', 'source', 'pool', 'kind', 'seeds', 'seed', 'data_version', 'n_pool_rows', 'n_attack_rows', 'n_benign_rows', 'threshold', 'tau', 'direction', 'eps', 'evasion_rate', 'n_evaded', 'n_detected_at_zero', 'macro_f1', 'roc_auc', 'trivial_baseline', 'pass_rule6', 'label'])

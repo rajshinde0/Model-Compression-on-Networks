@@ -1,0 +1,28 @@
+﻿model,method,bytes_saved,verdict
+Tree,Pruned 0.2,3558.4444444444453,UNRESOLVED
+Tree,Pruned 0.4,7202.8888888888905,TRADE-OFF
+Tree,Pruned 0.6,10900.666666666668,TRADE-OFF
+Tree,Pruned 0.8,14545.111111111113,TRADE-OFF
+Large network,Pruned 0.2,0.0,NOT WORTH IT
+Large network,Pruned 0.4,0.0,NOT WORTH IT
+Large network,Pruned 0.6,0.0,NOT WORTH IT
+Large network,Pruned 0.8,0.0,NOT WORTH IT
+Large network,"Pruned 0.2, then int8",28105.333333333332,UNRESOLVED
+Large network,"Pruned 0.4, then int8",28105.333333333332,UNRESOLVED
+Large network,"Pruned 0.6, then int8",28105.333333333332,UNRESOLVED
+Large network,"Pruned 0.8, then int8",28105.333333333332,FREE
+Large network,int8 after training,28105.333333333332,FREE
+Large network,int8 with int8 input and output,28465.333333333332,TRADE-OFF
+Large network,QAT int8,32798.666666666664,FREE
+Small network,Pruned 0.2,0.0,NOT WORTH IT
+Small network,Pruned 0.4,0.0,NOT WORTH IT
+Small network,Pruned 0.6,0.0,NOT WORTH IT
+Small network,Pruned 0.8,0.0,NOT WORTH IT
+Small network,"Pruned 0.2, then int8",592.8888888888896,UNRESOLVED
+Small network,"Pruned 0.4, then int8",592.8888888888896,UNRESOLVED
+Small network,"Pruned 0.6, then int8",592.8888888888896,UNRESOLVED
+Small network,"Pruned 0.8, then int8",592.8888888888896,FREE
+Small network,int8 after training,592.8888888888896,FREE
+Small network,int8 with int8 input and output,947.5555555555557,TRADE-OFF
+Small network,QAT int8,1187.5555555555557,TRADE-OFF
+Logistic regression,int8 weights,-148.0,NOT WORTH IT

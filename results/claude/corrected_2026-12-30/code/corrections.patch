@@ -1,0 +1,360 @@
+diff -ru '--exclude=__pycache__' '--exclude=models' '--exclude=*.parquet' '--exclude=results_*' '--exclude=*.log' '--exclude=*.csv' '--exclude=*.npz' "/tmp/r2/clean/DOCUMENTATION/Phase 0/frozen/MANIFEST.json" "/tmp/ed/removed/DOCUMENTATION/Phase 0/frozen/MANIFEST.json"
+--- "/tmp/r2/clean/DOCUMENTATION/Phase 0/frozen/MANIFEST.json"	2026-12-28 22:16:37.689668544 +0000
++++ "/tmp/ed/removed/DOCUMENTATION/Phase 0/frozen/MANIFEST.json"	2026-12-30 14:09:51.668526889 +0000
+@@ -1,5 +1,5 @@
+ {
+- "version": "v2.1-2026-09-06",
++ "version": "v2.2-duration-removed",
+  "features": [
+   "proto",
+   "duration",
+@@ -124,5 +124,20 @@
+    "enrichment_applied": false
+   }
+  },
+- "nf_bot_iot_note": "v2.1: resampled from the full 37,763,497-row NF-BoT-IoT-v2 raw release (previously a partial draw of ~993,777 rows that captured only 777 distinct benign). Both classes deduplicated against their FULL population (every row in the 37,763,497-row file streamed and compared, not a subsample) - benign yields 12,084 distinct rows, attack yields only 33,186 distinct rows out of 37,628,460 raw attack rows (99.91% duplicate rate). That attack-side ceiling is a genuine property of this dataset, not an artifact of undersampling: a first attempt using a systematic 1-in-94 attack presample before dedup found only 9,657 distinct rows, which a full-population check then showed was undersampling, not the true ceiling. The final pool is capped at 45,270 rows (12,084 benign + all 33,186 distinct attack rows available), well under the intended 150,000, because no more distinct attack rows exist in the release. Ratio NOT artificially balanced (02_D1_SPEC.md S3 / Rule 12); the resulting pool is 26.69% benign, a large shift from v2.0's 6.07%, driven entirely by the attack-side ceiling."
++ "nf_bot_iot_note": "v2.1: resampled from the full 37,763,497-row NF-BoT-IoT-v2 raw release (previously a partial draw of ~993,777 rows that captured only 777 distinct benign). Both classes deduplicated against their FULL population (every row in the 37,763,497-row file streamed and compared, not a subsample) - benign yields 12,084 distinct rows, attack yields only 33,186 distinct rows out of 37,628,460 raw attack rows (99.91% duplicate rate). That attack-side ceiling is a genuine property of this dataset, not an artifact of undersampling: a first attempt using a systematic 1-in-94 attack presample before dedup found only 9,657 distinct rows, which a full-population check then showed was undersampling, not the true ceiling. The final pool is capped at 45,270 rows (12,084 benign + all 33,186 distinct attack rows available), well under the intended 150,000, because no more distinct attack rows exist in the release. Ratio NOT artificially balanced (02_D1_SPEC.md S3 / Rule 12); the resulting pool is 26.69% benign, a large shift from v2.0's 6.07%, driven entirely by the attack-side ceiling.",
++ "duration_removed_for_sources": [
++  "NF-BoT-IoT",
++  "NF-ToN-IoT"
++ ],
++ "derived_from": "v2.1-2026-09-06",
++ "duration_note": "duration set to 0 in all NF-* pools, then source pools deduplicated again",
++ "file_sha256": {
++  "source_Bot-IoT.parquet": "5faaa74a024650fea95f1976f7475b0fbdf23f2e9f5cea9bdb84d5e83ea8d722",
++  "source_NF-BoT-IoT.parquet": "e9d3cf00d7042093569a3f6496298e9cf881fc4e011e1edb10b2f630adac62ad",
++  "source_NF-ToN-IoT.parquet": "04d7cac71305f56584058d8b1060aaecfbf0a431e5fd6df018d26b2906c5cc87",
++  "target_IoT-23.parquet": "399541e76cceb1fdae97a89ed7212d9b4514288a7ce107a345862055726a2dd4",
++  "target_NF-CIC2018.parquet": "43e75a220e194c5c4e4557114acd393047dadcb5339e1f07190cdd47cfcde646",
++  "target_NF-ToN-IoT.parquet": "7c3fee01611262730971f87df86ec8a38c03785b7c1b11a8c2a7d5405d03f3f6",
++  "target_TON_IoT.parquet": "a8f82ea4a4d2321a379c0330552ed6aff040985c2be39b55ef533c4a1ee352e3"
++ }
+ }
+\ No newline at end of file
+diff -ru '--exclude=__pycache__' '--exclude=models' '--exclude=*.parquet' '--exclude=results_*' '--exclude=*.log' '--exclude=*.csv' '--exclude=*.npz' "/tmp/r2/clean/DOCUMENTATION/Phase 1/scripts/harness.py" "/tmp/ed/removed/DOCUMENTATION/Phase 1/scripts/harness.py"
+--- "/tmp/r2/clean/DOCUMENTATION/Phase 1/scripts/harness.py"	2026-12-28 22:16:38.413988790 +0000
++++ "/tmp/ed/removed/DOCUMENTATION/Phase 1/scripts/harness.py"	2026-12-30 14:09:51.656721025 +0000
+@@ -69,6 +69,22 @@
+     return pd.read_parquet(FROZEN / f'{kind}_{name}.parquet')
+ 
+ 
++def duration_removed(source):
++    """True if `duration` is withheld from every model trained on `source` (see MANIFEST.json)."""
++    return source in json.load(open(FROZEN / 'MANIFEST.json')).get('duration_removed_for_sources', [])
++
++
++def prep_for(source, base):
++    """Preprocessing for a model trained on `source`. Where duration is removed it is pinned to 0 here as well
++    as in the data. Without this, a perturbed duration would reach input weights that training never touched."""
++    if not duration_removed(source):
++        return base
++
++    def prep(d):
++        return base(d.assign(duration=0.0))
++    return prep
++
++
+ def trivial_baseline(y):
+     return max(f1_score(y, np.ones_like(y), average='macro', zero_division=0),
+                f1_score(y, np.zeros_like(y), average='macro', zero_division=0))
+@@ -166,6 +182,8 @@
+ 
+     base_model_id = make_base_model_id(family, source_name, architecture, seeds)
+     scaler = None
++    if duration_removed(source_name):
++        assert not df.duration.any(), 'duration is marked removed but is still in the source pool'
+ 
+     if family == 'decision_tree':
+         X_train, X_calib = treeprep(d_train), treeprep(d_calib)
+@@ -204,7 +222,7 @@
+ 
+     tm = TrainedModel(family=family, source=source_name, architecture=architecture, seeds=seeds,
+                        base_model_id=base_model_id, n_params=n_params, model=model,
+-                       prep_fn=prep_fn, scaler=scaler, calib_threshold=calib_threshold,
++                       prep_fn=prep_for(source_name, prep_fn), scaler=scaler, calib_threshold=calib_threshold,
+                        data_version=data_version())
+     if save:
+         persist_model(tm)
+diff -ru '--exclude=__pycache__' '--exclude=models' '--exclude=*.parquet' '--exclude=results_*' '--exclude=*.log' '--exclude=*.csv' '--exclude=*.npz' "/tmp/r2/clean/DOCUMENTATION/Phase 2/scripts/compression_sweep.py" "/tmp/ed/removed/DOCUMENTATION/Phase 2/scripts/compression_sweep.py"
+--- "/tmp/r2/clean/DOCUMENTATION/Phase 2/scripts/compression_sweep.py"	2026-12-28 22:16:38.545988798 +0000
++++ "/tmp/ed/removed/DOCUMENTATION/Phase 2/scripts/compression_sweep.py"	2026-12-30 14:09:51.657146882 +0000
+@@ -136,7 +136,7 @@
+ 
+ # ---------------------------------------------------------------- MLP context
+ 
+-def load_mlp_context(source, seed, cfg_key='mlp'):
++def load_mlp_context(source, seed, cfg_key='mlp', split=None):
+     """Load the EXISTING fp32 parent and reproduce its exact training/calibration split.
+ 
+     No retraining. The split is deterministic given SPLIT_SEED, so these arrays are the same ones
+@@ -145,9 +145,10 @@
+     cfg_key selects which MLP arm: 'mlp' = the (128,64,32) compression subject,
+     'mlp_reference' = the (32,16) accuracy reference (optional arm, spec §7).
+     """
++    split = SPLIT_SEED if split is None else split
+     arch = CONFIG[cfg_key]['architecture']
+     hidden = tuple(CONFIG[cfg_key]['hidden_sizes'])
+-    seeds = {'sample': SAMPLE_SEED, 'split': SPLIT_SEED, 'model': seed}
++    seeds = {'sample': SAMPLE_SEED, 'split': split, 'model': seed}
+     base_id = h.make_base_model_id('keras_mlp', source, arch, seeds)
+     parent_path = h.MODELS_DIR / f'{base_id}.keras'
+     if not parent_path.exists():
+@@ -157,7 +158,7 @@
+     y = df.y.values.astype(int)
+     idx = np.arange(len(df))
+     idx_tr, idx_cal = train_test_split(idx, test_size=h.CALIB_FRACTION,
+-                                        random_state=SPLIT_SEED, stratify=y)
++                                        random_state=split, stratify=y)
+     d_tr, d_cal = df.iloc[idx_tr], df.iloc[idx_cal]
+     Xn_tr = h.smoothfeat(d_tr)
+     scaler = StandardScaler().fit(Xn_tr)
+@@ -324,8 +325,9 @@
+ 
+ # ---------------------------------------------------------------- sklearn families
+ 
+-def load_sklearn_context(family, source, seed):
+-    seeds = {'sample': SAMPLE_SEED, 'split': SPLIT_SEED, 'model': seed}
++def load_sklearn_context(family, source, seed, split=None):
++    split = SPLIT_SEED if split is None else split
++    seeds = {'sample': SAMPLE_SEED, 'split': split, 'model': seed}
+     base_id = h.make_base_model_id(family, source, 'default', seeds)
+     path = h.MODELS_DIR / f'{base_id}.joblib'
+     if not path.exists():
+@@ -335,14 +337,25 @@
+     df = h.load_pool('source', source)
+     y = df.y.values.astype(int)
+     idx = np.arange(len(df))
+-    idx_tr, _ = train_test_split(idx, test_size=h.CALIB_FRACTION,
+-                                  random_state=SPLIT_SEED, stratify=y)
++    idx_tr, idx_cal = train_test_split(idx, test_size=h.CALIB_FRACTION,
++                                        random_state=split, stratify=y)
+     d_tr = df.iloc[idx_tr]
+-    return {'base_id': base_id, 'parent_path': path, 'source': source, 'seeds': seeds,
++    return {'family': family, 'd_calib': df.iloc[idx_cal], 'y_calib': y[idx_cal],
++            'base_id': base_id, 'parent_path': path, 'source': source, 'seeds': seeds,
+             'model': blob['model'], 'scaler': blob.get('scaler'),
+             'd_train': d_tr, 'y_train': y[idx_tr]}
+ 
+ 
++def sklearn_threshold(model, ctx):
++    """Source-calibrated threshold on THIS variant's own outputs, as variant_threshold() does for the MLPs.
++    These rows used to be written without one, and the loaders then fell back to 0.5 without saying so."""
++    if ctx['family'] == 'decision_tree':
++        X = h.treeprep(ctx['d_calib'])
++    else:
++        X = ctx['scaler'].transform(h.smoothfeat(ctx['d_calib']))
++    return round(h.source_calibrated_threshold(ctx['y_calib'], h.predict_proba(model, ctx['family'], X)), 4)
++
++
+ def sweep_lr(records):
+     cfg = CONFIG['logistic_regression']
+     if not cfg['techniques']['wq_int8']['enabled']:
+@@ -365,6 +378,7 @@
+                 'macs_dense': int(model.coef_.size), 'macs_nonzero': int(model.coef_.size),
+                 'file_bytes': ctx['parent_path'].stat().st_size,
+                 'file_bytes_note': 'joblib container; dominated by pickle overhead, not weights',
++                'source_calibrated_threshold': sklearn_threshold(model, ctx),
+                 'io_dtype': 'float64', 'representative_dataset_used': False,
+                 'artifact': ctx['parent_path'].name + ' (Phase 1, read-only)',
+             })
+@@ -397,6 +411,7 @@
+                 'file_bytes': out.stat().st_size,
+                 'file_bytes_note': 'joblib container; the meaningful figure is weights_bytes_theoretical',
+                 'quant_scale': float(scale),
++                'source_calibrated_threshold': sklearn_threshold(qmodel, ctx),
+                 'io_dtype': 'float64 (dequantized at inference)',
+                 'representative_dataset_used': False,
+                 'artifact': out.name,
+@@ -424,6 +439,7 @@
+                 'data_version': h.data_version(),
+                 'node_count': int(n0), 'max_depth_actual': int(parent.tree_.max_depth),
+                 'ccp_alpha': 0.0, 'node_reduction_measured': 0.0,
++                'source_calibrated_threshold': sklearn_threshold(parent, ctx),
+                 'file_bytes': ctx['parent_path'].stat().st_size,
+                 'macs_dense': None, 'macs_nonzero': None,
+                 'macs_note': 'not applicable to trees; comparisons per inference ~ max_depth',
+@@ -455,6 +471,7 @@
+                     'max_depth_actual': int(tree.tree_.max_depth),
+                     'ccp_alpha': float(a),
+                     'node_reduction_measured': round(float(red), 6),
++                    'source_calibrated_threshold': sklearn_threshold(tree, ctx),
+                     'file_bytes': out.stat().st_size,
+                     'macs_dense': None, 'macs_nonzero': None,
+                     'macs_note': 'not applicable to trees; comparisons per inference ~ max_depth',
+diff -ru '--exclude=__pycache__' '--exclude=models' '--exclude=*.parquet' '--exclude=results_*' '--exclude=*.log' '--exclude=*.csv' '--exclude=*.npz' "/tmp/r2/clean/DOCUMENTATION/Phase 2/scripts/sweep_config.json" "/tmp/ed/removed/DOCUMENTATION/Phase 2/scripts/sweep_config.json"
+--- "/tmp/r2/clean/DOCUMENTATION/Phase 2/scripts/sweep_config.json"	2026-12-28 22:16:38.551221619 +0000
++++ "/tmp/ed/removed/DOCUMENTATION/Phase 2/scripts/sweep_config.json"	2026-12-30 14:09:51.668705342 +0000
+@@ -1,6 +1,6 @@
+ {
+  "_comment": "Single config file driving the whole Phase 2 sweep (plan requirement). Edit this, not the script. Spec: ../01_COMPRESSION_SWEEP_SPEC.md",
+- "data_version_expected": "v2.1-2026-09-06",
++ "data_version_expected": "v2.2-duration-removed",
+  "seeds_triple": { "sample": 7, "split": 11 },
+ 
+  "sources": ["Bot-IoT", "NF-BoT-IoT", "NF-ToN-IoT"],
+diff -ru '--exclude=__pycache__' '--exclude=models' '--exclude=*.parquet' '--exclude=results_*' '--exclude=*.log' '--exclude=*.csv' '--exclude=*.npz' "/tmp/r2/clean/DOCUMENTATION/Phase 3/scripts/phase3_crosseval.py" "/tmp/ed/removed/DOCUMENTATION/Phase 3/scripts/phase3_crosseval.py"
+--- "/tmp/r2/clean/DOCUMENTATION/Phase 3/scripts/phase3_crosseval.py"	2026-12-28 22:16:38.554517648 +0000
++++ "/tmp/ed/removed/DOCUMENTATION/Phase 3/scripts/phase3_crosseval.py"	2026-12-30 14:09:51.657270589 +0000
+@@ -74,10 +74,10 @@
+ _mlp_ctx = {}
+ 
+ 
+-def mlp_ctx(source, seed, cfg_key):
+-    k = (source, seed, cfg_key)
++def mlp_ctx(source, seed, cfg_key, split):
++    k = (source, seed, cfg_key, split)
+     if k not in _mlp_ctx:
+-        _mlp_ctx[k] = cs.load_mlp_context(source, seed, cfg_key)
++        _mlp_ctx[k] = cs.load_mlp_context(source, seed, cfg_key, split)
+     return _mlp_ctx[k]
+ 
+ 
+@@ -116,7 +116,7 @@
+         cfg_key = ARCH_TO_CFGKEY.get(v['architecture'])
+         if cfg_key is None:
+             return None, f'unknown architecture {v["architecture"]}'
+-        ctx = mlp_ctx(src, seeds['model'], cfg_key)
++        ctx = mlp_ctx(src, seeds['model'], cfg_key, seeds['split'])
+         model = TFLiteAdapter(path.read_bytes())
+         prep, scaler = h.smoothfeat, ctx['scaler']
+     elif fam == 'logistic_regression':
+@@ -130,13 +130,13 @@
+ 
+     thr = v.get('source_calibrated_threshold')
+     if thr is None or (isinstance(thr, float) and np.isnan(thr)):
+-        thr = 0.5
++        raise ValueError('no source-calibrated threshold stored for {}'.format(v['variant_id']))
+ 
+     tm = h.TrainedModel(
+         family='keras_mlp' if fam == 'keras_mlp' else fam,
+         source=src, architecture=v['architecture'], seeds=seeds,
+         base_model_id=v['variant_id'], n_params=v.get('params_total') or 0,
+-        model=model, prep_fn=prep, scaler=scaler,
++        model=model, prep_fn=h.prep_for(src, prep), scaler=scaler,
+         calib_threshold=float(thr), data_version=v['data_version'])
+     return tm, None
+ 
+diff -ru '--exclude=__pycache__' '--exclude=models' '--exclude=*.parquet' '--exclude=results_*' '--exclude=*.log' '--exclude=*.csv' '--exclude=*.npz' /tmp/r2/clean/DOCUMENTATION/Security/scripts/evasion_analyse.py /tmp/ed/removed/DOCUMENTATION/Security/scripts/evasion_analyse.py
+--- /tmp/r2/clean/DOCUMENTATION/Security/scripts/evasion_analyse.py	2026-12-28 22:16:38.609156926 +0000
++++ /tmp/ed/removed/DOCUMENTATION/Security/scripts/evasion_analyse.py	2026-12-30 14:09:51.657571707 +0000
+@@ -221,15 +221,19 @@
+ 
+ 
+ def gap(cells):
+-    by = defaultdict(dict)
++    # one row per UNSEEN network. Keying by source alone kept only one of Bot-IoT's two.
++    same, cross = {}, []
+     for c in cells:
+-        by[(c['family'], c['architecture'], c['technique'], c['level'],
+-            c['source'], c['threshold'])][c['kind']] = c
++        k = (c['family'], c['architecture'], c['technique'], c['level'], c['source'], c['threshold'])
++        if c['kind'] == 'same':
++            same[k] = c
++        else:
++            cross.append((k, c))
+     out = []
+-    for k, kinds in by.items():
+-        if 'same' not in kinds or 'cross' not in kinds:
++    for k, x in cross:
++        if k not in same:
+             continue
+-        s_, x = kinds['same'], kinds['cross']
++        s_ = same[k]
+         g = x['mean_d_evade'] - s_['mean_d_evade']
+         mc = None
+         if s_['mde_conservative'] is not None and x['mde_conservative'] is not None:
+diff -ru '--exclude=__pycache__' '--exclude=models' '--exclude=*.parquet' '--exclude=results_*' '--exclude=*.log' '--exclude=*.csv' '--exclude=*.npz' /tmp/r2/clean/DOCUMENTATION/Security/scripts/margin_analyse.py /tmp/ed/removed/DOCUMENTATION/Security/scripts/margin_analyse.py
+--- /tmp/r2/clean/DOCUMENTATION/Security/scripts/margin_analyse.py	2026-12-28 22:16:38.609156926 +0000
++++ /tmp/ed/removed/DOCUMENTATION/Security/scripts/margin_analyse.py	2026-12-30 14:09:51.657744019 +0000
+@@ -206,15 +206,20 @@
+ 
+ def gap_reach(cells):
+     """d_unreach_gap = d_unreach(cross) - d_unreach(same)."""
+-    by = defaultdict(dict)
++    # one row per UNSEEN network. Keying by source alone kept only one of Bot-IoT's two.
++    same, cross = {}, []
+     for c in cells:
+-        by[(c['family'], c['architecture'], c['technique'], c['level'],
+-            c['source'], c['direction'], c['threshold'])][c['kind']] = c
++        key = (c['family'], c['architecture'], c['technique'], c['level'],
++               c['source'], c['direction'], c['threshold'])
++        if c['kind'] == 'same':
++            same[key] = c
++        else:
++            cross.append((key, c))
+     out = []
+-    for key, kinds in by.items():
+-        if 'same' not in kinds or 'cross' not in kinds:
++    for key, x in cross:
++        if key not in same:
+             continue
+-        s_, x = kinds['same'], kinds['cross']
++        s_ = same[key]
+         g = x['mean_d_unreach'] - s_['mean_d_unreach']
+         mc = None
+         if s_['mde_conservative'] is not None and x['mde_conservative'] is not None:
+@@ -307,16 +312,20 @@
+ 
+ def gap(paired_cells_list):
+     """d_margin_gap = d_margin(cross) - d_margin(same). Spec section 5.3."""
+-    by = defaultdict(dict)
++    # one row per UNSEEN network. Keying by source alone kept only one of Bot-IoT's two.
++    same, cross = {}, []
+     for c in paired_cells_list:
+         key = (c['family'], c['architecture'], c['technique'], c['level'],
+                c['source'], c['direction'], c['threshold'])
+-        by[key][c['kind']] = c
++        if c['kind'] == 'same':
++            same[key] = c
++        else:
++            cross.append((key, c))
+     out = []
+-    for key, kinds in by.items():
+-        if 'same' not in kinds or 'cross' not in kinds:
++    for key, x in cross:
++        if key not in same:
+             continue
+-        s, x = kinds['same'], kinds['cross']
++        s = same[key]
+         g = x['mean_d_margin'] - s['mean_d_margin']
+         # conservative: a difference of two independent means
+         mc = None
+diff -ru '--exclude=__pycache__' '--exclude=models' '--exclude=*.parquet' '--exclude=results_*' '--exclude=*.log' '--exclude=*.csv' '--exclude=*.npz' /tmp/r2/clean/DOCUMENTATION/Security/scripts/margin_driver.py /tmp/ed/removed/DOCUMENTATION/Security/scripts/margin_driver.py
+--- /tmp/r2/clean/DOCUMENTATION/Security/scripts/margin_driver.py	2026-12-28 22:16:38.609156926 +0000
++++ /tmp/ed/removed/DOCUMENTATION/Security/scripts/margin_driver.py	2026-12-30 14:09:51.657430538 +0000
+@@ -120,10 +120,10 @@
+ _ctx = {}
+ 
+ 
+-def mlp_ctx(source, seed, cfg_key):
+-    k = (source, seed, cfg_key)
++def mlp_ctx(source, seed, cfg_key, split):
++    k = (source, seed, cfg_key, split)
+     if k not in _ctx:
+-        _ctx[k] = cs.load_mlp_context(source, seed, cfg_key)
++        _ctx[k] = cs.load_mlp_context(source, seed, cfg_key, split)
+     return _ctx[k]
+ 
+ 
+@@ -173,7 +173,7 @@
+         if cfg is None:
+             return None, 'unknown architecture {}'.format(v['architecture'])
+         model = CachedTFLiteAdapter(path.read_bytes())
+-        prep, scaler = h.smoothfeat, mlp_ctx(src, seeds['model'], cfg)['scaler']
++        prep, scaler = h.smoothfeat, mlp_ctx(src, seeds['model'], cfg, seeds['split'])['scaler']
+     elif fam == 'logistic_regression':
+         import joblib
+         blob = joblib.load(path)
+@@ -186,10 +186,10 @@
+         return None, 'unknown family {}'.format(fam)
+     thr = v.get('source_calibrated_threshold')
+     if thr is None or (isinstance(thr, float) and np.isnan(thr)):
+-        thr = 0.5
++        raise ValueError('no source-calibrated threshold stored for {}'.format(v['variant_id']))
+     tm = h.TrainedModel(family=fam, source=src, architecture=v['architecture'], seeds=seeds,
+                         base_model_id=v['variant_id'], n_params=v.get('params_total') or 0,
+-                        model=model, prep_fn=prep, scaler=scaler,
++                        model=model, prep_fn=h.prep_for(src, prep), scaler=scaler,
+                         calib_threshold=float(thr), data_version=v['data_version'])
+     return tm, None
+ 

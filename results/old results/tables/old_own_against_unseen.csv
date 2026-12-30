@@ -1,0 +1,73 @@
+﻿measure,model,method,trained_on,unseen,threshold,change_own,change_unseen,established
+evasion,Large network,"Pruned 0.8, then int8",NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.2396,0.2986,False
+evasion,Large network,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.2469,0.3017,False
+evasion,Small network,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0287,0.0057,False
+evasion,Small network,"Pruned 0.8, then int8",NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0304,0.0002,False
+evasion,Tree,Pruned 0.6,Bot-IoT,TON_IoT,fixed_0.5,0.9066,0.9318,False
+evasion,Tree,Pruned 0.8,Bot-IoT,TON_IoT,fixed_0.5,0.9066,0.9318,False
+evasion,Small network,QAT int8,Bot-IoT,TON_IoT,fixed_0.5,-0.0,0.0197,False
+evasion,Logistic regression,int8 weights,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0005,0.0,False
+evasion,Logistic regression,int8 weights,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.0,0.0,False
+evasion,Large network,int8 after training,Bot-IoT,IoT-23,fixed_0.5,0.0,-0.0001,False
+evasion,Logistic regression,int8 weights,Bot-IoT,IoT-23,fixed_0.5,0.0003,0.0,False
+evasion,Small network,int8 after training,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.002,-0.0035,False
+evasion,Large network,int8 after training,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0037,-0.0061,False
+evasion,Large network,QAT int8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.05,0.046,False
+evasion,Small network,int8 after training,Bot-IoT,TON_IoT,fixed_0.5,0.0,-0.0072,False
+evasion,Large network,int8 after training,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.0004,-0.01,False
+evasion,Tree,Pruned 0.4,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.0035,-0.0073,False
+evasion,Large network,QAT int8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.1755,0.1624,False
+evasion,Small network,QAT int8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0255,0.0119,False
+evasion,Tree,Pruned 0.4,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0159,0.0001,True
+evasion,Small network,int8 after training,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.0123,-0.0353,False
+evasion,Tree,Pruned 0.6,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.0012,-0.0408,False
+evasion,Small network,QAT int8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.2464,0.1897,False
+evasion,Tree,Pruned 0.6,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0602,-0.0003,False
+evasion,Large network,"Pruned 0.8, then int8",NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0844,0.0222,False
+evasion,Large network,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0926,0.0214,False
+evasion,Tree,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.1853,0.0077,True
+evasion,Small network,"Pruned 0.8, then int8",NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.2398,0.056,False
+evasion,Small network,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.2449,0.0607,False
+evasion,Small network,"Pruned 0.8, then int8",Bot-IoT,TON_IoT,fixed_0.5,-0.1777,-0.3842,False
+evasion,Small network,Pruned 0.8,Bot-IoT,TON_IoT,fixed_0.5,-0.1651,-0.3897,False
+evasion,Large network,QAT int8,Bot-IoT,IoT-23,fixed_0.5,-0.0363,-0.4991,False
+evasion,Tree,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.1194,-0.6037,True
+evasion,Large network,"Pruned 0.8, then int8",Bot-IoT,IoT-23,fixed_0.5,-0.0411,-0.5618,False
+evasion,Large network,Pruned 0.8,Bot-IoT,IoT-23,fixed_0.5,-0.0292,-0.5724,False
+evasion,Tree,Pruned 0.4,Bot-IoT,IoT-23,fixed_0.5,0.5561,0.0001,True
+cannot be evaded,Small network,"Pruned 0.8, then int8",NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0419,-0.0007,False
+cannot be evaded,Small network,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0357,-0.0048,False
+cannot be evaded,Small network,QAT int8,Bot-IoT,TON_IoT,fixed_0.5,-0.0002,-0.0084,False
+cannot be evaded,Small network,int8 after training,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0062,0.0032,False
+cannot be evaded,Logistic regression,int8 weights,Bot-IoT,IoT-23,fixed_0.5,0.0002,0.0005,False
+cannot be evaded,Large network,int8 after training,Bot-IoT,IoT-23,fixed_0.5,-0.0006,0.0005,False
+cannot be evaded,Logistic regression,int8 weights,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.0011,0.0,False
+cannot be evaded,Small network,int8 after training,Bot-IoT,IoT-23,fixed_0.5,-0.0008,0.0006,False
+cannot be evaded,Logistic regression,int8 weights,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0015,0.0,False
+cannot be evaded,Large network,int8 after training,NF-ToN-IoT,NF-CIC2018,fixed_0.5,0.0024,0.0044,False
+cannot be evaded,Large network,QAT int8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0548,-0.0446,False
+cannot be evaded,Tree,Pruned 0.4,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0129,-0.0003,False
+cannot be evaded,Large network,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.3076,-0.2932,False
+cannot be evaded,Tree,Pruned 0.4,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.0083,0.0065,False
+cannot be evaded,Large network,"Pruned 0.8, then int8",NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.3087,-0.2927,False
+cannot be evaded,Small network,QAT int8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0299,-0.0132,False
+cannot be evaded,Large network,QAT int8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.2209,-0.2003,False
+cannot be evaded,Large network,int8 after training,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.0039,0.019,False
+cannot be evaded,Small network,int8 after training,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.0059,0.0183,False
+cannot be evaded,Tree,Pruned 0.6,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.0054,0.0189,False
+cannot be evaded,Tree,Pruned 0.6,Bot-IoT,TON_IoT,fixed_0.5,-0.9588,-0.9209,False
+cannot be evaded,Tree,Pruned 0.8,Bot-IoT,TON_IoT,fixed_0.5,-0.9588,-0.9209,False
+cannot be evaded,Tree,Pruned 0.6,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0532,0.0,False
+cannot be evaded,Large network,"Pruned 0.8, then int8",NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0887,-0.0218,False
+cannot be evaded,Large network,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.0909,-0.0214,False
+cannot be evaded,Small network,QAT int8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.3414,-0.2603,False
+cannot be evaded,Small network,Pruned 0.8,Bot-IoT,TON_IoT,fixed_0.5,0.1458,0.3038,False
+cannot be evaded,Small network,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.2526,-0.0806,False
+cannot be evaded,Tree,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,fixed_0.5,-0.18,-0.0078,True
+cannot be evaded,Small network,"Pruned 0.8, then int8",NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,-0.2529,-0.0806,False
+cannot be evaded,Small network,"Pruned 0.8, then int8",Bot-IoT,TON_IoT,fixed_0.5,0.1622,0.3738,False
+cannot be evaded,Large network,"Pruned 0.8, then int8",Bot-IoT,IoT-23,fixed_0.5,0.0182,0.4535,False
+cannot be evaded,Large network,Pruned 0.8,Bot-IoT,IoT-23,fixed_0.5,0.0134,0.4746,False
+cannot be evaded,Tree,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,fixed_0.5,0.1157,0.6079,True
+cannot be evaded,Large network,QAT int8,Bot-IoT,IoT-23,fixed_0.5,0.0335,0.5335,False
+cannot be evaded,Tree,Pruned 0.4,Bot-IoT,IoT-23,fixed_0.5,-0.8695,-0.0003,True

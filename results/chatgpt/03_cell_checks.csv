@@ -1,0 +1,751 @@
+﻿version,metric,source,target,family,architecture,technique,level,threshold,tolerance,Claude,local,value_result,Claude_floor,local_floor,floor_result,Claude_above,local_above,above_result,explanation
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.2,,0.001,-0.0005,-0.0004999999999999449,match,,0.0035167999999996128,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.2,,0.001,-0.0003,-0.000300000000000004,match,,0.00366040149346147,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.2,,0.001,-0.0006,-0.000600000000000008,match,,0.0030456381400287783,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,,0.001,0.0194,0.019399999999999973,match,,0.0017583999999998064,not provided,True,True,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,,0.001,0.009,0.009000000000000064,match,,0.00710648899340145,not provided,True,True,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,,0.001,-0.0008,-0.0008333333333333156,match,,0.002930666666666995,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,,0.001,0.0275,0.027466666666666712,match,,0.005861333333333338,not provided,True,True,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,,0.001,0.0049,0.0049000000000000155,match,,0.00710648899340145,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,,0.001,0.0081,0.008099999999999996,match,,0.01585812953072682,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,,0.001,0.0228,0.022833333333333334,match,,0.006447466666666607,not provided,True,True,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,,0.001,-0.0052,-0.005200000000000038,match,,0.00710648899340145,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,,0.001,-0.0019,-0.0018666666666666092,match,,0.013519238710979594,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.2,,0.001,-0.0003,-0.0002666666666666743,match,,0.0023445333333334006,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.2,,0.001,-0.0015,-0.0014666666666666532,match,,0.0005861333333335942,not provided,True,True,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.2,,0.001,0.0003,0.0002666666666667113,match,,0.003101526070250801,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,,0.001,-0.0162,-0.0161666666666667,match,,0.0023445333333334006,not provided,True,True,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,,0.001,-0.0071,-0.007066666666666592,match,,0.0005861333333335942,not provided,True,True,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,,0.001,-0.0111,-0.011133333333333365,match,,0.003101526070250801,not provided,True,True,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,,0.001,-0.0201,-0.020133333333333375,match,,0.006447466666666281,not provided,True,True,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,,0.001,-0.0107,-0.010733333333333298,match,,0.0005861333333339196,not provided,True,True,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,,0.001,-0.0171,-0.017133333333333372,match,,0.003101526070250801,not provided,True,True,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,,0.001,0.0111,0.011133333333333292,match,,0.0023445333333334006,not provided,True,True,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,,0.001,-0.0195,-0.01953333333333333,match,,0.0005861333333339196,not provided,True,True,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,,0.001,0.0124,0.012366666666666712,match,,0.003101526070250801,not provided,True,True,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,,0.001,0.0005,0.0004999999999999449,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,,0.001,0.0005,0.000500000000000056,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,,0.001,-0.0006,-0.0005999999999999339,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,fp32,,,0.001,0.0,0.0,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,,0.001,0.0032,0.0031999999999999806,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,,0.001,-0.0004,-0.00040000000000006697,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,,0.001,-0.0004,-0.00039999999999995595,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,,0.02,0.0012,0.0012400000000000189,match,,0.003538652850111193,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,,0.02,-0.0104,-0.010766666666666683,match,,0.06561552582017312,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,,0.02,0.0105,0.04876666666666668,mismatch,,0.8593578230366932,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,,0.02,0.0012,0.0011699999999999987,match,,0.12110076651165513,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,,0.02,-0.0041,0.002566666666666643,match,,0.05568266666666704,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,,0.02,0.0062,-0.02059999999999995,mismatch,,0.45899629415358073,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.2,,0.02,0.0516,0.051590000000000004,match,,0.09999141556882572,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.2,,0.02,-0.0041,0.005500000000000005,match,,0.10667465639810358,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.2,,0.02,0.0029,0.009533333333333319,match,,0.17647286202871068,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.2,,0.02,0.0608,0.06082999999999998,match,,0.10540494230241008,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.2,,0.02,-0.0111,-0.00999999999999999,match,,0.08314833836078767,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.2,,0.02,0.0014,0.011233333333333354,match,,0.17829728976206466,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.4,,0.02,0.0339,0.03387000000000003,match,,0.1542963572971909,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.4,,0.02,-0.0045,0.0014666666666666717,match,,0.09700639475425263,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.4,,0.02,-0.0205,-0.04056666666666664,mismatch,,0.9606263997057845,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.4,,0.02,0.0522,0.05222999999999998,match,,0.10464544119392111,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.4,,0.02,-0.0153,-0.012466666666666662,match,,0.04053653384908286,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.4,,0.02,-0.02,0.009466666666666698,mismatch,,0.19238838964238741,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.6,,0.02,0.0275,0.027510000000000017,match,,0.16506710513776393,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.6,,0.02,-0.0051,0.0007666666666666747,match,,0.1026436452346558,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.6,,0.02,0.0002,0.01790000000000001,match,,0.1782529666833433,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.6,,0.02,0.0324,0.03242000000000002,match,,0.17396292837049623,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.6,,0.02,-0.0153,-0.01563333333333335,match,,0.09623838130568226,not provided,True,False,mismatch,N F
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.6,,0.02,-0.0062,0.05186666666666669,mismatch,,0.6858942184143692,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,,0.02,-0.0179,-0.017939999999999977,match,,0.13069997682874163,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,,0.02,-0.0182,-0.005166666666666671,match,,0.06292135190805903,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,,0.02,-0.0113,0.012166666666666659,mismatch,,0.17212072549375887,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,,0.02,-0.0097,-0.009699999999999981,match,,0.14184538444647407,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,,0.02,-0.0407,-0.03980000000000002,match,,0.7957616485762896,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,,0.02,-0.0129,0.010999999999999973,mismatch,,0.1920228621410827,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,,0.02,0.0093,0.009319999999999995,match,,0.021676236007720562,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,,0.02,0.0022,0.002366666666666665,match,,0.06711418628986744,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,,0.02,0.0274,0.03373333333333332,match,,0.2948827421385741,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,,0.02,-0.0716,-0.07164000000000001,match,,0.10442953363255815,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,,0.02,-0.0478,-0.07280000000000002,mismatch,,0.43440784739087485,not provided,True,False,mismatch,N F
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,,0.02,-0.0541,-0.015966666666666723,mismatch,,0.46171125659695417,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.2,,0.02,-0.0566,-0.056610000000000014,match,,0.08019122571853862,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.2,,0.02,-0.0283,-0.031066666666666687,match,,0.3341057687460737,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.2,,0.02,-0.0545,-0.033999999999999996,mismatch,,0.09438202786208867,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.2,,0.02,-0.0365,-0.03647999999999999,match,,0.06970104204998946,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.2,,0.02,-0.0219,-0.023966666666666653,match,,0.30544633445128294,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.2,,0.02,-0.039,-0.010466666666666699,mismatch,,0.37336417288356855,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.4,,0.02,-0.0188,-0.018829999999999993,match,,0.06752698695139896,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.4,,0.02,-0.0305,-0.05513333333333337,mismatch,,0.6434128994691296,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.4,,0.02,-0.0345,-0.04646666666666673,match,,0.21642214362679707,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.4,,0.02,-0.0071,-0.007109999999999961,match,,0.07884800107833805,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.4,,0.02,-0.0217,-0.03143333333333335,match,,0.49060130300603444,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.4,,0.02,-0.0132,0.011600000000000018,mismatch,,0.38944094281233516,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.6,,0.02,-0.0502,-0.05017999999999997,match,,0.08184820116429192,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.6,,0.02,-0.0237,-0.03620000000000001,match,,0.36676587882415385,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.6,,0.02,-0.013,-0.03166666666666673,match,,0.2786464551026939,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.6,,0.02,-0.0405,-0.040500000000000015,match,,0.0734397100142423,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.6,,0.02,-0.0132,-0.04666666666666667,mismatch,,0.44835330586856564,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.6,,0.02,-0.0026,0.015099999999999966,match,,0.2693969802806266,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,,0.02,-0.041,-0.04095000000000001,match,,0.0656693127395742,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,,0.02,-0.0027,-0.022466666666666708,match,,0.3712130989646668,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,,0.02,-0.0468,-0.034999999999999996,match,,0.3527962777285119,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,,0.02,-0.0418,-0.041849999999999984,match,,0.07143628070659898,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,,0.02,-0.0091,-0.03933333333333333,mismatch,,0.3787714053836232,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,,0.02,-0.025,0.009999999999999972,mismatch,,0.33370707467622,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,,0.02,-0.0271,-0.02712,match,,0.10073192061279483,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,,0.02,-0.0189,-0.007333333333333321,match,,0.060822454726012644,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,,0.02,0.0106,0.03913333333333332,mismatch,,0.6652644318283206,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,,0.02,-0.019,-0.018990000000000007,match,,0.05279104182887092,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,,0.02,-0.0064,0.003999999999999966,match,,0.06866771515057195,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,,0.02,-0.0065,-0.00556666666666672,match,,0.03381334060147169,not provided,True,False,mismatch,N F
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.2,,0.02,0.0055,0.005519999999999997,match,,0.08573397150128055,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.2,,0.02,-0.0004,-0.0002666666666666373,match,,0.11068301997598559,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.2,,0.02,0.0018,0.007166666666666617,match,,0.053962479214275716,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.2,,0.02,-0.0089,-0.008890000000000009,match,,0.0436559888470024,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.2,,0.02,-0.0442,-0.011799999999999958,mismatch,,0.05519621054432368,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.2,,0.02,0.0029,0.005399999999999998,match,,0.07709603150080645,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.4,,0.02,-0.0165,-0.01653,match,,0.05696122639591249,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.4,,0.02,-0.0096,-0.004300000000000044,match,,0.07926464645679086,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.4,,0.02,0.003,0.006566666666666683,match,,0.09094137751008134,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.4,,0.02,-0.0169,-0.016879999999999996,match,,0.05787196012141281,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.4,,0.02,-0.0301,-0.005466666666666675,mismatch,,0.1056325453942634,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.4,,0.02,-0.0003,0.006766666666666699,match,,0.08606185973088103,not provided,False,False,match,
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.6,,0.02,-0.0278,-0.027760000000000017,match,,0.06268007220590598,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.6,,0.02,-0.056,-0.11049999999999999,mismatch,,1.0564121250793754,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.6,,0.02,-0.015,-0.05060000000000001,mismatch,,0.875969746423821,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.6,,0.02,-0.0266,-0.026600000000000002,match,,0.06528935841522714,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.6,,0.02,-0.0618,-0.1266333333333333,mismatch,,1.1311648995117523,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.6,,0.02,-0.0149,0.011799999999999958,mismatch,,0.20072221365273313,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,,0.02,-0.0225,-0.02248000000000001,match,,0.06385461651024453,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,,0.02,-0.121,-0.2008,mismatch,,0.453040877217115,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,,0.02,0.0035,-0.033999999999999996,mismatch,,0.26458126187478476,not provided,False,False,match,N
+published,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,,0.02,-0.0214,-0.021440000000000004,match,,0.06468848813637242,not provided,False,False,match,
+REMOVED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,,0.02,-0.1411,-0.15733333333333335,match,,1.024731560947753,not provided,False,False,match,
+REPAIRED,Accuracy,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,,0.02,-0.0006,-0.03443333333333335,mismatch,,0.257874687370057,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",fp32_tflite,,,0.02,0.0,0.0,match,,0.0,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,,0.02,0.0074,0.007400000000000006,match,,0.03415641301167325,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,,0.02,-0.0015,0.008866666666666653,match,,0.14605426541434668,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,,0.02,0.0562,0.041699999999999994,match,,0.3611147440468198,not provided,True,False,mismatch,N F
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,,0.02,-0.0264,-0.02643000000000002,match,,0.06856951231151062,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,,0.02,-0.0462,-0.021233333333333364,mismatch,,0.23455881360560973,not provided,True,False,mismatch,N F
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,,0.02,-0.0135,-0.021133333333333337,match,,0.37518165285556143,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.2,,0.02,-0.0262,-0.026219999999999976,match,,0.058333178745053844,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.2,,0.02,-0.0417,-0.025633333333333324,match,,0.1257648743629853,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.2,,0.02,-0.0445,-0.0376,match,,0.45146384943275336,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.2,,0.02,-0.0097,-0.009650000000000002,match,,0.06028820243178596,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.2,,0.02,-0.0323,-0.01933333333333335,match,,0.11171184687598869,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.2,,0.02,0.0082,0.0014333333333332865,match,,0.3871440616588671,not provided,False,False,match,
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.4,,0.02,-0.0462,-0.04623000000000001,match,,0.11856662524936096,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.4,,0.02,-0.0482,-0.055033333333333344,match,,0.22660933478734793,not provided,True,False,mismatch,N F
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.4,,0.02,-0.0331,-0.08336666666666666,mismatch,,0.6333140152942076,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.4,,0.02,-0.0317,-0.031729999999999994,match,,0.1035441962879156,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.4,,0.02,-0.0426,-0.05196666666666668,match,,0.255997381962169,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.4,,0.02,0.0141,-0.014533333333333362,mismatch,,0.828426844736049,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.6,,0.02,-0.0409,-0.04089,match,,0.08544669932369298,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.6,,0.02,-0.0406,-0.02863333333333336,match,,0.3728641948647311,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.6,,0.02,-0.029,-0.08600000000000001,mismatch,,0.7325334850686895,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.6,,0.02,-0.029,-0.028980000000000006,match,,0.07883210303610066,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.6,,0.02,-0.0435,-0.02553333333333337,match,,0.3344742018412647,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.6,,0.02,0.0259,-0.03683333333333335,mismatch,,0.6641557987065925,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,,0.02,-0.004,-0.004020000000000001,match,,0.10260525649243517,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,,0.02,-0.0608,-0.03856666666666667,mismatch,,0.6802276201602457,not provided,False,False,match,N
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,,0.02,0.0389,-0.02109999999999997,mismatch,,0.1906952169199851,not provided,False,False,match,N
+published,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,,0.02,0.0111,0.011109999999999976,match,,0.08043241851493468,not provided,False,False,match,
+REMOVED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,,0.02,-0.0652,-0.04740000000000003,match,,0.6049543438219228,not provided,False,False,match,
+REPAIRED,Accuracy,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,,0.02,0.0402,-0.008033333333333373,mismatch,,0.14701084010994175,not provided,False,False,match,N
+published,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,0.0035,0.0034720308765570453,match,0.0354,0.03536812830725167,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0001,-0.00012270632018274163,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0,-3.8279954064135424e-05,match,0.0,0.0,match,False,False,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0073,-0.007281746050268286,match,0.1137,0.1136658076026276,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,0.0001,0.00010285278445631985,match,0.0004,0.0004343063533874616,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0,-1.9483565982802986e-08,match,0.0,3.334084456555493e-07,match,False,False,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,source_calibrated,0.001,-0.0073,-0.007281746050268286,match,0.1137,0.1136658076026276,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,source_calibrated,0.001,0.0001,0.00011311121799902531,match,0.0004,0.000614892110688909,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,source_calibrated,0.001,-0.0,2.256092823338385e-06,match,0.0,3.765109177900809e-08,match,False,True,mismatch,C F
+published,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.001,0.0001,6.378498066735479e-05,match,0.0,5.243298579709214e-06,match,True,True,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0,-7.406215817296058e-07,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0001,-0.00011709383025952184,match,0.0,1.4415725699790254e-05,match,True,True,match,
+published,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,source_calibrated,0.001,0.0001,6.378498066735479e-05,match,0.0,5.243298579709214e-06,match,True,True,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,source_calibrated,0.001,-0.0,0.0017574057926769138,mismatch,0.0,0.0,match,False,False,match,C
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,source_calibrated,0.001,-0.0001,0.02033460481451514,mismatch,0.0,0.16028398519550605,mismatch,True,False,mismatch,C F
+published,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,0.0159,0.015934946844146203,match,0.0,0.0,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,0.0001,0.00013027454226536653,match,0.0,2.554517877139794e-05,match,True,True,match,
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,0.0136,0.013634905357715721,match,0.0,0.0,match,False,False,match,
+published,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,0.0012,0.0012109143788492,match,0.0587,0.058688294328561826,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0002,-0.0001535785416828528,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,0.0065,0.006451376832878701,match,0.0001,6.309869263119576e-05,match,True,True,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0408,-0.04080723572617221,match,0.1307,0.13065564706912186,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0004,-0.0003835406117463173,match,0.0004,0.0004343211147694299,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,0.0,1.6203254872615425e-05,match,0.0,5.6166061209342126e-08,match,True,True,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,source_calibrated,0.001,-0.0408,-0.04080723572617221,match,0.1307,0.13065564706912186,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,source_calibrated,0.001,-0.0004,-0.00037341789686825183,match,0.0004,0.0006149068577739905,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,source_calibrated,0.001,0.0,1.6392100312086672e-05,match,0.0,5.748293002177205e-08,match,True,True,match,
+published,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0003,-0.0002572158577091403,match,0.0055,0.005508196786042012,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.001,0.0001,0.00013922389394815937,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.001,0.0005,0.00046536475237242875,match,0.0,1.4415725699790254e-05,match,True,True,match,
+published,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,source_calibrated,0.001,-0.0003,-0.0002572158577091403,match,0.0055,0.005508196786042012,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,source_calibrated,0.001,0.0001,0.0017489275720073971,mismatch,0.0,0.0,match,False,False,match,C
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,source_calibrated,0.001,0.0005,0.020353801746378613,mismatch,0.0,0.16028398519550605,mismatch,True,False,mismatch,C F
+published,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,0.0602,0.06015875438223831,match,0.5218,0.5218368467004545,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,0.0038,0.003842338651441346,match,0.0332,0.03320873240325666,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,0.0088,0.008787231477318117,match,0.0348,0.03478815099989304,match,False,False,match,
+published,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.1194,-0.11937688872073476,match,0.0581,0.058082008573900175,match,True,True,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.0101,0.010068376482365027,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.0056,0.005607047811324151,match,0.0,0.0,match,False,False,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.6037,-0.6037160269677032,match,0.1295,0.1294980263297252,match,True,True,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.0007,0.0007134897117588487,match,0.0004,0.0004343211147694299,match,True,True,match,
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.0,1.6203254872615425e-05,match,0.0,5.6166061209342126e-08,match,True,True,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,source_calibrated,0.001,-0.6037,-0.6037160269677032,match,0.1295,0.1294980263297252,match,True,True,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,source_calibrated,0.001,0.0007,0.000723612426636914,match,0.0004,0.0006149068577739905,match,True,True,match,
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,source_calibrated,0.001,0.0,1.6392100312086672e-05,match,0.0,5.748293002177205e-08,match,True,True,match,
+published,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.0077,0.0076839491072792825,match,0.0,5.243298579709214e-06,match,True,True,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.0553,-0.055344506269278004,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.0202,0.02020611870646923,match,0.0,1.4415725699790254e-05,match,True,True,match,
+published,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,source_calibrated,0.001,0.0077,0.0076839491072792825,match,0.0,5.243298579709214e-06,match,True,True,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,source_calibrated,0.001,-0.0553,-0.045176143708742234,mismatch,0.0,0.0,match,False,False,match,C
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,source_calibrated,0.001,0.0202,0.03938649319286317,mismatch,0.0,0.16028398519550605,mismatch,True,False,mismatch,C F
+published,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.1853,0.18530402695331305,match,0.0,0.0,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.2809,-0.28092264417022783,match,0.0332,0.03320873240325666,match,True,True,match,
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.1692,0.1691797668698535,match,0.0348,0.03478815099989304,match,True,True,match,
+published,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.2469,0.24685457751818154,match,0.4501,0.45011796546464805,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,-0.5111,-0.28367025331239343,mismatch,0.7103,4.698561923060991,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,-0.1811,-0.22171505699716287,mismatch,0.4508,2.1924708700123876,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.3017,0.3017111570418854,match,0.4676,0.4675972701605551,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,-0.4062,-0.21593511183448846,mismatch,0.5189,3.496697912513569,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,-0.1888,-0.13618174229124955,mismatch,0.6688,4.159282091770357,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.02,0.3824,0.38237494706314434,match,0.3253,0.3253095061416896,match,True,True,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.02,-0.4259,-0.1375747348107053,mismatch,0.5449,2.461979090466415,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.02,-0.229,-0.260482948566174,mismatch,0.7173,5.99184092701937,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.0214,0.021431626180873208,match,0.0854,0.08544346157904577,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.0006,0.0011132479961175612,match,0.0098,0.16401284521462678,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.3222,0.6537446325132567,mismatch,0.6364,4.509047622443158,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.02,-0.0002,-0.00020542880640238016,match,0.3035,0.3035329066624865,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.02,0.0744,0.04236419207510204,mismatch,0.1281,0.9194371260409566,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.02,0.248,0.6454669707115328,mismatch,0.525,4.512807607903034,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.0926,0.092573518270837,match,0.122,0.12200409071629753,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.0008,0.0005321652457918417,match,0.0048,0.018091264214123468,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.2444,0.5694959819558044,mismatch,0.4039,2.0065203137157934,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.2396,0.23958964420316775,match,0.4285,0.4285178694832433,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,-0.5114,-0.3768962047162918,mismatch,0.6994,4.505171655081403,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,-0.0842,-0.10832904638846956,mismatch,0.3577,2.1211504561277015,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.2986,0.29864132279470784,match,0.4594,0.4594404844339054,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,-0.4077,-0.21949065060896458,mismatch,0.4664,2.4365345012782025,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,-0.0454,-0.018534314398641134,mismatch,0.5489,3.6239433294782306,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.02,0.3845,0.3844506356756844,match,0.3887,0.38873689741726786,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.02,-0.4628,-0.33818942397296453,mismatch,0.4457,3.9480221610920583,mismatch,True,False,mismatch,N F
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.02,-0.0648,-0.010850722742850557,mismatch,0.5632,3.9301479235432737,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.0222,0.02218465776193539,match,0.0876,0.08761192111215099,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.0022,0.006360304955001024,match,0.0071,0.10017499156880234,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.3805,0.6962135873390517,mismatch,0.6857,3.730654465041734,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.02,-0.0007,-0.0007157392772736637,match,0.3761,0.37606808278673987,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.02,0.0915,0.04944045277343401,mismatch,0.132,0.8643832199301257,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.02,0.2477,0.6419508242960387,mismatch,0.5251,4.4105074390523304,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.0844,0.08437986255489431,match,0.1248,0.1248418399065533,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.0019,0.00262558355501441,match,0.0049,0.017867587567006044,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.2717,0.5343494260831587,mismatch,0.4399,1.473642574434477,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0004,-0.00037590053162330216,match,0.0077,0.007740114846296681,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0643,-0.14376386206449154,mismatch,0.1979,2.608184504657982,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0088,-0.00047916582366743415,match,0.02,0.008785665815414734,match,False,False,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.01,-0.010028069799322047,match,0.0352,0.03516788837303272,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0282,-0.025259186683017815,match,0.1163,0.3853457363393575,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,0.0393,0.0009909934223846968,mismatch,0.1974,0.017425628339212507,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.02,0.0219,0.021862350459883082,match,0.1745,0.17448644493450485,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.02,-0.0771,-0.037369268781149434,mismatch,0.1807,1.577097174534842,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.02,0.0427,-0.0015586209719308612,mismatch,0.1967,0.027406791170432262,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0061,-0.0060870634395077785,match,0.0492,0.049185444161839426,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,0.0008,0.0026065185584910333,match,0.0059,0.034621129087765455,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,0.2376,0.3064200798881702,mismatch,0.5594,4.013654886802003,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.02,0.0057,0.005722734400754858,match,0.1082,0.10817816228273036,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.02,0.0173,0.00020765098728277773,match,0.0762,0.008341679621928211,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.02,0.2382,0.16504529984661492,mismatch,0.5492,1.1572533945988632,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0037,-0.003736105915385035,match,0.0092,0.009195946126684095,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,0.0014,0.0011039248446997514,match,0.0011,0.009464407698103338,match,True,False,mismatch,N F
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,0.2827,0.26761682302756795,match,0.542,2.4787961564354632,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.1755,0.17549336652085237,match,0.2739,0.2738746917923962,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,-0.0117,-0.04105812166623536,mismatch,0.2049,0.8813091414983266,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.0101,0.011563740547950433,match,0.0193,0.07776384549571144,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.1624,0.16239926102501961,match,0.335,0.33501793878995073,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,-0.0046,0.053750991749067924,mismatch,0.0784,0.7299983461538004,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.0726,0.11229600770321531,mismatch,0.2487,1.974612999453338,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.02,0.2091,0.20914791165947166,match,0.3407,0.34070120971103623,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.02,0.0014,0.04795173462893101,mismatch,0.032,0.9350258225634333,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.02,0.076,0.12618807064810655,mismatch,0.2596,2.2188910342763055,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.046,0.04597109027012521,match,0.0896,0.08956946957758,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.0027,0.006341428838950651,match,0.0106,0.10036065284893109,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.0185,0.27834545277579154,mismatch,0.0983,6.0038007970791085,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.02,0.063,0.06304583645754139,match,0.1693,0.16929465295600385,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.02,0.0594,0.04664592346393918,match,0.1324,0.889973353646542,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.02,0.0239,0.2112657546769087,mismatch,0.064,2.919918747669196,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.05,0.049999791965853434,match,0.1068,0.10679724630373713,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,-0.0004,0.0010131586817252087,match,0.0042,0.02180109338463979,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.143,0.2130104132831406,mismatch,0.2321,1.514766434030618,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.2449,0.24486601770775898,match,0.5139,0.5139192642654471,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.0238,-0.3086277527992873,mismatch,0.8311,5.668396428621841,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,-0.3958,-0.09190715164269703,mismatch,0.8055,5.882431567495671,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.0607,0.0607263284601709,match,0.6206,0.6206457062681399,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,-0.1451,-0.3612616899738763,mismatch,0.6636,5.614531218167965,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,-0.2707,-0.18780231885287937,mismatch,0.8289,7.383178449914006,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,source_calibrated,0.02,0.1673,0.16727447309066776,match,0.5146,0.5145718979454964,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,source_calibrated,0.02,-0.0926,-0.4309215551105831,mismatch,0.6383,5.222808296416752,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,source_calibrated,0.02,-0.3467,-0.17233871531544642,mismatch,0.9081,7.5966943546197205,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.0057,0.005733085894293522,match,0.0623,0.0623060041426753,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.0557,0.16928137369305785,mismatch,0.2567,2.964854774058107,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.4813,0.2786872543335606,mismatch,0.6976,5.468657087016293,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,source_calibrated,0.02,-0.0263,-0.0263210607683008,match,0.3359,0.33594952803161715,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,source_calibrated,0.02,0.1543,0.22106658064717677,mismatch,0.5102,3.8674831857583847,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,source_calibrated,0.02,0.4836,0.38171254051949877,mismatch,0.7532,5.279619751742278,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,-0.0287,-0.02868572772721619,match,0.2504,0.2503853541044592,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.0162,0.03246031847876792,match,0.0465,0.541364140781442,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.4963,0.278940341031916,mismatch,0.5244,3.7108743069676913,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.2398,0.23976972879286756,match,0.5005,0.5004797776816075,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.0034,-0.29603258349209377,mismatch,0.7184,5.645127871321775,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,-0.3322,-0.07906768495699945,mismatch,0.7081,5.520218852066825,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.056,0.056029343282467295,match,0.6271,0.6270661821685861,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,-0.1375,-0.35082055387323163,mismatch,0.5867,5.547562671029224,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,-0.2526,-0.06300347320175521,mismatch,0.7662,5.25118910736534,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.02,0.1288,0.12877583575929,match,0.5089,0.5089121541753547,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.02,-0.1316,-0.3518045209384589,mismatch,0.6532,5.576235706022547,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.02,-0.3181,-0.09352169131899606,mismatch,0.8513,6.166447197151527,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.0002,0.00023172255882453197,match,0.0782,0.07816630659469394,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.0557,0.16926844577910605,mismatch,0.2567,2.9646274502190315,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.4886,0.27964219455043837,mismatch,0.6844,5.4566433883183345,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.02,-0.0079,-0.007939325779460538,match,0.2482,0.24823178302575025,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.02,0.1543,0.22102784347886373,mismatch,0.5102,3.8668020343573635,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.02,0.4686,0.38191235973429455,mismatch,0.7673,5.276694548942889,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,-0.0304,-0.030371398948953653,match,0.2529,0.2529382485322123,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.0162,0.03200692711133957,match,0.0457,0.5333923265303059,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.5253,0.2788824089054343,mismatch,0.4899,3.711892980886298,mismatch,True,False,mismatch,N F
+published,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.0123,-0.01228578314121058,match,0.0418,0.041797699398993304,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.0561,-0.009559254951088976,mismatch,0.1293,0.10152344436371902,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,0.0856,0.12224168421968096,mismatch,0.2153,2.2035239892064724,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.0353,-0.03531991058467766,match,0.229,0.22895312006071578,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.0482,-0.013343073553741036,mismatch,0.1131,0.3016220598799552,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,0.0731,0.03141470252742773,mismatch,0.3914,0.5523961292422892,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.02,-0.0529,-0.05288951091852354,match,0.1948,0.1948423265462543,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.02,-0.0903,-0.01610204886545195,mismatch,0.2985,0.28752651565961757,match,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.02,0.1016,0.04638082433990961,mismatch,0.3242,0.8155604151929705,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.0035,-0.003497301040214362,match,0.0379,0.037879573418446284,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,0.0108,0.03366194491372367,mismatch,0.051,0.5801548954660272,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,0.4438,0.6087570761381208,mismatch,0.6574,4.07593974421217,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.02,-0.0037,-0.0036643800330756204,match,0.0537,0.05369262614766218,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.02,-0.0095,0.00045235702392604216,match,0.0394,0.016426740061849538,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.02,0.466,0.7134586569120865,mismatch,0.6626,1.9736001155521279,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.002,-0.002012464257226387,match,0.0118,0.011770917284339622,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.0026,-8.872355545171591e-05,match,0.017,0.015298669911404168,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,0.4138,0.5456358460876305,mismatch,0.5381,2.606140430875892,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.2464,0.24642833246899304,match,0.2661,0.2661412484262442,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.0823,0.017340051236809678,mismatch,0.2769,0.23842354904103713,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.1081,0.1579930697401699,mismatch,0.2232,2.324964677737677,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.1897,0.1896909499482474,match,0.2155,0.21554308779041928,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.0678,0.04470079876537656,mismatch,0.2119,0.7610942875668731,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.2221,0.14238735342613537,mismatch,0.3853,2.5037392226451645,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,source_calibrated,0.02,0.279,0.27895326166839657,match,0.325,0.32501109756207275,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,source_calibrated,0.02,0.0828,0.05171712606854787,mismatch,0.2955,0.7918400007673569,mismatch,False,False,match,N
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,source_calibrated,0.02,0.2278,0.1600235263436788,mismatch,0.395,2.813853687227249,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.0119,0.011931432665512932,match,0.0411,0.04106221173637217,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.0536,0.16928137369305785,mismatch,0.2579,2.964854774058107,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.1967,-0.20161385693308528,mismatch,0.7874,3.655316051837261,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,source_calibrated,0.02,0.0179,0.01788893607219467,match,0.1151,0.11505097071078718,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,source_calibrated,0.02,0.1294,0.1564073540254733,mismatch,0.4611,2.826551274269795,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,source_calibrated,0.02,0.1678,-0.11285370021369001,mismatch,0.7473,1.647065353609079,mismatch,False,False,match,N
+published,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.0255,0.025517227200993475,match,0.0889,0.08893207701575685,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.0131,0.03018047185298885,match,0.0415,0.5106411663658595,mismatch,False,False,match,N
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.1591,-0.05656034699863915,mismatch,0.4762,1.7122057143697333,mismatch,False,False,match,N
+published,evade,NF-BoT-IoT,NF-BoT-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-BoT-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-BoT-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,1.3116521561218342e-05,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,evade,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,source_calibrated,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,evade,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,source_calibrated,0.001,0.0,0.17585717561895306,mismatch,0.0,0.0,match,False,False,match,C
+REPAIRED,evade,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,source_calibrated,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,evade,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,evade,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,source_calibrated,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,source_calibrated,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,source_calibrated,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,evade,NF-ToN-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,-0.0005,-0.0005297539539505296,match,0.0,0.0,match,False,False,match,
+REMOVED,evade,NF-ToN-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade,NF-ToN-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0108,-0.010753776926825331,match,0.119,0.11904125468893449,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,0.0002,0.00022555910463906148,match,0.0004,0.0004343063533874616,match,False,False,match,
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.001,0.0,3.826047049815262e-05,match,0.0,3.334084456555493e-07,match,True,True,match,
+published,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0159,-0.01587116186347885,match,0.0,5.243298579709214e-06,match,True,True,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0001,-0.00013101516384709613,match,0.0,2.554517877139794e-05,match,True,True,match,
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.001,-0.0138,-0.013751999187975242,match,0.0,1.4415725699790254e-05,match,True,True,match,
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.042,-0.04201815010502141,match,0.1432,0.14323133037937905,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0002,-0.00022996207006346453,match,0.0004,0.0004343211147694299,match,False,False,match,
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0064,-0.0064351735780060855,match,0.0001,6.30987176287486e-05,match,True,True,match,
+published,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0604,-0.06041597023994745,match,0.5219,0.5218659165016503,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0037,-0.0037031147574931866,match,0.0332,0.03320873240325666,match,False,False,match,
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.001,-0.0083,-0.008321866724945687,match,0.0348,0.03478815398673098,match,False,False,match,
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.4843,-0.48433913824696845,match,0.1419,0.14192694791079252,match,True,True,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.0094,-0.009354886770606178,match,0.0004,0.0004343211147694299,match,True,True,match,
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.0056,-0.005590844556451535,match,0.0,5.6166061209342126e-08,match,True,True,match,
+published,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.1776,-0.17762007784603376,match,0.0,5.243298579709214e-06,match,True,True,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.001,0.2256,0.22557813790094983,match,0.0332,0.03320873240325666,match,True,True,match,
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.001,-0.149,-0.14897364816338426,match,0.0348,0.03478815398673098,match,True,True,match,
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.0549,0.05485657952370385,match,0.649,0.649040360760128,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.1049,0.06773514147790496,mismatch,0.8796,5.856908778205048,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,-0.0077,0.08553331470591333,mismatch,0.8065,4.701760950407248,mismatch,False,False,match,N
+published,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,-0.0711,-0.0711418920899638,match,0.1489,0.14894825704962253,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,-0.0003,0.0005810827503257195,match,0.0109,0.1650075975107278,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.02,0.0778,0.08424865055745223,match,0.7538,4.935345401369029,mismatch,False,False,match,N
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.0591,0.05905167859154009,match,0.6283,0.6282619861198986,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.1037,0.15740555410732723,mismatch,0.8407,5.121842638901349,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.0388,0.08979473198982843,mismatch,0.6552,4.199076626212068,mismatch,False,False,match,N
+published,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,-0.0622,-0.062195204792958925,match,0.1525,0.15251666699811944,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.0003,0.003734721399986614,match,0.0086,0.1017559807641509,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.02,0.1088,0.16186416125589298,mismatch,0.8147,4.011160078421415,mismatch,False,False,match,N
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0097,-0.009652169267698744,match,0.036,0.03600957859309037,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,0.036,0.11850467538147373,mismatch,0.2295,2.636497249543971,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,0.0481,0.0014701592460521309,mismatch,0.1984,0.019515133789869674,mismatch,False,False,match,N
+published,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0024,-0.0023509575241227433,match,0.05,0.05003771919824384,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0005,0.001502593713791282,match,0.006,0.03589146963259706,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.02,-0.0451,0.038803256860602264,mismatch,0.7789,4.717399276668112,mismatch,False,False,match,N
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,-0.0131,-0.013094105495832759,match,0.4327,0.4327174206285751,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.0071,0.09480911341530329,mismatch,0.2194,1.144379040473829,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.0625,0.10073226715526487,mismatch,0.2494,1.9761436469235703,mismatch,False,False,match,N
+published,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,-0.004,-0.004028701695728221,match,0.1394,0.13938558640860296,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,0.0031,0.005328270157225442,match,0.0114,0.10270125760198578,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.02,-0.1244,0.06533503949265093,mismatch,0.252,6.191941647066256,mismatch,False,False,match,N
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,-0.1841,-0.18413968924758808,match,0.8058,0.8058002872252011,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,-0.1689,-0.05263393717458903,mismatch,1.0635,7.978325568175035,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.1251,-0.09589516721018235,mismatch,1.1558,9.440038409325682,mismatch,False,False,match,N
+published,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.0344,0.03441881362150971,match,0.258,0.25802105282756,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,0.0396,0.13682105521428992,mismatch,0.2609,3.013874410817275,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.02,-0.015,-0.000253086698355387,match,0.8728,6.608842444595458,mismatch,False,False,match,N
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,-0.1837,-0.18374038551040028,match,0.8023,0.8023041846380446,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,-0.1409,-0.05478797038113786,mismatch,0.9275,7.914728060557155,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.0797,0.016064211755244237,mismatch,1.0433,7.61891089434877,mismatch,False,False,match,N
+published,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.0306,0.030603121507778185,match,0.2647,0.2647408715276107,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,0.0395,0.13726151866776648,mismatch,0.2607,3.012228957531882,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.02,-0.0367,0.000759785645004063,mismatch,0.8417,6.599477749703469,mismatch,False,False,match,N
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.023,-0.023034127443467084,match,0.2327,0.2327371454250162,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,0.0079,-0.0037838186026520598,match,0.1718,0.3182497081879266,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.0124,-0.09082698169225323,mismatch,0.4467,2.2717084880350007,mismatch,False,False,match,N
+published,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,-0.0015,-0.001484836782987975,match,0.0397,0.0396663153831841,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,0.0133,0.03375066846917539,mismatch,0.0538,0.5803565731808807,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.02,0.0299,0.0631212300504903,mismatch,0.8495,4.837897554092517,mismatch,False,False,match,N
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,-0.0567,-0.056737382520745644,match,0.3425,0.3424762572910832,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,-0.0145,0.027360747528566882,mismatch,0.3487,0.7975652345132968,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.114,-0.01560571631403454,mismatch,0.4452,3.416748578362135,mismatch,False,False,match,N
+published,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,-0.0136,-0.013585794535480544,match,0.098,0.0979541706872105,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.0406,0.13910090184006899,mismatch,0.2613,3.0085076420116725,mismatch,False,False,match,N
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.02,0.0376,-0.14505350993444613,mismatch,0.9203,4.036456843215286,mismatch,False,False,match,N
+published,evade gap,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,evade gap,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,1.3116521561218342e-05,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade gap,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,evade gap,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0005,0.0005297539539505296,match,0.0,0.0,match,False,False,match,
+REMOVED,evade gap,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,evade gap,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.001,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0083,-0.00830078125,match,0.118,0.11803712551772973,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,0.0001,0.00012270632018274163,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,0.0013,-0.0008138020833333334,match,0.0299,0.010319012634726366,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,0.0065,0.006510416666666667,match,0.0506,0.05063358022978279,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0002,-0.00016276041666666666,match,0.0029,0.0028619791666666668,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,source_calibrated,0.04,0.0041,0.004069010416666667,match,0.1219,0.12186117746245888,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,source_calibrated,0.04,-0.0005,-0.00016276041666666666,match,0.005,0.0028619791666666668,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,source_calibrated,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0003,-0.0003255208333333333,match,0.0319,0.031869651222657266,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0003,-0.00016276041666666666,match,0.0029,0.0028619791666666668,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0002,0.0006510416666666666,match,0.053,0.022895833333333334,match,False,False,match,
+published,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,source_calibrated,0.04,-0.0003,-0.0003255208333333333,match,0.0174,0.017408739637494123,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,source_calibrated,0.04,0.0,0.00016276041666666666,match,0.0,0.0028619791666666668,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,source_calibrated,0.04,-0.0015,-0.0107421875,match,0.0572,0.147801205371971,mismatch,False,False,match,C M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0129,-0.012858072916666666,match,0.1777,0.17771945824156007,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0052,0.0,match,0.0506,0.014871279980610906,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0075,0.00390625,match,0.0974,0.02271625539734363,mismatch,False,False,match,M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,-0.0054,-0.00537109375,match,0.1519,0.15190074068934836,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0002,0.0001535785416828528,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,-0.0179,-0.015625,match,0.0273,0.04543251079468726,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0189,0.018880208333333332,match,0.0525,0.05253895355730134,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,-0.0002,-0.00016276041666666666,match,0.0029,0.0028619791666666668,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,source_calibrated,0.04,0.0234,0.0234375,match,0.1985,0.19846953701975836,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,source_calibrated,0.04,-0.0005,-0.00016276041666666666,match,0.005,0.0028619791666666668,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,source_calibrated,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0,0.0,match,0.0302,0.03015282154787802,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.04,-0.0003,0.0,match,0.0029,0.0,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0052,0.007486979166666667,match,0.1613,0.10211291400847651,mismatch,False,False,match,M
+published,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,source_calibrated,0.04,0.0011,0.0011393229166666667,match,0.0057,0.0057239583333333335,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,source_calibrated,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,source_calibrated,0.04,0.0057,-0.007649739583333333,match,0.0677,0.1948669472820164,mismatch,False,False,match,C M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,-0.0532,-0.05322265625,match,0.5339,0.5338722773668368,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,-0.0039,0.005045572916666667,match,0.031,0.08619262583680615,mismatch,False,False,match,M
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0099,0.0234375,match,0.2326,0.16611810703295482,mismatch,False,False,match,M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.1157,0.11572265625,match,0.1364,0.13638764646490412,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,-0.0101,-0.010068376482365027,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,-0.0137,-0.013346354166666666,match,0.0424,0.018767252443249734,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.6079,0.60791015625,match,0.1024,0.10243326903553353,match,True,True,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,-0.0002,-0.00016276041666666666,match,0.0029,0.0028619791666666668,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,source_calibrated,0.04,0.603,0.60302734375,match,0.099,0.09901786165268128,match,True,True,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,source_calibrated,0.04,-0.0005,-0.00016276041666666666,match,0.005,0.0028619791666666668,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,source_calibrated,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.04,-0.0078,-0.0078125,match,0.0149,0.014871279980610906,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.0571,0.053873697916666664,match,0.0325,0.015934825611328633,match,True,True,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.04,-0.0275,-0.02685546875,match,0.1152,0.1049218893490931,match,False,False,match,
+published,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,source_calibrated,0.04,-0.0065,-0.006510416666666667,match,0.0029,0.0028619791666666668,match,True,True,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,source_calibrated,0.04,0.0563,0.04736328125,match,0.0029,0.03742523389805625,match,True,True,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,source_calibrated,0.04,-0.028,-0.03857421875,match,0.0687,0.20719226968452453,mismatch,False,False,match,C M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,-0.18,-0.18001302083333334,match,0.1409,0.14093612922101456,match,True,True,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.3034,0.3076171875,match,0.0319,0.017171875,match,True,True,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,-0.1585,-0.14957682291666666,match,0.2104,0.187737980177474,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.3076,-0.3076171875,match,0.4481,0.4481048569931711,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,0.5272,0.314293907089282,mismatch,0.724,4.059852407697246,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,0.1805,0.20377604166666666,match,0.4551,2.0959909153240717,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.2932,-0.2931640625,match,0.4815,0.4815400360114315,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,0.4098,0.3146158854166667,mismatch,0.5623,3.111303083835243,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,0.2521,0.12581380208333334,mismatch,0.5025,3.9577488172914355,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.04,-0.3926,-0.392626953125,match,0.2935,0.29352967187607304,match,True,True,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.04,0.4086,0.2275390625,mismatch,0.5679,2.5298228448897127,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.04,0.2978,0.3273111979166667,match,0.5496,4.594068534999354,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.0214,-0.02138671875,match,0.0846,0.0845577905270251,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.0012,-0.0022786458333333335,match,0.0108,0.14824389061750404,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.2926,-0.6080729166666666,mismatch,0.6137,5.138383718761967,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.04,-0.0212,-0.021240234375,match,0.0924,0.09244614288078351,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.04,-0.0581,-0.042154947916666664,match,0.1218,0.9486111869503927,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,source_calibrated,0.04,-0.2093,-0.5735677083333334,mismatch,0.5271,4.9447206786440265,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.0909,-0.090869140625,match,0.1284,0.128350953970508,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.0009,-0.00048828125,match,0.0046,0.01787305416729125,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.2314,-0.5413411458333334,mismatch,0.3857,1.929540750758204,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.3087,-0.30869140625,match,0.4471,0.44710100688782556,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,0.5564,0.36491348922745176,mismatch,0.6944,4.247001879218729,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,0.0855,0.10904947916666667,match,0.3622,2.2223945474058975,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.2927,-0.292724609375,match,0.4804,0.4804438060227049,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,0.3982,0.3053385416666667,mismatch,0.5328,2.5942811097031067,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,0.1139,0.01416015625,mismatch,0.4241,3.5093525056180006,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.04,-0.365,-0.364990234375,match,0.2885,0.28847861899213295,match,True,True,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.04,0.4581,0.4347330729166667,match,0.5048,4.244604572970542,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.04,0.1283,0.08251953125,mismatch,0.4315,2.686232362332671,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.0218,-0.02177734375,match,0.0878,0.08777161567180565,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.0028,-0.00634765625,match,0.0093,0.10315043020178735,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.3512,-0.7989908854166666,mismatch,0.7226,1.8573054099611728,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.04,-0.0296,-0.029638671875,match,0.1055,0.10545075337795172,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.04,-0.0597,-0.050944010416666664,match,0.125,0.8786835368326086,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,source_calibrated,0.04,-0.2709,-0.6163736979166666,mismatch,0.6168,4.164472759589529,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.0887,-0.088671875,match,0.1259,0.12594058768920544,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.0021,-0.0022786458333333335,match,0.0038,0.018767252443249734,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.2827,-0.5597330729166666,mismatch,0.4408,1.0117369594598145,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,-0.0039,-0.00390625,match,0.0248,0.024801747457405456,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.0706,0.039423855980993926,match,0.3228,0.4259411472145648,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.0119,-0.00016276041666666666,match,0.0247,0.05300459592713514,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.019,0.018994140625,match,0.0643,0.06427899065689885,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.0235,0.09879557291666667,mismatch,0.116,1.4870977044044325,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.0,-0.10807291666666667,mismatch,0.0,1.9003541666666668,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.04,-0.0091,-0.009130859375,match,0.2195,0.2194577391718444,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.04,0.0832,0.11083984375,match,0.2082,1.1819003756086084,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.04,0.0,-0.043782552083333336,mismatch,0.0,0.7698723958333334,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.0044,0.004443359375,match,0.0425,0.04247830460588377,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,-0.0009,-0.0011393229166666667,match,0.0063,0.012475077966018752,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,-0.4542,-0.5699869791666666,mismatch,0.6268,4.972323731915425,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.04,0.0201,0.0201171875,match,0.1118,0.11176125005021582,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.04,-0.0397,-0.0029296875,match,0.1034,0.0357461083345825,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,source_calibrated,0.04,-0.4433,-0.5576171875,mismatch,0.649,5.041371224768886,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.0024,0.00244140625,match,0.0122,0.012194437284667842,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,-0.0014,-0.0011393229166666667,match,0.0011,0.0057239583333333335,match,True,False,mismatch,N M F
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,-0.3732,-0.3917643229166667,match,0.5573,3.3027276784081443,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.2209,-0.220947265625,match,0.3365,0.3365031875496222,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,0.0492,0.05314500645084578,match,0.3539,0.9134613677565268,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.0137,-0.01953125,match,0.0192,0.10171105131596161,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.2003,-0.200341796875,match,0.3596,0.35959295116730655,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,0.0214,0.037923177083333336,match,0.1175,0.4902345592698304,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,0.0,-0.10807291666666667,mismatch,0.0,1.9003541666666668,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.04,-0.2252,-0.225244140625,match,0.3332,0.33316293780982525,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.04,0.0185,-0.011067708333333334,match,0.0767,0.6027575451458503,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.04,0.0,-0.043782552083333336,mismatch,0.0,0.7698723958333334,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.0446,-0.044580078125,match,0.0899,0.08990958849720578,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.0027,-0.00634765625,match,0.0096,0.10315043020178735,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.0141,-0.2716471354166667,mismatch,0.1133,5.999816292127013,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.04,-0.0341,-0.034130859375,match,0.1002,0.1002069274496856,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.04,-0.0538,-0.0478515625,match,0.1178,0.907608457004671,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,source_calibrated,0.04,-0.0261,-0.11832682291666667,mismatch,0.1295,2.4292808925930034,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.0548,-0.054833984375,match,0.1286,0.1286332968878779,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.0001,-0.0006510416666666666,match,0.0043,0.028187225844202912,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.1487,-0.20670572916666666,mismatch,0.2398,1.3598738507599668,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.2526,-0.252587890625,match,0.5505,0.550467221835187,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.0143,0.320831035667425,mismatch,0.7838,5.573580657775312,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,0.3634,0.08430989583333333,mismatch,0.8129,5.6309838306975655,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.0806,-0.08056640625,match,0.6277,0.6277238123333482,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,0.1104,0.3660481770833333,mismatch,0.6386,5.563992975501288,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,0.2954,0.181640625,mismatch,0.8999,7.445344603153342,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,source_calibrated,0.04,-0.2001,-0.200146484375,match,0.5213,0.5212619108461525,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,source_calibrated,0.04,0.0986,0.44140625,mismatch,0.6217,5.106434146964589,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,source_calibrated,0.04,0.3851,0.17659505208333334,mismatch,0.9532,7.550517784920492,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.0048,-0.004833984375,match,0.0658,0.06576161143564203,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.0571,-0.16813151041666666,mismatch,0.2576,2.952132550883946,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.4584,-0.3030598958333333,mismatch,0.7099,4.9530127857506265,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,source_calibrated,0.04,0.0313,0.031298828125,match,0.3518,0.3518043156011067,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,source_calibrated,0.04,-0.1207,-0.22086588541666666,mismatch,0.3952,3.8665465646380026,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,source_calibrated,0.04,-0.4514,-0.2978515625,mismatch,0.752,4.967915241583186,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,0.0357,0.035693359375,match,0.2605,0.26048189265757693,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.0131,-0.030598958333333332,match,0.0405,0.4995691005466355,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.4928,-0.24853515625,mismatch,0.5011,3.4228612763235913,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.2529,-0.252880859375,match,0.5476,0.5476248330825798,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.0084,0.30352373359166035,mismatch,0.7769,5.509302456523297,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,0.2537,0.052083333333333336,mismatch,0.6956,4.936529132034577,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.0806,-0.08056640625,match,0.6322,0.6321963532162519,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,0.1098,0.3468424479166667,mismatch,0.6009,5.492623447123935,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,0.2569,0.049153645833333336,mismatch,0.813,5.272260466251423,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.04,-0.1759,-0.175927734375,match,0.5246,0.5246366355723274,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.04,0.107,0.3623046875,mismatch,0.6195,5.401464620117284,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.04,0.3032,0.0478515625,mismatch,0.8323,5.4795526670012284,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.0007,-0.00068359375,match,0.0788,0.0788335393149956,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.057,-0.16813151041666666,mismatch,0.2571,2.952132550883946,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.5371,-0.3356119791666667,mismatch,0.6817,4.667451070393092,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.04,0.0303,0.030322265625,match,0.3519,0.35186619139903996,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.04,-0.1202,-0.22086588541666666,mismatch,0.3956,3.8665465646380026,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,source_calibrated,0.04,-0.4277,-0.29833984375,mismatch,0.7803,4.961307543410664,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,0.0419,0.041943359375,match,0.2724,0.27235494783500186,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.0127,-0.030436197916666668,match,0.0386,0.4967080071911699,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.5534,-0.24674479166666666,mismatch,0.4536,3.4543306052998943,mismatch,True,False,mismatch,N M F
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.0059,-0.005859375,match,0.0215,0.021529076861600344,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,0.031,0.013458340994580134,match,0.1128,0.2131708393019455,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.0691,-0.11572265625,mismatch,0.1885,2.0705464926140085,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,0.0183,0.018310546875,match,0.2262,0.2261959505756709,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,0.0253,-0.0037434895833333335,match,0.0703,0.06582552083333333,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.1688,-0.14794921875,match,0.3539,2.6015390625,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.04,0.0271,0.0271484375,match,0.2502,0.25021621683503315,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.04,0.0865,0.011393229166666666,mismatch,0.2747,0.12475077966018754,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.04,-0.1708,-0.15673828125,match,0.3599,2.7560859375000004,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,0.0032,0.00322265625,match,0.0374,0.0374090103576494,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.0035,-0.00048828125,match,0.0077,0.004957093326870303,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.4819,-0.5494791666666666,mismatch,0.6756,4.475572683983152,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.04,0.0036,0.003564453125,match,0.0474,0.047356875810821646,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.04,0.0443,-0.0003255208333333333,mismatch,0.1768,0.015144170264895755,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,source_calibrated,0.04,-0.5075,-0.59326171875,mismatch,0.6855,3.4532159592829013,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,0.0062,0.006201171875,match,0.0198,0.019806207112596615,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,0.0012,-0.006510416666666667,match,0.0148,0.08885972912078004,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.4472,-0.5538736979166666,mismatch,0.5268,2.346828151988571,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.3414,-0.341357421875,match,0.2516,0.25163658125148136,match,True,True,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.0961,-0.0367770411604151,mismatch,0.3065,0.613221381043524,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.0951,-0.16048177083333334,mismatch,0.1941,2.0928172510401106,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.2603,-0.260302734375,match,0.1736,0.17355551480021442,match,True,True,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.077,-0.057291666666666664,match,0.286,1.003126759943912,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.1688,-0.14794921875,match,0.3539,2.6015390625,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,source_calibrated,0.04,-0.37,-0.37001953125,match,0.3317,0.33168866059198887,match,True,True,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,source_calibrated,0.04,-0.0676,-0.041666666666666664,match,0.215,0.7283779149660994,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,source_calibrated,0.04,-0.1712,-0.15673828125,match,0.3605,2.7560859375000004,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.0132,-0.013232421875,match,0.0439,0.04388287574137348,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.0545,-0.16813151041666666,mismatch,0.2586,2.952132550883946,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.133,0.22737630208333334,mismatch,0.7188,4.2632654943505575,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,source_calibrated,0.04,-0.0131,-0.0130859375,match,0.0893,0.08925020080543815,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,source_calibrated,0.04,-0.0661,-0.17399088541666666,mismatch,0.2884,3.0423000082865257,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,source_calibrated,0.04,-0.1396,0.18310546875,mismatch,0.7377,3.2778608608449327,mismatch,False,False,match,N M
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.0299,-0.029931640625,match,0.0928,0.09279368289151926,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.0094,-0.0283203125,match,0.0358,0.4637466121141974,mismatch,False,False,match,N M
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.2171,0.041341145833333336,mismatch,0.4856,2.0877211142715413,mismatch,False,False,match,N M
+published,unreach,NF-BoT-IoT,NF-BoT-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,-0.0011,-0.0011393229166666667,match,0.0234,0.023426309104916204,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-BoT-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-BoT-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,-0.0044,0.0022786458333333335,match,0.0406,0.040373184483470846,match,False,False,match,
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,source_calibrated,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,unreach,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,source_calibrated,0.04,0.0036,-0.18212890625,mismatch,0.0497,0.14055785462949724,mismatch,False,True,mismatch,C M F
+REPAIRED,unreach,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,source_calibrated,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,source_calibrated,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,source_calibrated,0.04,0.0,-0.0006510416666666666,match,0.0,0.007572085132447877,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,source_calibrated,0.04,0.0,0.00390625,match,0.0,0.0085859375,match,False,False,match,
+published,unreach,NF-ToN-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,-0.0015,-0.00146484375,match,0.005,0.004957093326870303,match,False,False,match,
+REMOVED,unreach,NF-ToN-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0002,-0.00016276041666666666,match,0.0029,0.010319012634726366,match,False,False,match,
+REPAIRED,unreach,NF-ToN-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.001,0.0009765625,match,0.0,0.0085859375,match,False,False,match,
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,0.0148,0.014811197916666668,match,0.1284,0.12843878871810546,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0001,-0.00012270632018274163,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.4,fixed_0.5,0.04,-0.0015,0.0006510416666666667,match,0.03,0.010708545489751463,match,False,False,match,
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.04,0.0125,0.012532552083333332,match,0.1806,0.18055436994636112,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.04,0.0049,-0.00016276041666666666,match,0.0507,0.015144170264895755,match,False,False,match,
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.4,fixed_0.5,0.04,0.0073,-0.0032552083333333335,match,0.1109,0.03225286721060814,mismatch,False,False,match,M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0243,0.024251302083333332,match,0.1607,0.16073013613777884,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,-0.0002,-0.0001535785416828528,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0177,0.015462239583333334,match,0.0275,0.045522565413867094,match,False,False,match,
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0532,0.05322265625,match,0.5347,0.5347231070265722,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.04,0.0036,-0.005045572916666667,match,0.0311,0.08619262583680615,mismatch,False,False,match,M
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.6,fixed_0.5,0.04,-0.0047,-0.015950520833333332,match,0.283,0.19499300677592196,mismatch,False,False,match,M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.4922,0.4921875,match,0.1706,0.17057011670729919,match,True,True,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.0101,0.010068376482365027,match,0.0,0.0,match,False,False,match,
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.0135,0.01318359375,match,0.0425,0.018984222107294706,match,False,False,match,
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.1722,0.17220052083333334,match,0.1417,0.14171855026094585,match,True,True,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.04,-0.2463,-0.2537434895833333,match,0.0455,0.023426309104916207,match,True,True,match,
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,decision_tree,default,ccp,0.8,fixed_0.5,0.04,0.131,0.12272135416666666,match,0.2399,0.21506778481609226,match,False,False,match,
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,0.0145,0.014453125000000011,match,0.6578,0.6577832235187829,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.1174,0.00032197832738467547,mismatch,0.9168,5.1149397310005345,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,0.0716,-0.07796223958333331,mismatch,0.678,4.478499036272398,mismatch,False,False,match,N M
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,0.0695,0.069482421875,match,0.1537,0.1537009672186604,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.0002,-0.0017903645833333335,match,0.0118,0.14931743759749372,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune,0.8,fixed_0.5,0.04,-0.0612,-0.06673177083333326,match,0.7248,5.488726150034688,mismatch,False,False,match,N M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,0.016,0.015966796875000022,match,0.6563,0.6562968544078891,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.1582,-0.059574947560785074,mismatch,0.8752,4.976677550158318,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,0.0283,-0.09488932291666667,mismatch,0.5577,4.153864770671621,mismatch,False,False,match,N M
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,0.0669,0.06689453125,match,0.1535,0.15350859306612644,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.0007,-0.004069010416666666,match,0.0101,0.10484379340276881,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",prune_then_int8,0.8,fixed_0.5,0.04,-0.0685,-0.2392578125,mismatch,0.8464,2.1149929222122776,mismatch,False,False,match,N M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.0229,0.022900390625,match,0.0689,0.0688978614821288,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,-0.0471,0.059371716935672746,mismatch,0.343,1.546895420943314,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,-0.0119,-0.10791015625,mismatch,0.0247,1.9010932238995437,mismatch,False,False,match,N M
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.002,0.002001953125,match,0.0442,0.04419401161786451,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,0.0005,0.0,match,0.0064,0.01372556990656427,match,False,False,match,
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",ptq_int8,,fixed_0.5,0.04,-0.0811,-0.17822265624999994,mismatch,0.8387,5.969255683306972,mismatch,False,False,match,N M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,0.0206,0.020605468749999994,match,0.4925,0.49248501069603035,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.0278,-0.015221829367512443,match,0.3729,1.036697445490298,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,0.0137,-0.08854166666666667,mismatch,0.0192,1.9030741175075552,mismatch,False,False,match,N M
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,0.0103,0.01025390625,match,0.1569,0.15694030448543744,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,-0.0026,-0.005696614583333333,match,0.0105,0.10693236624897957,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"128,64,32",qat_int8,,fixed_0.5,0.04,0.1346,-0.06494140625000003,mismatch,0.2652,6.151995808618003,mismatch,False,False,match,N M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,0.172,0.17202148437499998,match,0.8349,0.8348960096235108,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,0.1248,0.045217141415908324,mismatch,1.011,7.8754567600968235,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.068,0.09733072916666667,mismatch,1.2127,9.334941626024344,mismatch,False,False,match,N M
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.0405,-0.04052734375,match,0.2687,0.2686548081480877,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,-0.044,-0.13753255208333331,mismatch,0.2608,2.994103519287456,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune,0.8,fixed_0.5,0.04,0.0344,-0.054524739583333315,mismatch,0.8689,6.020657353874637,mismatch,False,False,match,N M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,0.1723,0.172314453125,match,0.8364,0.8364001355981785,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,0.1182,0.043318714325006336,mismatch,0.9822,7.779545352355063,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,0.0032,-0.0029296875,match,1.0699,7.222606890550235,mismatch,False,False,match,N M
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.0426,-0.042626953125000006,match,0.2835,0.28353473249521927,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,-0.0443,-0.1376953125,mismatch,0.26,2.9936274722143335,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",prune_then_int8,0.8,fixed_0.5,0.04,0.0163,-0.08886718750000003,mismatch,0.8189,5.80667714146612,mismatch,False,False,match,N M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,0.0242,0.024169921875,match,0.2272,0.2272181973507933,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.0057,-0.01720183057791347,match,0.1329,0.22310268022073484,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.0998,-0.0322265625,mismatch,0.4009,3.3249313183567493,mismatch,False,False,match,N M
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.003,-0.002978515625,match,0.0423,0.042328712431702824,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.0047,0.006022135416666667,match,0.0167,0.08899788892816338,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",ptq_int8,,fixed_0.5,0.04,-0.0348,0.00439453125,match,0.8567,5.053548577443601,mismatch,False,False,match,N M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,0.0811,0.0810546875,match,0.3057,0.30568363669241577,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,0.0191,-0.020514625506251563,match,0.4192,1.175714148373021,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.0738,0.012532552083333343,mismatch,0.4036,3.3388455399979895,mismatch,False,False,match,N M
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,0.0167,0.016699218749999998,match,0.1026,0.10264684295147444,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,-0.0451,-0.13981119791666666,mismatch,0.261,2.988335241942569,mismatch,False,False,match,N M
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,keras_mlp,"32,16",qat_int8,,fixed_0.5,0.04,0.0841,0.18603515625,mismatch,0.8675,4.747000329291679,mismatch,False,False,match,N M
+published,unreach gap,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0011,0.0011393229166666667,match,0.0234,0.023426309104916204,match,False,False,match,
+REMOVED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,-0.0044,0.0022786458333333335,match,0.0406,0.040373184483470846,match,False,False,match,
+REPAIRED,unreach gap,NF-BoT-IoT,NF-ToN-IoT,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0,0.0,match,0.0,0.0,match,False,False,match,
+published,unreach gap,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.04,0.0015,0.00146484375,match,0.005,0.004957093326870303,match,False,False,match,
+REMOVED,unreach gap,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.04,-0.0002,0.00016276041666666666,match,0.0029,0.010319012634726366,match,False,False,match,
+REPAIRED,unreach gap,NF-ToN-IoT,NF-CIC2018,logistic_regression,default,wq_int8,,fixed_0.5,0.04,-0.001,-0.0009765625,match,0.0,0.0085859375,match,False,False,match,

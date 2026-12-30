@@ -1,0 +1,9 @@
+﻿version,architecture,source,seeds,clean_arms,paper_curves,supplementary_curves
+REMOVED,"128,64,32",NF-BoT-IoT,"0,1,2",11,45,54
+REMOVED,"128,64,32",NF-ToN-IoT,"0,1,2",11,45,54
+REMOVED,"32,16",NF-BoT-IoT,"0,1,2",11,45,54
+REMOVED,"32,16",NF-ToN-IoT,"0,1,2",11,45,54
+REPAIRED,"128,64,32",NF-BoT-IoT,"0,1,2",11,45,54
+REPAIRED,"128,64,32",NF-ToN-IoT,"0,1,2",11,45,54
+REPAIRED,"32,16",NF-BoT-IoT,"0,1,2",11,45,54
+REPAIRED,"32,16",NF-ToN-IoT,"0,1,2",11,45,54

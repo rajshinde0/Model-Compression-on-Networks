@@ -1,0 +1,79 @@
+840
+(('32-16', 'NF-BoT-IoT', 'asis', 'full'), 10)
+128-64-32 Bot-IoT asis full IoT-23 10 F1 0.744/0.536 ev own 0.859 [0.01,1.00] uns 0.478 [0.00,1.00]
+128-64-32 Bot-IoT asis full TON_IoT 10 F1 0.744/0.553 ev own 0.859 [0.01,1.00] uns 0.744 [0.02,1.00]
+128-64-32 NF-BoT-IoT asis full NF-ToN-IoT 10 F1 0.972/0.453 ev own 0.436 [0.12,0.93] uns 0.448 [0.00,0.83]
+128-64-32 NF-BoT-IoT drop full NF-ToN-IoT 10 F1 0.981/0.427 ev own 0.979 [0.97,0.99] uns 0.997 [0.99,1.00]
+128-64-32 NF-BoT-IoT mag full NF-ToN-IoT 10 F1 0.972/0.562 ev own 0.964 [0.95,1.00] uns 0.962 [0.62,1.00]
+128-64-32 NF-ToN-IoT asis full NF-CIC2018 10 F1 0.865/0.651 ev own 0.884 [0.73,1.00] uns 0.945 [0.81,1.00]
+128-64-32 NF-ToN-IoT drop full NF-CIC2018 10 F1 0.847/0.569 ev own 0.975 [0.80,1.00] uns 0.977 [0.83,1.00]
+128-64-32 NF-ToN-IoT mag full NF-CIC2018 10 F1 0.871/0.658 ev own 0.449 [0.19,1.00] uns 0.322 [0.03,1.00]
+32-16 Bot-IoT asis full IoT-23 10 F1 0.742/0.514 ev own 0.972 [0.75,1.00] uns 0.309 [0.00,1.00]
+32-16 Bot-IoT asis full TON_IoT 10 F1 0.742/0.545 ev own 0.972 [0.75,1.00] uns 0.656 [0.33,1.00]
+32-16 NF-BoT-IoT asis full NF-ToN-IoT 10 F1 0.970/0.503 ev own 0.314 [0.13,0.75] uns 0.257 [0.00,0.61]
+32-16 NF-BoT-IoT drop full NF-ToN-IoT 10 F1 0.979/0.432 ev own 0.785 [0.01,0.99] uns 0.866 [0.33,1.00]
+32-16 NF-BoT-IoT mag full NF-ToN-IoT 10 F1 0.969/0.515 ev own 0.945 [0.84,1.00] uns 0.927 [0.61,1.00]
+32-16 NF-ToN-IoT asis full NF-CIC2018 10 F1 0.847/0.658 ev own 0.944 [0.74,1.00] uns 0.983 [0.92,1.00]
+32-16 NF-ToN-IoT drop full NF-CIC2018 10 F1 0.821/0.547 ev own 0.980 [0.90,1.00] uns 0.970 [0.72,1.00]
+32-16 NF-ToN-IoT mag full NF-CIC2018 10 F1 0.849/0.701 ev own 0.341 [0.13,0.78] uns 0.248 [0.09,0.46]
+lr Bot-IoT asis full IoT-23 20 F1 0.534/0.502 ev own 0.001 [0.00,0.00] uns 0.000 [0.00,0.00]
+lr Bot-IoT asis full TON_IoT 20 F1 0.534/0.488 ev own 0.001 [0.00,0.00] uns 0.030 [0.02,0.04]
+lr NF-BoT-IoT asis full NF-ToN-IoT 20 F1 0.894/0.402 ev own 0.958 [0.95,0.96] uns 1.000 [1.00,1.00]
+lr NF-BoT-IoT drop full NF-ToN-IoT 20 F1 0.963/0.419 ev own 0.002 [0.00,0.00] uns 0.314 [0.31,0.32]
+lr NF-BoT-IoT mag full NF-ToN-IoT 20 F1 0.883/0.396 ev own 1.000 [1.00,1.00] uns 1.000 [1.00,1.00]
+lr NF-ToN-IoT asis full NF-CIC2018 20 F1 0.715/0.591 ev own 0.000 [0.00,0.00] uns 0.000 [0.00,0.00]
+lr NF-ToN-IoT drop full NF-CIC2018 20 F1 0.716/0.579 ev own 0.000 [0.00,0.00] uns 0.000 [0.00,0.00]
+lr NF-ToN-IoT mag full NF-CIC2018 20 F1 0.704/0.554 ev own 0.000 [0.00,0.00] uns 0.000 [0.00,0.00]
+tree Bot-IoT asis ccp40 IoT-23 20 F1 0.921/0.713 ev own 0.875 [0.56,1.00] uns 0.330 [0.00,1.00] | dgap -0.015 w0  | dev own +0.073 uns +0.105 gap +0.032 own>4 
+tree Bot-IoT asis ccp40 TON_IoT 20 F1 0.921/0.611 ev own 0.875 [0.56,1.00] uns 0.473 [0.17,1.00] | dgap -0.018 w0  | dev own +0.073 uns +0.093 gap +0.020 own>5 
+tree Bot-IoT asis ccp60 IoT-23 20 F1 0.852/0.717 ev own 0.989 [0.87,1.00] uns 0.850 [0.00,1.00] | dgap -0.088 w1 CLEAR | dev own +0.188 uns +0.626 gap +0.438 own>6 CLEAR
+tree Bot-IoT asis ccp60 TON_IoT 20 F1 0.852/0.632 ev own 0.989 [0.87,1.00] uns 0.887 [0.19,1.00] | dgap -0.108 w1 CLEAR | dev own +0.188 uns +0.508 gap +0.320 own>5 
+tree Bot-IoT asis ccp80 IoT-23 20 F1 0.661/0.746 ev own 0.990 [0.87,1.00] uns 0.850 [0.00,1.00] | dgap -0.308 w0 CLEAR | dev own +0.188 uns +0.626 gap +0.438 own>6 CLEAR
+tree Bot-IoT asis ccp80 TON_IoT 20 F1 0.661/0.593 ev own 0.990 [0.87,1.00] uns 0.885 [0.15,1.00] | dgap -0.260 w0 CLEAR | dev own +0.188 uns +0.505 gap +0.317 own>5 
+tree Bot-IoT asis full IoT-23 20 F1 0.935/0.712 ev own 0.802 [0.00,0.95] uns 0.224 [0.00,0.89]
+tree Bot-IoT asis full TON_IoT 20 F1 0.935/0.608 ev own 0.802 [0.00,0.95] uns 0.380 [0.07,0.90]
+tree NF-BoT-IoT asis ccp40 NF-ToN-IoT 20 F1 0.968/0.578 ev own 0.662 [0.50,0.87] uns 0.726 [0.32,0.89] | dgap +0.013 w18  | dev own +0.007 uns +0.036 gap +0.029 own>7 
+tree NF-BoT-IoT asis ccp60 NF-ToN-IoT 20 F1 0.968/0.576 ev own 0.579 [0.49,0.86] uns 0.514 [0.31,0.89] | dgap +0.014 w18  | dev own -0.076 uns -0.176 gap -0.100 own>10 
+tree NF-BoT-IoT asis ccp80 NF-ToN-IoT 20 F1 0.964/0.580 ev own 0.515 [0.49,0.53] uns 0.303 [0.16,0.40] | dgap +0.006 w17  | dev own -0.141 uns -0.387 gap -0.247 own>16 CLEAR
+tree NF-BoT-IoT asis full NF-ToN-IoT 20 F1 0.968/0.591 ev own 0.655 [0.49,0.86] uns 0.690 [0.25,0.94]
+tree NF-BoT-IoT drop ccp40 NF-ToN-IoT 20 F1 0.979/0.414 ev own 0.979 [0.97,0.99] uns 0.999 [1.00,1.00] | dgap +0.008 w17 CLEAR | dev own +0.000 uns -0.000 gap -0.000 own>17 
+tree NF-BoT-IoT drop ccp60 NF-ToN-IoT 20 F1 0.975/0.409 ev own 0.979 [0.97,0.99] uns 0.999 [1.00,1.00] | dgap +0.010 w18 CLEAR | dev own -0.000 uns -0.001 gap -0.000 own>15 
+tree NF-BoT-IoT drop ccp80 NF-ToN-IoT 20 F1 0.964/0.496 ev own 0.987 [0.98,1.00] uns 0.999 [1.00,1.00] | dgap -0.088 w3 CLEAR | dev own +0.008 uns -0.000 gap -0.008 own>20 CLEAR
+tree NF-BoT-IoT drop full NF-ToN-IoT 20 F1 0.978/0.422 ev own 0.979 [0.97,0.99] uns 1.000 [1.00,1.00]
+tree NF-BoT-IoT mag ccp40 NF-ToN-IoT 20 F1 0.968/0.576 ev own 0.957 [0.95,0.96] uns 1.000 [1.00,1.00] | dgap +0.006 w13  | dev own +0.000 uns -0.000 gap -0.000 own>7 
+tree NF-BoT-IoT mag ccp60 NF-ToN-IoT 20 F1 0.967/0.573 ev own 0.963 [0.96,0.97] uns 1.000 [1.00,1.00] | dgap +0.008 w17  | dev own +0.007 uns +0.000 gap -0.007 own>20 CLEAR
+tree NF-BoT-IoT mag ccp80 NF-ToN-IoT 20 F1 0.962/0.579 ev own 0.962 [0.96,0.97] uns 1.000 [1.00,1.00] | dgap -0.002 w8  | dev own +0.006 uns +0.000 gap -0.006 own>18 CLEAR
+tree NF-BoT-IoT mag full NF-ToN-IoT 20 F1 0.968/0.582 ev own 0.957 [0.95,0.96] uns 1.000 [1.00,1.00]
+tree NF-ToN-IoT asis ccp40 NF-CIC2018 20 F1 0.826/0.592 ev own 0.857 [0.81,0.98] uns 0.995 [0.99,1.00] | dgap -0.012 w0 CLEAR | dev own +0.024 uns +0.001 gap -0.023 own>14 
+tree NF-ToN-IoT asis ccp60 NF-CIC2018 20 F1 0.824/0.595 ev own 0.871 [0.80,0.98] uns 0.994 [0.99,1.00] | dgap -0.016 w0 CLEAR | dev own +0.037 uns +0.001 gap -0.037 own>13 
+tree NF-ToN-IoT asis ccp80 NF-CIC2018 20 F1 0.817/0.553 ev own 0.999 [1.00,1.00] uns 1.000 [1.00,1.00] | dgap +0.019 w18 CLEAR | dev own +0.166 uns +0.007 gap -0.160 own>20 CLEAR
+tree NF-ToN-IoT asis full NF-CIC2018 20 F1 0.826/0.581 ev own 0.833 [0.77,0.91] uns 0.993 [0.99,1.00]
+tree NF-ToN-IoT drop ccp40 NF-CIC2018 20 F1 0.826/0.586 ev own 0.839 [0.83,0.85] uns 1.000 [1.00,1.00] | dgap -0.014 w2 CLEAR | dev own +0.017 uns +0.003 gap -0.014 own>17 
+tree NF-ToN-IoT drop ccp60 NF-CIC2018 20 F1 0.825/0.597 ev own 0.842 [0.83,0.86] uns 1.000 [1.00,1.00] | dgap -0.026 w0 CLEAR | dev own +0.019 uns +0.003 gap -0.016 own>15 
+tree NF-ToN-IoT drop ccp80 NF-CIC2018 20 F1 0.797/0.569 ev own 0.583 [0.56,0.63] uns 0.949 [0.94,0.95] | dgap -0.026 w3 CLEAR | dev own -0.239 uns -0.047 gap +0.192 own>0 CLEAR
+tree NF-ToN-IoT drop full NF-CIC2018 20 F1 0.825/0.571 ev own 0.822 [0.73,0.85] uns 0.997 [0.98,1.00]
+tree NF-ToN-IoT mag ccp40 NF-CIC2018 20 F1 0.825/0.596 ev own 0.791 [0.59,0.97] uns 0.972 [0.93,1.00] | dgap -0.006 w0 CLEAR | dev own +0.027 uns +0.008 gap -0.019 own>15 
+tree NF-ToN-IoT mag ccp60 NF-CIC2018 20 F1 0.823/0.600 ev own 0.866 [0.78,0.96] uns 0.976 [0.92,1.00] | dgap -0.013 w1 CLEAR | dev own +0.102 uns +0.013 gap -0.089 own>16 CLEAR
+tree NF-ToN-IoT mag ccp80 NF-CIC2018 20 F1 0.817/0.553 ev own 1.000 [1.00,1.00] uns 1.000 [1.00,1.00] | dgap +0.028 w18 CLEAR | dev own +0.236 uns +0.036 gap -0.200 own>20 CLEAR
+tree NF-ToN-IoT mag full NF-CIC2018 20 F1 0.825/0.589 ev own 0.764 [0.57,0.97] uns 0.964 [0.92,1.00]
+--- bot tree per split
+0 [('full', 0.951, 0.888, 0.904), ('ccp40', 0.951, 0.888, 0.904), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+1 [('full', 0.882, 0.888, 0.851), ('ccp40', 1.0, 1.0, 1.0), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+2 [('full', 0.833, 0.004, 0.183), ('ccp40', 0.833, 0.004, 0.183), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+3 [('full', 0.912, 0.004, 0.245), ('ccp40', 1.0, 1.0, 1.0), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+4 [('full', 0.867, 0.004, 0.241), ('ccp40', 0.867, 0.004, 0.241), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+5 [('full', 0.845, 0.001, 0.195), ('ccp40', 0.845, 0.001, 0.195), ('ccp60', 0.872, 0.001, 0.194), ('ccp80', 0.871, 0.001, 0.152)]
+6 [('full', 0.832, 0.004, 0.19), ('ccp40', 0.832, 0.004, 0.184), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+7 [('full', 0.92, 0.004, 0.298), ('ccp40', 0.92, 0.004, 0.298), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+8 [('full', 0.897, 0.002, 0.267), ('ccp40', 0.897, 0.002, 0.267), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+9 [('full', 0.95, 0.888, 0.904), ('ccp40', 0.95, 0.888, 0.904), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+10 [('full', 0.912, 0.004, 0.246), ('ccp40', 0.912, 0.004, 0.246), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+11 [('full', 0.001, 0.004, 0.066), ('ccp40', 0.558, 0.004, 0.173), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+12 [('full', 0.335, 0.001, 0.122), ('ccp40', 0.952, 0.001, 0.249), ('ccp60', 0.976, 0.001, 0.25), ('ccp80', 0.98, 0.002, 0.274)]
+13 [('full', 0.84, 0.888, 0.854), ('ccp40', 0.84, 0.888, 0.854), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+14 [('full', 0.915, 0.004, 0.248), ('ccp40', 0.915, 0.004, 0.248), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+15 [('full', 0.627, 0.001, 0.231), ('ccp40', 0.627, 0.001, 0.231), ('ccp60', 0.941, 0.002, 0.304), ('ccp80', 0.941, 0.002, 0.268)]
+16 [('full', 0.806, 0.004, 0.19), ('ccp40', 0.806, 0.004, 0.19), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+17 [('full', 0.844, 0.004, 0.191), ('ccp40', 0.844, 0.004, 0.191), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+18 [('full', 0.914, 0.002, 0.266), ('ccp40', 1.0, 1.0, 1.0), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
+19 [('full', 0.95, 0.888, 0.904), ('ccp40', 0.95, 0.888, 0.904), ('ccp60', 1.0, 1.0, 1.0), ('ccp80', 1.0, 1.0, 1.0)]
