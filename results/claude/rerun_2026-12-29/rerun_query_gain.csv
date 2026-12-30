@@ -1,0 +1,7 @@
+data,model_pool_pairs,no_feedback_mean,sixteen_query_mean,fair_gain_mean,fair_gain_median,fair_gain_mean_of_22_groups,fair_gain_max_group,gain_at_equal_budget,paper_formula_mean,paper_formula_max
+recorded results,826,0.6372,0.7935,+0.1563,+0.0233,+0.1367,+0.3086,+0.1015,+0.3908,+0.7435
+"rerun, original data",826,0.6372,0.7936,+0.1564,+0.0256,+0.1374,+0.3363,+0.1022,+0.3925,+0.7435
+"recorded results, NF only",472,0.6815,0.8584,+0.1769,+0.0804,+0.1095,+0.2998,+0.1471,+0.3189,+0.5000
+"rerun, original data, NF only",472,0.6815,0.8579,+0.1764,+0.0818,+0.1100,+0.3108,+0.1474,+0.3189,+0.5000
+"rerun, duration removed (NF only)",472,0.8288,0.9183,+0.0895,+0.0025,+0.0876,+0.4056,+0.1644,+0.2123,+0.8057
+"rerun, duration repaired (NF only)",472,0.7265,0.9582,+0.2318,+0.0093,+0.1644,+0.4216,+0.2492,+0.2605,+0.5000

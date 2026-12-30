@@ -1,0 +1,30 @@
+1. "783 compressed variants, each evaluated on" all three axes
+   files 783 | uncompressed 78 | compressed 705 | scored for accuracy 723 | for evasion 354
+2. "70 of 116 paired cells show no shift"
+   cells 116 | compare an uncompressed model with itself 16 | null 70 | null without those 54 of 100
+3. "pruning degrades clean accuracy in 32 cells"
+   cells with fewer seeds passing the gate, by method {'qat_int8': 3, 'prune': 17, 'prune_then_int8': 11, 'ptq_int8': 1} total 32
+4. "int8 cuts size by about 4x" and "int8 input and output saves the most"
+   MLP(128,64,32) fp32_tflite   49111 bytes, 1.00 times smaller, saves 0, per flow 32.6 us, batched 252440 flows per s
+   MLP(128,64,32) ptq_int8      21005 bytes, 2.34 times smaller, saves 28105, per flow 27.2 us, batched 320502 flows per s
+   MLP(128,64,32) ptq_int8_io   20645 bytes, 2.38 times smaller, saves 28465, per flow 159.7 us, batched 324469 flows per s
+   MLP(128,64,32) qat_int8      16312 bytes, 3.01 times smaller, saves 32799, per flow 27.2 us, batched 320135 flows per s
+   MLP(32,16) fp32_tflite    5539 bytes, 1.00 times smaller, saves 0, per flow 21.4 us, batched 2661391 flows per s
+   MLP(32,16) ptq_int8       4946 bytes, 1.12 times smaller, saves 593, per flow 21.3 us, batched 2586099 flows per s
+   MLP(32,16) ptq_int8_io    4591 bytes, 1.21 times smaller, saves 948, per flow 153.0 us, batched 2708743 flows per s
+   MLP(32,16) qat_int8       4351 bytes, 1.27 times smaller, saves 1188, per flow 21.3 us, batched 2587358 flows per s
+5. "Keep unpruned trees for batches, 2.6x faster than neural inference"
+   against int8 MLP(128,64,32): unpruned tree 2.48x, tree pruned at 0.8 2.58x; single flow: tree 33.4x slower
+   against int8 MLP(32,16): unpruned tree 0.31x, tree pruned at 0.8 0.32x; single flow: tree 42.7x slower
+6. "Peak memory 42.8 to 43.7 MB" for every model
+   networks 42767 to 43682 kB (24 cells)
+    decision_tree 96412 to 96816 kB, 90 runs
+    logistic_regression 93908 to 94072 kB, 36 runs
+   892x = 892 (smallest process against the largest network file)
+7. runs: accepted 216 + 63 + 63 rejected 0
+8. "runtime dominates 102x": slowest over fastest per flow 102.5
+9. "Exports reproduce Keras exactly"
+   pairs 80 | macro-F1 differs 0 | ROC-AUC differs 32 largest 0.151 | gate result differs 1
+10. screening: directions 50 | pass with any model 10 | pass both ways 0 | datasets ['Bot-IoT', 'IoT-23', 'NF-BoT-IoT', 'NF-CIC2018', 'NF-ToN-IoT', 'NF-UNSW', 'TON_IoT', 'UNSW-NB15']
+11. src_bytes zero in IoT-23: attacks 99.5%, all flows 98.9% | NF-CIC2018 benign 88.0%
+12. duration in the NF files: rows 1301768 | above zero 495893 | all of those between 4188.3 and 4295.0 seconds

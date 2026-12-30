@@ -1,0 +1,24 @@
+published evasion | table size 36 -> 48 | established 4 own worse 4 -> established 5 own worse 5 unseen worse 0
+     fixed 0.5 only: 5 own 5
+     decision default ccp 0.4 Bot-IoT -> IoT-23 fixed_0.5 own +0.5561 unseen +0.0001 gap -0.5559 floor 0.0006 
+     decision default ccp 0.4 Bot-IoT -> TON_IoT fixed_0.5 own +0.5561 unseen +0.1069 gap -0.4492 floor 0.0053 DROPPED BY PROJECT TABLE
+published unreachable | table size 144 -> 192 | established 3 own worse 3 -> established 4 own worse 4 unseen worse 0
+     fixed 0.5 only: 4 own 4
+     decision default ccp 0.4 Bot-IoT -> IoT-23 fixed_0.5 own -0.8695 unseen -0.0003 gap +0.8691 floor 0.6674 
+     decision default ccp 0.4 Bot-IoT -> TON_IoT fixed_0.5 own -0.8695 unseen -0.0303 gap +0.8392 floor 0.6741 DROPPED BY PROJECT TABLE
+drop evasion | table size 36 -> 48 | established 4 own worse 3 -> established 5 own worse 4 unseen worse 1
+     fixed 0.5 only: 5 own 4
+     decision default ccp 0.4 Bot-IoT -> IoT-23 fixed_0.5 own +0.5561 unseen +0.0001 gap -0.5559 floor 0.0006 
+     decision default ccp 0.4 Bot-IoT -> TON_IoT fixed_0.5 own +0.5561 unseen +0.1069 gap -0.4492 floor 0.0053 DROPPED BY PROJECT TABLE
+drop unreachable | table size 144 -> 192 | established 2 own worse 1 -> established 3 own worse 2 unseen worse 1
+     fixed 0.5 only: 3 own 2
+     decision default ccp 0.4 Bot-IoT -> IoT-23 fixed_0.5 own -0.8695 unseen -0.0003 gap +0.8691 floor 0.6674 
+     decision default ccp 0.4 Bot-IoT -> TON_IoT fixed_0.5 own -0.8695 unseen -0.0303 gap +0.8392 floor 0.6741 DROPPED BY PROJECT TABLE
+mag evasion | table size 36 -> 48 | established 6 own worse 5 -> established 7 own worse 6 unseen worse 1
+     fixed 0.5 only: 7 own 6
+     decision default ccp 0.4 Bot-IoT -> IoT-23 fixed_0.5 own +0.5561 unseen +0.0001 gap -0.5559 floor 0.0006 
+     decision default ccp 0.4 Bot-IoT -> TON_IoT fixed_0.5 own +0.5561 unseen +0.1069 gap -0.4492 floor 0.0053 DROPPED BY PROJECT TABLE
+mag unreachable | table size 144 -> 192 | established 1 own worse 1 -> established 2 own worse 2 unseen worse 0
+     fixed 0.5 only: 2 own 2
+     decision default ccp 0.4 Bot-IoT -> IoT-23 fixed_0.5 own -0.8695 unseen -0.0003 gap +0.8691 floor 0.6674 
+     decision default ccp 0.4 Bot-IoT -> TON_IoT fixed_0.5 own -0.8695 unseen -0.0303 gap +0.8392 floor 0.6741 DROPPED BY PROJECT TABLE

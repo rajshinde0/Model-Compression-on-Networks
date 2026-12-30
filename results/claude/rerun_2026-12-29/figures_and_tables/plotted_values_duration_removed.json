@@ -1,0 +1,478 @@
+{
+ "Fig2 Bot-IoT->IoT-23 Decision tree ccp": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2073,
+   0.2073,
+   0.1892,
+   0.1178,
+   0.0102
+  ],
+  "established": [
+   0.6,
+   0.8
+  ]
+ },
+ "Fig2 Bot-IoT->IoT-23 MLP (128,64,32) prune": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2146,
+   0.1329,
+   0.0547,
+   0.0863,
+   0.0563
+  ],
+  "established": []
+ },
+ "Fig2 Bot-IoT->IoT-23 MLP (32,16) prune": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2248,
+   0.1553,
+   0.2318,
+   0.2155,
+   0.0208
+  ],
+  "established": []
+ },
+ "Fig2 Bot-IoT->IoT-23 MLP (128,64,32) prune_then_int8": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2146,
+   0.0024,
+   -0.0246,
+   0.0072,
+   0.0146
+  ],
+  "established": [
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ]
+ },
+ "Fig2 Bot-IoT->IoT-23 MLP (32,16) prune_then_int8": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2248,
+   0.0237,
+   0.0307,
+   0.017,
+   -0.0094
+  ],
+  "established": [
+   0.2,
+   0.4,
+   0.6
+  ]
+ },
+ "Fig2 Bot-IoT->TON_IoT Decision tree ccp": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.3089,
+   0.3089,
+   0.2907,
+   0.2261,
+   0.1646
+  ],
+  "established": [
+   0.4,
+   0.6
+  ]
+ },
+ "Fig2 Bot-IoT->TON_IoT MLP (128,64,32) prune": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2056,
+   0.2034,
+   0.1463,
+   0.1607,
+   0.1742
+  ],
+  "established": []
+ },
+ "Fig2 Bot-IoT->TON_IoT MLP (32,16) prune": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2119,
+   0.1918,
+   0.2148,
+   0.1985,
+   0.1306
+  ],
+  "established": []
+ },
+ "Fig2 Bot-IoT->TON_IoT MLP (128,64,32) prune_then_int8": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2056,
+   0.1561,
+   0.1365,
+   0.1533,
+   0.1631
+  ],
+  "established": []
+ },
+ "Fig2 Bot-IoT->TON_IoT MLP (32,16) prune_then_int8": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2119,
+   0.1647,
+   0.1689,
+   0.1579,
+   0.1122
+  ],
+  "established": [
+   0.2,
+   0.4,
+   0.6
+  ]
+ },
+ "Fig2 NF-BoT-IoT->NF-ToN-IoT Decision tree ccp": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.5525,
+   0.5522,
+   0.5615,
+   0.5574,
+   0.5473
+  ],
+  "established": [
+   0.4
+  ]
+ },
+ "Fig2 NF-BoT-IoT->NF-ToN-IoT MLP (128,64,32) prune": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.5657,
+   0.5617,
+   0.5613,
+   0.5606,
+   0.5476
+  ],
+  "established": []
+ },
+ "Fig2 NF-BoT-IoT->NF-ToN-IoT MLP (32,16) prune": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.557,
+   0.5565,
+   0.5473,
+   0.501,
+   0.4359
+  ],
+  "established": []
+ },
+ "Fig2 NF-BoT-IoT->NF-ToN-IoT MLP (128,64,32) prune_then_int8": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.5657,
+   0.5547,
+   0.5504,
+   0.5504,
+   0.525
+  ],
+  "established": [
+   0.6
+  ]
+ },
+ "Fig2 NF-BoT-IoT->NF-ToN-IoT MLP (32,16) prune_then_int8": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.557,
+   0.5128,
+   0.5268,
+   0.4952,
+   0.4158
+  ],
+  "established": []
+ },
+ "Fig2 NF-ToN-IoT->NF-CIC2018 Decision tree ccp": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2527,
+   0.2513,
+   0.2457,
+   0.242,
+   0.2332
+  ],
+  "established": [
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ]
+ },
+ "Fig2 NF-ToN-IoT->NF-CIC2018 MLP (128,64,32) prune": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2645,
+   0.2362,
+   0.234,
+   0.2408,
+   0.2618
+  ],
+  "established": []
+ },
+ "Fig2 NF-ToN-IoT->NF-CIC2018 MLP (32,16) prune": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2647,
+   0.223,
+   0.2166,
+   0.2242,
+   0.2039
+  ],
+  "established": [
+   0.4
+  ]
+ },
+ "Fig2 NF-ToN-IoT->NF-CIC2018 MLP (128,64,32) prune_then_int8": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2645,
+   0.2426,
+   0.2428,
+   0.2513,
+   0.2554
+  ],
+  "established": []
+ },
+ "Fig2 NF-ToN-IoT->NF-CIC2018 MLP (32,16) prune_then_int8": {
+  "levels": [
+   0,
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  "gaps": [
+   0.2647,
+   0.2325,
+   0.2222,
+   0.2212,
+   0.1995
+  ],
+  "established": []
+ },
+ "Fig3 reversal 1": {
+  "label": "MLP (32,16) QAT int8, NF-ToN-IoT \u2192 NF-CIC2018, seed 9",
+  "rates": [
+   0.1024,
+   0.1469,
+   0.9998,
+   0.9911,
+   0.0074,
+   0.0001
+  ],
+  "largest_drop": 0.9838
+ },
+ "Fig3 reversal 2": {
+  "label": "MLP (128,64,32) pruned 0.8, NF-ToN-IoT \u2192 NF-CIC2018, seed 1",
+  "rates": [
+   0.1063,
+   0.282,
+   0.989,
+   0.9953,
+   0.9048,
+   0.05
+  ],
+  "largest_drop": 0.8548
+ },
+ "Fig3 reversal 3": {
+  "label": "MLP (128,64,32) pruned+int8 0.8, NF-ToN-IoT \u2192 NF-CIC2018, seed 1",
+  "rates": [
+   0.1355,
+   0.293,
+   0.9848,
+   0.9917,
+   0.8879,
+   0.0687
+  ],
+  "largest_drop": 0.8192
+ },
+ "Fig3 reversal 4": {
+  "label": "MLP (128,64,32) QAT int8, NF-ToN-IoT \u2192 NF-CIC2018, seed 5",
+  "rates": [
+   0.1704,
+   0.3463,
+   0.9987,
+   0.9177,
+   0.1458,
+   0.0002
+  ],
+  "largest_drop": 0.7719
+ },
+ "Fig3 reversal 5": {
+  "label": "Decision tree unpruned, NF-ToN-IoT \u2192 NF-CIC2018, seed 2",
+  "rates": [
+   0.1721,
+   0.3416,
+   0.2214,
+   0.9511,
+   0.2055,
+   0.8452
+  ],
+  "largest_drop": 0.7456
+ },
+ "Fig3 reversal 6": {
+  "label": "MLP (32,16) fp32, NF-ToN-IoT \u2192 NF-CIC2018, seed 9",
+  "rates": [
+   0.1439,
+   0.2158,
+   0.9989,
+   0.8263,
+   0.1072,
+   0.0001
+  ],
+  "largest_drop": 0.7191
+ },
+ "Fig3 share": {
+  "curves": 1298,
+  "falling": 519,
+  "percent": 39.98
+ },
+ "Fig4 verdicts": {
+  "decision_tree default ccp 0.2": "UNRESOLVED",
+  "decision_tree default ccp 0.4": "TRADE-OFF",
+  "decision_tree default ccp 0.6": "TRADE-OFF",
+  "decision_tree default ccp 0.8": "TRADE-OFF",
+  "keras_mlp 128,64,32 prune 0.2": "NOT WORTH IT",
+  "keras_mlp 128,64,32 prune 0.4": "NOT WORTH IT",
+  "keras_mlp 128,64,32 prune 0.6": "NOT WORTH IT",
+  "keras_mlp 128,64,32 prune 0.8": "NOT WORTH IT",
+  "keras_mlp 128,64,32 prune_then_int8 0.2": "UNRESOLVED",
+  "keras_mlp 128,64,32 prune_then_int8 0.4": "UNRESOLVED",
+  "keras_mlp 128,64,32 prune_then_int8 0.6": "UNRESOLVED",
+  "keras_mlp 128,64,32 prune_then_int8 0.8": "FREE",
+  "keras_mlp 128,64,32 ptq_int8": "TRADE-OFF",
+  "keras_mlp 128,64,32 ptq_int8_io": "TRADE-OFF",
+  "keras_mlp 128,64,32 qat_int8": "FREE",
+  "keras_mlp 32,16 prune 0.2": "NOT WORTH IT",
+  "keras_mlp 32,16 prune 0.4": "NOT WORTH IT",
+  "keras_mlp 32,16 prune 0.6": "NOT WORTH IT",
+  "keras_mlp 32,16 prune 0.8": "NOT WORTH IT",
+  "keras_mlp 32,16 prune_then_int8 0.2": "UNRESOLVED",
+  "keras_mlp 32,16 prune_then_int8 0.4": "UNRESOLVED",
+  "keras_mlp 32,16 prune_then_int8 0.6": "UNRESOLVED",
+  "keras_mlp 32,16 prune_then_int8 0.8": "FREE",
+  "keras_mlp 32,16 ptq_int8": "FREE",
+  "keras_mlp 32,16 ptq_int8_io": "TRADE-OFF",
+  "keras_mlp 32,16 qat_int8": "FREE",
+  "logistic_regression default wq_int8": "NOT WORTH IT"
+ }
+}

@@ -1,0 +1,117 @@
+﻿model,method,trained_on,tested_on,training_seeds,gap_uncompressed,gap_compressed,gap_change,sd,own_f1_change,unseen_f1_change,unseen_f1,unseen_roc_auc,clears_first_floor,clears_conservative_floor,label
+Tree,Uncompressed,Bot-IoT,IoT-23,3,0.2073,0.2073,0.0,0.0,0.0,0.0,0.7274,0.6656,False,False,NULL — below this cell's own noise floor
+Tree,Uncompressed,Bot-IoT,TON_IoT,3,0.3089,0.3089,0.0,0.0,0.0,0.0,0.6258,0.6169,False,False,NULL — below this cell's own noise floor
+Tree,Pruned 0.2,Bot-IoT,IoT-23,3,0.2073,0.2073,0.0,0.0,0.0,0.0,0.7274,0.6656,False,False,NULL — below this cell's own noise floor
+Tree,Pruned 0.2,Bot-IoT,TON_IoT,3,0.3089,0.3089,0.0,0.0,0.0,0.0,0.6258,0.6169,False,False,NULL — below this cell's own noise floor
+Tree,Pruned 0.4,Bot-IoT,IoT-23,3,0.2073,0.1892,-0.0181,0.0,-0.0181,0.0,0.7274,0.6656,False,False,NULL — below this cell's own noise floor
+Tree,Pruned 0.4,Bot-IoT,TON_IoT,3,0.3089,0.2907,-0.0182,0.00012,-0.0181,0.0001,0.6259,0.617,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Tree,Pruned 0.6,Bot-IoT,IoT-23,3,0.2073,0.1178,-0.0895,6e-05,-0.09,-0.0005,0.7269,0.6658,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Tree,Pruned 0.6,Bot-IoT,TON_IoT,3,0.3089,0.2261,-0.0827,0.00647,-0.09,-0.0073,0.6186,0.6212,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Tree,Pruned 0.8,Bot-IoT,IoT-23,3,0.2073,0.0102,-0.1971,0.00491,-0.1786,0.0185,0.7459,0.6823,True,True,MIXED (ROC moved too — not calibration-only)
+Tree,Pruned 0.8,Bot-IoT,TON_IoT,3,0.3089,0.1646,-0.1442,0.02707,-0.1786,-0.0344,0.5915,0.6677,True,False,MIXED (ROC moved too — not calibration-only)
+Tree,Uncompressed,NF-BoT-IoT,NF-ToN-IoT,3,0.3777,0.3777,0.0,0.0,0.0,0.0,0.592,0.6176,False,False,NULL — below this cell's own noise floor
+Tree,Pruned 0.2,NF-BoT-IoT,NF-ToN-IoT,3,0.3777,0.3772,-0.0005,0.00035,0.0,0.0005,0.5925,0.6199,False,False,NULL — below this cell's own noise floor
+Tree,Pruned 0.4,NF-BoT-IoT,NF-ToN-IoT,3,0.3777,0.3971,0.0194,0.00017,0.0003,-0.0191,0.5729,0.5946,True,True,MIXED (ROC moved too — not calibration-only)
+Tree,Pruned 0.6,NF-BoT-IoT,NF-ToN-IoT,3,0.3777,0.4051,0.0275,0.00058,-0.0017,-0.0292,0.5628,0.606,True,True,MIXED (ROC moved too — not calibration-only)
+Tree,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,3,0.3777,0.4005,0.0228,0.00064,-0.0067,-0.0295,0.5625,0.6113,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Tree,Uncompressed,NF-ToN-IoT,NF-CIC2018,3,0.2794,0.2794,0.0,0.0,0.0,0.0,0.5526,0.6418,False,False,NULL — below this cell's own noise floor
+Tree,Pruned 0.2,NF-ToN-IoT,NF-CIC2018,3,0.2794,0.2791,-0.0003,0.00023,0.0002,0.0005,0.5531,0.644,False,False,NULL — below this cell's own noise floor
+Tree,Pruned 0.4,NF-ToN-IoT,NF-CIC2018,3,0.2794,0.2632,-0.0162,0.00023,0.0009,0.0171,0.5697,0.6416,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Tree,Pruned 0.6,NF-ToN-IoT,NF-CIC2018,3,0.2794,0.2592,-0.0201,0.00064,-0.0025,0.0176,0.5703,0.6117,True,True,MIXED (ROC moved too — not calibration-only)
+Tree,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,3,0.2794,0.2905,0.0111,0.00023,-0.0101,-0.0212,0.5314,0.6323,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Logistic regression,Uncompressed,Bot-IoT,IoT-23,3,0.0164,0.0164,0.0,0.0,0.0,0.0,0.5117,0.5909,False,False,NULL — below this cell's own noise floor
+Logistic regression,Uncompressed,Bot-IoT,TON_IoT,3,0.0443,0.0443,0.0,0.0,0.0,0.0,0.4838,0.5358,False,False,NULL — below this cell's own noise floor
+Logistic regression,int8 weights,Bot-IoT,IoT-23,3,0.0164,0.0163,-0.0001,0.0,0.0,0.0001,0.5118,0.5907,False,False,NULL — below this cell's own noise floor
+Logistic regression,int8 weights,Bot-IoT,TON_IoT,3,0.0443,0.0442,-0.0001,0.0,0.0,0.0001,0.4839,0.5357,False,False,NULL — below this cell's own noise floor
+Logistic regression,Uncompressed,NF-BoT-IoT,NF-ToN-IoT,3,0.4876,0.4876,0.0,0.0,0.0,0.0,0.4016,0.2176,False,False,NULL — below this cell's own noise floor
+Logistic regression,int8 weights,NF-BoT-IoT,NF-ToN-IoT,3,0.4876,0.4881,0.0005,0.0,0.0004,-0.0001,0.4015,0.2172,False,False,NULL — below this cell's own noise floor
+Logistic regression,Uncompressed,NF-ToN-IoT,NF-CIC2018,3,0.1301,0.1301,0.0,0.0,0.0,0.0,0.5925,0.8405,False,False,NULL — below this cell's own noise floor
+Logistic regression,int8 weights,NF-ToN-IoT,NF-CIC2018,3,0.1301,0.1333,0.0032,0.0,0.0004,-0.0028,0.5897,0.8395,False,False,NULL — below this cell's own noise floor
+Large network,Uncompressed,Bot-IoT,IoT-23,10,0.2146,0.2146,0.0,0.0,0.0,0.0,0.5366,0.6707,False,False,NULL — below this cell's own noise floor
+Large network,Uncompressed,Bot-IoT,TON_IoT,10,0.2056,0.2056,0.0,0.0,0.0,0.0,0.5456,0.6361,False,False,NULL — below this cell's own noise floor
+Large network,int8 after training,Bot-IoT,IoT-23,10,0.2146,0.0185,-0.196,0.07181,0.0038,0.1998,0.7364,0.6744,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,int8 after training,Bot-IoT,TON_IoT,10,0.2056,0.1614,-0.0442,0.02096,0.0038,0.048,0.5936,0.6607,True,True,MIXED (ROC moved too — not calibration-only)
+Large network,QAT int8,Bot-IoT,IoT-23,10,0.2146,0.016,-0.1985,0.08759,0.0007,0.1992,0.7358,0.6745,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,QAT int8,Bot-IoT,TON_IoT,10,0.2056,0.1701,-0.0355,0.03536,0.0007,0.0362,0.5818,0.6594,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,Pruned 0.2,Bot-IoT,IoT-23,10,0.2146,0.1329,-0.0817,0.16107,-0.0174,0.0643,0.6009,0.6647,False,False,NULL — below this cell's own noise floor
+Large network,Pruned 0.2,Bot-IoT,TON_IoT,10,0.2056,0.2034,-0.0023,0.05294,-0.0174,-0.0152,0.5304,0.6506,False,False,NULL — below this cell's own noise floor
+Large network,"Pruned 0.2, then int8",Bot-IoT,IoT-23,10,0.2146,0.0024,-0.2122,0.08929,-0.0134,0.1988,0.7354,0.6676,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,"Pruned 0.2, then int8",Bot-IoT,TON_IoT,10,0.2056,0.1561,-0.0495,0.03398,-0.0134,0.0362,0.5817,0.6746,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,Pruned 0.4,Bot-IoT,IoT-23,10,0.2146,0.0547,-0.1598,0.1899,-0.0495,0.1103,0.6469,0.7137,False,False,NULL — below this cell's own noise floor
+Large network,Pruned 0.4,Bot-IoT,TON_IoT,10,0.2056,0.1463,-0.0593,0.0588,-0.0495,0.0098,0.5553,0.6255,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,"Pruned 0.4, then int8",Bot-IoT,IoT-23,10,0.2146,-0.0246,-0.2391,0.10872,-0.0402,0.1989,0.7355,0.6743,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,"Pruned 0.4, then int8",Bot-IoT,TON_IoT,10,0.2056,0.1365,-0.0691,0.05165,-0.0402,0.0289,0.5745,0.6542,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,Pruned 0.6,Bot-IoT,IoT-23,10,0.2146,0.0863,-0.1282,0.12037,-0.0178,0.1104,0.647,0.6637,True,False,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,Pruned 0.6,Bot-IoT,TON_IoT,10,0.2056,0.1607,-0.0449,0.04444,-0.0178,0.0271,0.5726,0.6372,True,False,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,"Pruned 0.6, then int8",Bot-IoT,IoT-23,10,0.2146,0.0072,-0.2073,0.08929,-0.0085,0.1988,0.7355,0.6743,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,"Pruned 0.6, then int8",Bot-IoT,TON_IoT,10,0.2056,0.1533,-0.0523,0.03966,-0.0085,0.0439,0.5894,0.6614,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,Pruned 0.8,Bot-IoT,IoT-23,10,0.2146,0.0563,-0.1583,0.14943,-0.0031,0.1552,0.6918,0.6335,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,Pruned 0.8,Bot-IoT,TON_IoT,10,0.2056,0.1742,-0.0314,0.04919,-0.0031,0.0282,0.5738,0.6141,False,False,NULL — below this cell's own noise floor
+Large network,"Pruned 0.8, then int8",Bot-IoT,IoT-23,10,0.2146,0.0146,-0.2,0.08545,-0.0004,0.1996,0.7362,0.6746,True,True,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,"Pruned 0.8, then int8",Bot-IoT,TON_IoT,10,0.2056,0.1631,-0.0425,0.04897,-0.0004,0.0421,0.5876,0.6724,False,False,NULL — below this cell's own noise floor
+Large network,Uncompressed,NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.4803,0.0,0.0,0.0,0.0,0.4896,0.6301,False,False,NULL — below this cell's own noise floor
+Large network,int8 after training,NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.4815,0.0012,0.00218,0.0,-0.0012,0.4884,0.6131,False,False,NULL — below this cell's own noise floor
+Large network,QAT int8,NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.4815,0.0012,0.07474,-0.0056,-0.0067,0.4829,0.5677,False,False,NULL — below this cell's own noise floor
+Large network,Pruned 0.2,NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.5319,0.0516,0.06171,-0.0012,-0.0528,0.4369,0.5814,False,False,NULL — below this cell's own noise floor
+Large network,"Pruned 0.2, then int8",NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.5411,0.0608,0.06505,-0.0008,-0.0616,0.428,0.5876,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,Pruned 0.4,NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.5142,0.0339,0.09522,0.0011,-0.0327,0.4569,0.5829,False,False,NULL — below this cell's own noise floor
+Large network,"Pruned 0.4, then int8",NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.5325,0.0522,0.06458,0.0014,-0.0508,0.4388,0.5857,False,False,NULL — below this cell's own noise floor
+Large network,Pruned 0.6,NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.5078,0.0275,0.10187,0.002,-0.0256,0.4641,0.586,False,False,NULL — below this cell's own noise floor
+Large network,"Pruned 0.6, then int8",NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.5127,0.0324,0.10736,0.0026,-0.0298,0.4598,0.5835,False,False,NULL — below this cell's own noise floor
+Large network,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.4624,-0.0179,0.08066,0.0019,0.0198,0.5094,0.5608,False,False,NULL — below this cell's own noise floor
+Large network,"Pruned 0.8, then int8",NF-BoT-IoT,NF-ToN-IoT,10,0.4803,0.4706,-0.0097,0.08754,0.0025,0.0122,0.5018,0.5726,False,False,NULL — below this cell's own noise floor
+Large network,Uncompressed,NF-ToN-IoT,NF-CIC2018,10,0.2469,0.2469,0.0,0.0,0.0,0.0,0.6283,0.8219,False,False,NULL — below this cell's own noise floor
+Large network,int8 after training,NF-ToN-IoT,NF-CIC2018,10,0.2469,0.2562,0.0093,0.01338,-0.0017,-0.011,0.6173,0.8202,False,False,NULL — below this cell's own noise floor
+Large network,QAT int8,NF-ToN-IoT,NF-CIC2018,10,0.2469,0.1753,-0.0716,0.06445,-0.0065,0.0651,0.6934,0.8183,True,False,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,Pruned 0.2,NF-ToN-IoT,NF-CIC2018,10,0.2469,0.1903,-0.0566,0.04949,-0.0061,0.0505,0.6788,0.8326,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,"Pruned 0.2, then int8",NF-ToN-IoT,NF-CIC2018,10,0.2469,0.2104,-0.0365,0.04302,-0.0087,0.0278,0.6561,0.8297,False,False,NULL — below this cell's own noise floor
+Large network,Pruned 0.4,NF-ToN-IoT,NF-CIC2018,10,0.2469,0.2281,-0.0188,0.04167,0.0039,0.0227,0.651,0.8075,False,False,NULL — below this cell's own noise floor
+Large network,"Pruned 0.4, then int8",NF-ToN-IoT,NF-CIC2018,10,0.2469,0.2398,-0.0071,0.04866,0.0014,0.0085,0.6368,0.8027,False,False,NULL — below this cell's own noise floor
+Large network,Pruned 0.6,NF-ToN-IoT,NF-CIC2018,10,0.2469,0.1967,-0.0502,0.05051,0.0019,0.0521,0.6804,0.8294,True,False,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,"Pruned 0.6, then int8",NF-ToN-IoT,NF-CIC2018,10,0.2469,0.2064,-0.0405,0.04532,-0.0029,0.0376,0.6659,0.8216,True,False,"CALIBRATION effect (ROC flat, fixed-threshold F1 moved)"
+Large network,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,10,0.2469,0.2059,-0.041,0.04053,-0.0075,0.0335,0.6618,0.8475,True,False,MIXED (ROC moved too — not calibration-only)
+Large network,"Pruned 0.8, then int8",NF-ToN-IoT,NF-CIC2018,10,0.2469,0.2051,-0.0418,0.04409,-0.0129,0.029,0.6573,0.8474,True,False,MIXED (ROC moved too — not calibration-only)
+Small network,Uncompressed,Bot-IoT,IoT-23,10,0.2248,0.2248,0.0,0.0,0.0,0.0,0.5365,0.6883,False,False,NULL — below this cell's own noise floor
+Small network,Uncompressed,Bot-IoT,TON_IoT,10,0.2119,0.2119,0.0,0.0,0.0,0.0,0.5494,0.6298,False,False,NULL — below this cell's own noise floor
+Small network,int8 after training,Bot-IoT,IoT-23,10,0.2248,0.0276,-0.1972,0.06721,0.0027,0.1999,0.7364,0.6744,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,int8 after training,Bot-IoT,TON_IoT,10,0.2119,0.1676,-0.0442,0.01545,0.0027,0.0469,0.5963,0.6586,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,QAT int8,Bot-IoT,IoT-23,10,0.2248,0.0301,-0.1946,0.06793,0.0056,0.2003,0.7367,0.6746,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,QAT int8,Bot-IoT,TON_IoT,10,0.2119,0.1716,-0.0403,0.02024,0.0056,0.0459,0.5953,0.6637,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,Pruned 0.2,Bot-IoT,IoT-23,10,0.2248,0.1553,-0.0695,0.10482,-0.0028,0.0667,0.6032,0.6696,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.2,Bot-IoT,TON_IoT,10,0.2119,0.1918,-0.02,0.02448,-0.0028,0.0172,0.5666,0.63,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.2, then int8",Bot-IoT,IoT-23,10,0.2248,0.0237,-0.2011,0.06972,-0.001,0.2001,0.7366,0.6745,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,"Pruned 0.2, then int8",Bot-IoT,TON_IoT,10,0.2119,0.1647,-0.0471,0.0203,-0.001,0.0462,0.5955,0.6641,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,Pruned 0.4,Bot-IoT,IoT-23,10,0.2248,0.2318,0.0071,0.01428,0.007,-0.0001,0.5364,0.662,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.4,Bot-IoT,TON_IoT,10,0.2119,0.2148,0.003,0.01599,0.007,0.0041,0.5534,0.6438,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.4, then int8",Bot-IoT,IoT-23,10,0.2248,0.0307,-0.1941,0.06477,0.0062,0.2002,0.7367,0.6746,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,"Pruned 0.4, then int8",Bot-IoT,TON_IoT,10,0.2119,0.1689,-0.0429,0.02006,0.0062,0.0491,0.5985,0.6639,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,Pruned 0.6,Bot-IoT,IoT-23,10,0.2248,0.2155,-0.0093,0.11971,-0.01,-0.0006,0.5358,0.6569,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.6,Bot-IoT,TON_IoT,10,0.2119,0.1985,-0.0134,0.03799,-0.01,0.0034,0.5528,0.6324,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.6, then int8",Bot-IoT,IoT-23,10,0.2248,0.017,-0.2078,0.07921,-0.0087,0.1991,0.7356,0.6747,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,"Pruned 0.6, then int8",Bot-IoT,TON_IoT,10,0.2119,0.1579,-0.0539,0.02437,-0.0087,0.0452,0.5946,0.6656,True,True,MIXED (ROC moved too — not calibration-only)
+Small network,Pruned 0.8,Bot-IoT,IoT-23,10,0.2248,0.0208,-0.2039,0.1951,-0.0962,0.1077,0.6442,0.6479,True,False,MIXED (ROC moved too — not calibration-only)
+Small network,Pruned 0.8,Bot-IoT,TON_IoT,10,0.2119,0.1306,-0.0813,0.11129,-0.0962,-0.015,0.5344,0.6073,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.8, then int8",Bot-IoT,IoT-23,10,0.2248,-0.0094,-0.2341,0.17601,-0.0949,0.1392,0.6757,0.6615,True,False,MIXED (ROC moved too — not calibration-only)
+Small network,"Pruned 0.8, then int8",Bot-IoT,TON_IoT,10,0.2119,0.1122,-0.0997,0.09713,-0.0949,0.0047,0.5541,0.6647,True,False,MIXED (ROC moved too — not calibration-only)
+Small network,Uncompressed,NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.442,0.0,0.0,0.0,0.0,0.5269,0.6018,False,False,NULL — below this cell's own noise floor
+Small network,int8 after training,NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4149,-0.0271,0.06217,-0.0015,0.0256,0.5525,0.6053,False,False,NULL — below this cell's own noise floor
+Small network,QAT int8,NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.423,-0.019,0.03258,-0.0065,0.0125,0.5394,0.5751,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.2,NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4475,0.0055,0.05291,0.0001,-0.0055,0.5214,0.5774,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.2, then int8",NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4331,-0.0089,0.02694,-0.0011,0.0078,0.5347,0.5928,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.4,NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4254,-0.0165,0.03515,0.0006,0.0172,0.5441,0.594,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.4, then int8",NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4251,-0.0169,0.03572,0.0001,0.017,0.5439,0.5789,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.6,NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4142,-0.0278,0.03868,0.0,0.0278,0.5547,0.609,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.6, then int8",NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4154,-0.0266,0.04029,-0.0,0.0266,0.5534,0.6309,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.8,NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4195,-0.0225,0.03941,-0.0098,0.0127,0.5396,0.5459,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.8, then int8",NF-BoT-IoT,NF-ToN-IoT,10,0.442,0.4205,-0.0214,0.03992,-0.0098,0.0117,0.5386,0.5539,False,False,NULL — below this cell's own noise floor
+Small network,Uncompressed,NF-ToN-IoT,NF-CIC2018,10,0.2149,0.2149,0.0,0.0,0.0,0.0,0.639,0.8617,False,False,NULL — below this cell's own noise floor
+Small network,int8 after training,NF-ToN-IoT,NF-CIC2018,10,0.2149,0.2223,0.0074,0.02108,0.0006,-0.0068,0.6321,0.8622,False,False,NULL — below this cell's own noise floor
+Small network,QAT int8,NF-ToN-IoT,NF-CIC2018,10,0.2149,0.1884,-0.0264,0.04232,-0.0017,0.0247,0.6636,0.8444,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.2,NF-ToN-IoT,NF-CIC2018,10,0.2149,0.1887,-0.0262,0.036,-0.002,0.0242,0.6631,0.8598,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.2, then int8",NF-ToN-IoT,NF-CIC2018,10,0.2149,0.2052,-0.0097,0.03721,-0.0007,0.0089,0.6479,0.8591,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.4,NF-ToN-IoT,NF-CIC2018,10,0.2149,0.1686,-0.0462,0.07317,-0.0048,0.0415,0.6804,0.8637,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.4, then int8",NF-ToN-IoT,NF-CIC2018,10,0.2149,0.1831,-0.0317,0.0639,-0.0029,0.0288,0.6678,0.8654,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.6,NF-ToN-IoT,NF-CIC2018,10,0.2149,0.174,-0.0409,0.05273,-0.0161,0.0248,0.6638,0.8632,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.6, then int8",NF-ToN-IoT,NF-CIC2018,10,0.2149,0.1859,-0.029,0.04865,-0.0142,0.0148,0.6537,0.8632,False,False,NULL — below this cell's own noise floor
+Small network,Pruned 0.8,NF-ToN-IoT,NF-CIC2018,10,0.2149,0.2108,-0.004,0.06332,-0.0505,-0.0465,0.5925,0.7974,False,False,NULL — below this cell's own noise floor
+Small network,"Pruned 0.8, then int8",NF-ToN-IoT,NF-CIC2018,10,0.2149,0.226,0.0111,0.04964,-0.0463,-0.0574,0.5816,0.7957,False,False,NULL — below this cell's own noise floor

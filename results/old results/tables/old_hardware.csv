@@ -1,0 +1,32 @@
+﻿model,method,file_bytes,microseconds_per_flow,flows_per_second_batch_1024,peak_memory_kB
+Large network,Uncompressed,49111,32.58,252440,43273
+Large network,Pruned 0.2,49111,32.66,252692,43332
+Large network,Pruned 0.4,49111,32.65,252161,43382
+Large network,Pruned 0.6,49111,32.72,252109,43435
+Large network,Pruned 0.8,49111,32.67,252564,43472
+Large network,"Pruned 0.2, then int8",21005,27.25,320567,42952
+Large network,"Pruned 0.4, then int8",21005,27.31,320610,42980
+Large network,"Pruned 0.6, then int8",21005,27.37,320595,43032
+Large network,"Pruned 0.8, then int8",21005,27.19,320427,43073
+Large network,int8 after training,21005,27.21,320502,43081
+Large network,int8 with int8 input and output,20645,159.7,324469,43283
+Large network,QAT int8,16312,27.18,320135,43028
+Small network,Uncompressed,5539,21.44,2661391,42767
+Small network,Pruned 0.2,5539,21.46,2668886,42855
+Small network,Pruned 0.4,5539,21.4,2638580,42935
+Small network,Pruned 0.6,5539,21.53,2656841,42999
+Small network,Pruned 0.8,5539,21.41,2664130,43031
+Small network,"Pruned 0.2, then int8",4946,21.25,2586515,43173
+Small network,"Pruned 0.4, then int8",4946,21.28,2564435,43224
+Small network,"Pruned 0.6, then int8",4946,21.24,2586925,43261
+Small network,"Pruned 0.8, then int8",4946,21.3,2586635,43314
+Small network,int8 after training,4946,21.3,2586099,43361
+Small network,int8 with int8 input and output,4591,152.99,2708743,43682
+Small network,QAT int8,4351,21.26,2587358,43459
+Tree,Pruned 0.2,16042,910.3,802949,"96,412 to 96,816"
+Tree,Pruned 0.4,12398,909.45,809174,"96,412 to 96,816"
+Tree,Pruned 0.6,8700,907.17,798611,"96,412 to 96,816"
+Tree,Pruned 0.8,5055,908.04,828307,"96,412 to 96,816"
+Tree,Uncompressed,19600,908.6,796330,"96,412 to 96,816"
+Logistic regression,Uncompressed,1529,2182.94,674045,"93,908 to 94,072"
+Logistic regression,int8 weights,1677,2181.0,689268,"93,908 to 94,072"

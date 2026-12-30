@@ -1,0 +1,40 @@
+396 396
+asis 130
+missing 0 exact 50
+('32,16', 'UNSW-NB15', 'NF-ToN-IoT') 10 new 0.463 sd 0.060  published 0.463 sd 0.065  maxdiff 0.034 triv 0.390
+('32,16', 'UNSW-NB15', 'UNSW-NB15') 10 new 0.857 sd 0.003  published 0.857 sd 0.004  maxdiff 0.006 triv 0.354
+('64,32', 'Bot-IoT', 'Bot-IoT') 10 new 0.758 sd 0.021  published 0.758 sd 0.021  maxdiff 0.000 triv 0.500
+('64,32', 'Bot-IoT', 'IoT-23') 10 new 0.536 sd 0.070  published 0.536 sd 0.070  maxdiff 0.000 triv 0.469
+('64,32', 'Bot-IoT', 'TON_IoT') 10 new 0.548 sd 0.018  published 0.548 sd 0.018  maxdiff 0.000 triv 0.491
+('64,32', 'NF-BoT-IoT', 'NF-BoT-IoT') 10 new 0.969 sd 0.001  published 0.969 sd 0.001  maxdiff 0.000 triv 0.423
+('64,32', 'NF-BoT-IoT', 'NF-CIC2018') 10 new 0.482 sd 0.017  published 0.479 sd 0.011  maxdiff 0.031 triv 0.468
+('64,32', 'NF-BoT-IoT', 'NF-ToN-IoT') 10 new 0.519 sd 0.084  published 0.502 sd 0.055  maxdiff 0.167 triv 0.390
+('64,32', 'NF-BoT-IoT', 'NF-UNSW') 10 new 0.270 sd 0.015  published 0.270 sd 0.015  maxdiff 0.000 triv 0.490
+('64,32', 'NF-ToN-IoT', 'NF-CIC2018') 10 new 0.645 sd 0.037  published 0.643 sd 0.034  maxdiff 0.030 triv 0.468
+('64,32', 'NF-ToN-IoT', 'NF-ToN-IoT') 10 new 0.865 sd 0.005  published 0.865 sd 0.006  maxdiff 0.004 triv 0.442
+('64,32', 'UNSW-NB15', 'NF-ToN-IoT') 10 new 0.428 sd 0.035  published 0.417 sd 0.047  maxdiff 0.047 triv 0.390
+('64,32', 'UNSW-NB15', 'UNSW-NB15') 10 new 0.862 sd 0.004  published 0.861 sd 0.004  maxdiff 0.006 triv 0.354
+drop 100
+missing 0 exact 0
+('32,16', 'UNSW-NB15', 'NF-ToN-IoT') 10 new 0.534 sd 0.033  published 0.463 sd 0.065  maxdiff 0.178 triv 0.390
+('32,16', 'UNSW-NB15', 'UNSW-NB15') 10 new 0.731 sd 0.010  published 0.857 sd 0.004  maxdiff 0.139 triv 0.440
+('64,32', 'NF-BoT-IoT', 'NF-BoT-IoT') 10 new 0.978 sd 0.001  published 0.969 sd 0.001  maxdiff 0.012 triv 0.342
+('64,32', 'NF-BoT-IoT', 'NF-CIC2018') 10 new 0.494 sd 0.003  published 0.479 sd 0.011  maxdiff 0.033 triv 0.468
+('64,32', 'NF-BoT-IoT', 'NF-ToN-IoT') 10 new 0.413 sd 0.005  published 0.502 sd 0.055  maxdiff 0.129 triv 0.390
+('64,32', 'NF-BoT-IoT', 'NF-UNSW') 10 new 0.306 sd 0.034  published 0.270 sd 0.015  maxdiff 0.077 triv 0.490
+('64,32', 'NF-ToN-IoT', 'NF-CIC2018') 10 new 0.545 sd 0.029  published 0.643 sd 0.034  maxdiff 0.185 triv 0.468
+('64,32', 'NF-ToN-IoT', 'NF-ToN-IoT') 10 new 0.821 sd 0.005  published 0.865 sd 0.006  maxdiff 0.057 triv 0.436
+('64,32', 'UNSW-NB15', 'NF-ToN-IoT') 10 new 0.511 sd 0.045  published 0.417 sd 0.047  maxdiff 0.189 triv 0.390
+('64,32', 'UNSW-NB15', 'UNSW-NB15') 10 new 0.741 sd 0.013  published 0.861 sd 0.004  maxdiff 0.142 triv 0.440
+mag 100
+missing 0 exact 1
+('32,16', 'UNSW-NB15', 'NF-ToN-IoT') 10 new 0.499 sd 0.055  published 0.463 sd 0.065  maxdiff 0.079 triv 0.390
+('32,16', 'UNSW-NB15', 'UNSW-NB15') 10 new 0.857 sd 0.003  published 0.857 sd 0.004  maxdiff 0.006 triv 0.354
+('64,32', 'NF-BoT-IoT', 'NF-BoT-IoT') 10 new 0.971 sd 0.001  published 0.969 sd 0.001  maxdiff 0.005 triv 0.423
+('64,32', 'NF-BoT-IoT', 'NF-CIC2018') 10 new 0.479 sd 0.011  published 0.479 sd 0.011  maxdiff 0.027 triv 0.468
+('64,32', 'NF-BoT-IoT', 'NF-ToN-IoT') 10 new 0.525 sd 0.004  published 0.502 sd 0.055  maxdiff 0.110 triv 0.390
+('64,32', 'NF-BoT-IoT', 'NF-UNSW') 10 new 0.340 sd 0.037  published 0.270 sd 0.015  maxdiff 0.140 triv 0.490
+('64,32', 'NF-ToN-IoT', 'NF-CIC2018') 10 new 0.672 sd 0.024  published 0.643 sd 0.034  maxdiff 0.084 triv 0.468
+('64,32', 'NF-ToN-IoT', 'NF-ToN-IoT') 10 new 0.866 sd 0.005  published 0.865 sd 0.006  maxdiff 0.013 triv 0.442
+('64,32', 'UNSW-NB15', 'NF-ToN-IoT') 10 new 0.500 sd 0.032  published 0.417 sd 0.047  maxdiff 0.129 triv 0.390
+('64,32', 'UNSW-NB15', 'UNSW-NB15') 10 new 0.862 sd 0.004  published 0.861 sd 0.004  maxdiff 0.006 triv 0.354

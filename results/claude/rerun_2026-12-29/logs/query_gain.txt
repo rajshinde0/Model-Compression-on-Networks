@@ -1,0 +1,24 @@
+published: model-pool pairs 826, no-feedback best mean 0.6372, 16-query best mean 0.7935, paired gain mean +0.1563 median +0.0233 min -0.0646 max +0.9973, gain<0 in 102
+   22 groups as in the paper: mean of group means +0.1367, max +0.3086, min -0.0013; at equal budget vs 'all' +0.1015
+   by family {'decision_tree': (0.719, 0.686, 84), 'keras_mlp': (0.817, 0.653, 700), 'logistic_regression': (0.55, 0.284, 42)}
+   project's own formula: mean +0.3908 max +0.7435 (22 groups)
+rerun, original data: model-pool pairs 826, no-feedback best mean 0.6372, 16-query best mean 0.7936, paired gain mean +0.1564 median +0.0256 min -0.2248 max +0.9994, gain<0 in 99
+   22 groups as in the paper: mean of group means +0.1374, max +0.3363, min -0.0013; at equal budget vs 'all' +0.1022
+   by family {'decision_tree': (0.719, 0.686, 84), 'keras_mlp': (0.817, 0.653, 700), 'logistic_regression': (0.549, 0.284, 42)}
+   project's own formula: mean +0.3925 max +0.7435 (22 groups)
+published, NF only: model-pool pairs 472, no-feedback best mean 0.6815, 16-query best mean 0.8584, paired gain mean +0.1769 median +0.0804 min -0.0346 max +0.9893, gain<0 in 24
+   22 groups as in the paper: mean of group means +0.1095, max +0.2998, min -0.0027; at equal budget vs 'all' +0.1471
+   by family {'decision_tree': (0.795, 0.763, 48), 'keras_mlp': (0.886, 0.683, 400), 'logistic_regression': (0.52, 0.49, 24)}
+   project's own formula: mean +0.3189 max +0.5000 (22 groups)
+rerun original, NF only: model-pool pairs 472, no-feedback best mean 0.6815, 16-query best mean 0.8579, paired gain mean +0.1764 median +0.0818 min -0.0346 max +0.9994, gain<0 in 25
+   22 groups as in the paper: mean of group means +0.1100, max +0.3108, min -0.0027; at equal budget vs 'all' +0.1474
+   by family {'decision_tree': (0.795, 0.763, 48), 'keras_mlp': (0.885, 0.683, 400), 'logistic_regression': (0.525, 0.49, 24)}
+   project's own formula: mean +0.3189 max +0.5000 (22 groups)
+drop (4 shards): model-pool pairs 472, no-feedback best mean 0.8288, 16-query best mean 0.9183, paired gain mean +0.0895 median +0.0025 min -0.2918 max +0.9798, gain<0 in 17
+   22 groups as in the paper: mean of group means +0.0876, max +0.4056, min -0.0026; at equal budget vs 'all' +0.1644
+   by family {'decision_tree': (0.942, 0.933, 48), 'keras_mlp': (0.952, 0.861, 400), 'logistic_regression': (0.316, 0.079, 24)}
+   project's own formula: mean +0.2123 max +0.8057 (22 groups)
+mag (4 shards): model-pool pairs 472, no-feedback best mean 0.7265, 16-query best mean 0.9582, paired gain mean +0.2318 median +0.0093 min -0.0012 max +0.9840, gain<0 in 3
+   22 groups as in the paper: mean of group means +0.1644, max +0.4216, min +0.0000; at equal budget vs 'all' +0.2492
+   by family {'decision_tree': (0.99, 0.956, 48), 'keras_mlp': (0.97, 0.712, 400), 'logistic_regression': (0.693, 0.5, 24)}
+   project's own formula: mean +0.2605 max +0.5000 (22 groups)

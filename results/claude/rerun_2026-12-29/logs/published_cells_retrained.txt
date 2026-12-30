@@ -1,0 +1,35 @@
+116 116 True
+established new 29 published 27 both 27
+new widened 4 narrowed 25
+published widened 4 narrowed 23
+('decision_tree', 'default', 'ccp', 0.4, 'Bot-IoT->TON_IoT') pub -0.0182 True new -0.0182 True
+('decision_tree', 'default', 'ccp', 0.4, 'NF-BoT-IoT->NF-ToN-IoT') pub 0.0194 True new 0.0194 True
+('decision_tree', 'default', 'ccp', 0.4, 'NF-ToN-IoT->NF-CIC2018') pub -0.0162 True new -0.0162 True
+('decision_tree', 'default', 'ccp', 0.6, 'Bot-IoT->IoT-23') pub -0.0895 True new -0.0895 True
+('decision_tree', 'default', 'ccp', 0.6, 'Bot-IoT->TON_IoT') pub -0.0827 True new -0.0827 True
+('decision_tree', 'default', 'ccp', 0.6, 'NF-BoT-IoT->NF-ToN-IoT') pub 0.0275 True new 0.0275 True
+('decision_tree', 'default', 'ccp', 0.6, 'NF-ToN-IoT->NF-CIC2018') pub -0.0201 True new -0.0201 True
+('decision_tree', 'default', 'ccp', 0.8, 'Bot-IoT->IoT-23') pub -0.1971 True new -0.1971 True
+('decision_tree', 'default', 'ccp', 0.8, 'NF-BoT-IoT->NF-ToN-IoT') pub 0.0228 True new 0.0228 True
+('decision_tree', 'default', 'ccp', 0.8, 'NF-ToN-IoT->NF-CIC2018') pub 0.0111 True new 0.0111 True
+('keras_mlp', '128,64,32', 'prune_then_int8', 0.2, 'Bot-IoT->IoT-23') pub -0.2122 True new -0.2321 True
+('keras_mlp', '128,64,32', 'prune_then_int8', 0.4, 'Bot-IoT->IoT-23') pub -0.2391 True new -0.2226 True
+('keras_mlp', '128,64,32', 'prune_then_int8', 0.6, 'Bot-IoT->IoT-23') pub -0.2073 True new -0.182 True
+('keras_mlp', '128,64,32', 'prune_then_int8', 0.8, 'Bot-IoT->IoT-23') pub -0.2 True new -0.1897 True
+('keras_mlp', '128,64,32', 'prune_then_int8', 0.8, 'Bot-IoT->TON_IoT') pub -0.0425 False new -0.0401 True
+('keras_mlp', '128,64,32', 'ptq_int8', None, 'Bot-IoT->IoT-23') pub -0.196 True new -0.1963 True
+('keras_mlp', '128,64,32', 'ptq_int8', None, 'Bot-IoT->TON_IoT') pub -0.0442 True new -0.0422 True
+('keras_mlp', '128,64,32', 'qat_int8', None, 'Bot-IoT->IoT-23') pub -0.1985 True new -0.2058 True
+('keras_mlp', '32,16', 'prune_then_int8', 0.2, 'Bot-IoT->IoT-23') pub -0.2011 True new -0.1983 True
+('keras_mlp', '32,16', 'prune_then_int8', 0.2, 'Bot-IoT->TON_IoT') pub -0.0471 True new -0.0446 True
+('keras_mlp', '32,16', 'prune_then_int8', 0.4, 'Bot-IoT->IoT-23') pub -0.1941 True new -0.1979 True
+('keras_mlp', '32,16', 'prune_then_int8', 0.4, 'Bot-IoT->TON_IoT') pub -0.0429 True new -0.0456 True
+('keras_mlp', '32,16', 'prune_then_int8', 0.6, 'Bot-IoT->IoT-23') pub -0.2078 True new -0.2063 True
+('keras_mlp', '32,16', 'prune_then_int8', 0.6, 'Bot-IoT->TON_IoT') pub -0.0539 True new -0.0532 True
+('keras_mlp', '32,16', 'prune_then_int8', 0.8, 'Bot-IoT->IoT-23') pub -0.2341 False new -0.2123 True
+('keras_mlp', '32,16', 'ptq_int8', None, 'Bot-IoT->IoT-23') pub -0.1972 True new -0.1994 True
+('keras_mlp', '32,16', 'ptq_int8', None, 'Bot-IoT->TON_IoT') pub -0.0442 True new -0.0462 True
+('keras_mlp', '32,16', 'qat_int8', None, 'Bot-IoT->IoT-23') pub -0.1946 True new -0.1972 True
+('keras_mlp', '32,16', 'qat_int8', None, 'Bot-IoT->TON_IoT') pub -0.0403 True new -0.0448 True
+mean |diff| MLP cells 0.012153068181818187 max (0.08976999999999999, ('keras_mlp', '32,16', 'prune', 0.8, 'Bot-IoT->IoT-23'))
+same sign 85 88

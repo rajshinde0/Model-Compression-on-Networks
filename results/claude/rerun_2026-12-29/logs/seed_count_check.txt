@@ -1,0 +1,8 @@
+drop all seeds {'decisiondefault': 56.8, 'keras_ml128,64,32': 90.0, 'keras_ml32,16': 78.9, 'logisticdefault': 4.9} curves with a drop 40.0 1298
+drop NF networks on seeds 0-2, Bot-IoT all {'decisiondefault': 56.8, 'keras_ml128,64,32': 87.2, 'keras_ml32,16': 76.3, 'logisticdefault': 4.9} curves with a drop 27.9 878
+drop seeds 0-2 everywhere {'decisiondefault': 56.8, 'keras_ml128,64,32': 83.1, 'keras_ml32,16': 71.5, 'logisticdefault': 4.9} curves with a drop 43.2 528
+mag all seeds {'decisiondefault': 56.2, 'keras_ml128,64,32': 74.5, 'keras_ml32,16': 60.6, 'logisticdefault': 29.0} curves with a drop 30.1 1298
+mag NF networks on seeds 0-2, Bot-IoT all {'decisiondefault': 56.2, 'keras_ml128,64,32': 75.1, 'keras_ml32,16': 64.8, 'logisticdefault': 29.0} curves with a drop 21.6 878
+mag seeds 0-2 everywhere {'decisiondefault': 56.2, 'keras_ml128,64,32': 70.9, 'keras_ml32,16': 60.0, 'logisticdefault': 29.0} curves with a drop 32.8 528
+drop small MLP PTQ gap by seed [0.0058, -0.0008, 0.0283, -0.0223, -0.0234, 0.0166, 0.0041, -0.0202, -0.0061, 0.0035] mean 0-9 -0.0015 mean 0-2 0.0111
+mag small MLP PTQ gap by seed [0.0234, 0.0725, 0.0635, 0.0837, 0.0429, 0.0847, 0.0557, 0.0611, 0.0422, 0.0321] mean 0-9 0.0562 mean 0-2 0.0531

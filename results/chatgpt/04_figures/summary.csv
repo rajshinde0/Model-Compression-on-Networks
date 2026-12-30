@@ -1,0 +1,28 @@
+﻿version,metric,numerator,denominator,value
+published,decrease_all,518,1298,0.39907550077041604
+published,decrease_matched,227,528,0.42992424242424243
+published,decision_tree default,,,0.47750731788691203
+published,"keras_mlp 128,64,32",,,0.6952685784439403
+published,"keras_mlp 32,16",,,0.6583017665660308
+published,logistic_regression default,,,0.28394982931595086
+published,candidate_gap,,,0.06082999999999999
+published,primary_floor,,,0.057598329127000046
+published,conservative_floor,,,0.10540494230241008
+REMOVED,decrease_all,247,878,0.28132118451025057
+REMOVED,decrease_matched,230,528,0.4356060606060606
+REMOVED,decision_tree default,,,0.5679998694140032
+REMOVED,"keras_mlp 128,64,32",,,0.8352266850995821
+REMOVED,"keras_mlp 32,16",,,0.7627480171506842
+REMOVED,logistic_regression default,,,0.0487393600368774
+REMOVED,candidate_gap,,,-0.00999999999999999
+REMOVED,primary_floor,,,0.013240181267641347
+REMOVED,conservative_floor,,,0.08314833836078767
+REPAIRED,decrease_all,203,878,0.23120728929384965
+REPAIRED,decrease_matched,186,528,0.3522727272727273
+REPAIRED,decision_tree default,,,0.5621027745589067
+REPAIRED,"keras_mlp 128,64,32",,,0.6750847625433485
+REPAIRED,"keras_mlp 32,16",,,0.6520242994484726
+REPAIRED,logistic_regression default,,,0.289550981588732
+REPAIRED,candidate_gap,,,0.011233333333333354
+REPAIRED,primary_floor,,,0.028391288178672713
+REPAIRED,conservative_floor,,,0.17829728976206466
